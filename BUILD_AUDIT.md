@@ -1,7 +1,7 @@
 # BUILD_AUDIT
 
 - **Result**: FAIL
-- **Built at (UTC)**: 2026-12-09T21:22:32.115Z
+- **Built at (UTC)**: 2026-12-09T22:21:07.129Z
 - **Route tag**: [工具+撰写混用站]
 - **siteMode**: mixed
 - **Domain**: carrotplanetguide.com
@@ -182,5 +182,5 @@ Target band is **145–158** characters. Outside the band is reported, not silen
 - image is not lazy: <img class="hero-keyart-bg hero-day-art" src="/images/hero-day-mobile.jpg" width="1550" height="861" alt="" fetchpriorit
 - guides/carrot-planet-demo-vs-full-game/index.html title failed CTR check: missing year or action/tool bait (Does Carrot Planet Demo Save Transfer to Full Game? [Answer])
 - tools/upgrade-machine-unlock-checklist/index.html title failed CTR check: missing year or action/tool bait (Carrot Planet Bunny Terminal Upgrades: Full List &amp; Priority)
-- css still has mixed hardcoded radii in _astro/index.BfjOWmRh.css
+- css still has mixed hardcoded radii in _astro/index.y34--1XY.css
 - CHECK 9 FAIL: Visual themeTokens consistency — token vars present; 0 hardcoded radius class hits

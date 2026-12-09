@@ -1,4 +1,5 @@
 ---
+import AdSlot from "./AdSlot.astro";
 import mixedData from "../../profiles/carrot-planet-mixed/data.json";
 
 interface Props {
@@ -334,6 +335,7 @@ const cardItems = categories.flatMap((cat) =>
           </div>
         </div>
       </div>
+      {!embed && <AdSlot variant="sidebar" label="tool-dock-zone" />}
     </aside>
   </div>
 

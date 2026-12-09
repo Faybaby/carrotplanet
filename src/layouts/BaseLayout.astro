@@ -3,6 +3,7 @@ import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { absoluteUrl, siteConfig, sitePath, siteUrl, themeCss } from "../lib/config";
+import { adsenseClient, adsenseEnabled } from "../lib/adsense.mjs";
 import { publishedGuides } from "../lib/guides";
 
 interface Props {
@@ -42,6 +43,11 @@ const faviconHref = `${import.meta.env.BASE_URL}favicon.svg`;
 const showRss = !siteConfig.isTool;
 const defaultTheme = siteConfig.themeMode === "light" ? "light" : "dark";
 const isReading = chrome === "reading";
+const adPage =
+  path === "/" ||
+  path.startsWith("/guides/") ||
+  path.startsWith("/tools/");
+const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && adPage;
 ---
 
 <!doctype html>
@@ -100,6 +106,15 @@ const isReading = chrome === "reading";
             gtag("config", ga4);
           </script>
         </>
+      )
+    }
+    {
+      loadAdsense && (
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+          crossorigin="anonymous"
+        />
       )
     }
     <meta name="generator" content={Astro.generator} />

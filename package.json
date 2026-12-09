@@ -11,7 +11,7 @@
     "predev": "node scripts/generate-assets.mjs",
     "prebuild": "node scripts/generate-assets.mjs",
     "dev": "astro dev",
-    "build": "astro build && node scripts/prune-subdir.mjs && node scripts/ensure-img-dims.mjs",
+    "build": "astro build && node scripts/prune-subdir.mjs && node scripts/ensure-img-dims.mjs && node scripts/insert-after-lead-ad.mjs",
     "postbuild": "node scripts/verify-dist.mjs",
     "build:mode-a": "node scripts/use-profile.mjs mode-a-content && npm run build && node scripts/copy-audit.mjs BUILD_AUDIT.mode-a-pure.md",
     "build:mode-a-mixed": "node scripts/use-profile.mjs mode-a-mixed && npm run build && node scripts/copy-audit.mjs BUILD_AUDIT.mode-a-mixed.md",

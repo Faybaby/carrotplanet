@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadSiteConfig } from "../src/lib/site-config.mjs";
+import { getAdsenseStatus } from "../src/lib/adsense.mjs";
 import { writeBuildAudit } from "./write-build-audit.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -226,9 +227,25 @@ if (sampleHtml) {
   if (sampleArticle.body.includes("### Step") && !sampleHtml.includes("HowTo")) {
     fail("sample guide with steps missing HowTo");
   }
-  if (!sampleHtml.includes("<!-- Ad Slot -->")) fail("sample guide missing an ad slot comment");
-  if ((sampleHtml.match(/<!-- Ad Slot -->/g) || []).length < 2) {
-    fail("article pages need an intro ad slot and a sidebar ad slot");
+  // AdSense gate: with no pub id / ads.txt, pages must not reserve empty ad boxes.
+  const ads = getAdsenseStatus();
+  const adMarkup = /class="[^"]*\bad-slot\b|class='[^']*\bad-slot\b|<ins[^>]*adsbygoogle|data-ad-client=|data-ad-slot=|data-ad-mount=|<!-- Ad Slot -->/;
+  if (!ads.enabled) {
+    if (adMarkup.test(sampleHtml)) {
+      fail("sample guide has ad markup while ADSENSE_PUB_ID/ads.txt gate is off");
+    }
+    const home = read("index.html");
+    const reading = read("read/index.html");
+    if (home && adMarkup.test(home)) fail("homepage has ad markup while AdSense gate is off");
+    if (reading && adMarkup.test(reading)) fail("reading mode has ad markup while AdSense gate is off");
+  } else {
+    const guideAds = (sampleHtml.match(/data-ad-slot=/g) || []).length;
+    if (guideAds < 3) {
+      fail(`enabled AdSense build: guide pages need 3 slots, found ${guideAds}`);
+    }
+    if (!sampleHtml.includes("adsbygoogle")) {
+      fail("enabled AdSense build: sample guide missing adsbygoogle markup");
+    }
   }
   const title = sampleHtml.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
   if (title.length > 60) fail(`sample <title> is ${title.length} characters`);
@@ -308,6 +325,60 @@ if (!subdir && site.emitLegalPages) {
   }
   const terms = read("terms/index.html");
   if (terms && !/DMCA/i.test(terms)) fail("terms page must include the DMCA procedure");
+}
+
+
+// Full-site ad placement audit for mixed carrot builds.
+if (!toolMode && site.isMixed) {
+  const ads = getAdsenseStatus();
+  const adPattern = /class="[^"]*\bad-slot\b|class='[^']*\bad-slot\b|<ins[^>]*adsbygoogle|data-ad-client=|data-ad-slot=|data-ad-mount=|<!-- Ad Slot -->/;
+  const mustStayClean = [
+    "read/index.html",
+    "about/index.html",
+    "privacy/index.html",
+    "terms/index.html",
+    "contact/index.html",
+    "search/index.html",
+    "404.html",
+    ...site.categories.map((category) => `category/${category.slug}/index.html`),
+    ...articles
+      .filter((article) => article.category === "Settings" || article.slug.includes("/settings/"))
+      .map((article) => `${article.slug.replace(/^\/+|\/+$/g, "")}/index.html`),
+  ];
+  for (const rel of mustStayClean) {
+    const html = read(rel);
+    if (!html) continue;
+    if (ads.enabled) {
+      // Reading mode / settings / legal must still have zero rendered ad units.
+      if (rel.startsWith("read/") || rel.includes("/settings/") || rel.startsWith("about/") || rel.startsWith("privacy/") || rel.startsWith("terms/") || rel.startsWith("contact/") || rel.startsWith("search/") || rel === "404.html" || rel.startsWith("category/")) {
+        if (/<ins[^>]*adsbygoogle|data-ad-client=|data-ad-slot=/.test(html)) {
+          fail(`${rel} must not render AdSense units`);
+        }
+      }
+    } else if (adPattern.test(html)) {
+      fail(`${rel} has ad markup while AdSense gate is off`);
+    }
+  }
+
+  if (ads.enabled) {
+    const home = read("index.html");
+    const homeCount = (home.match(/data-ad-slot=/g) || []).length;
+    if (homeCount !== 2) fail(`homepage expected 2 ad slots when enabled, found ${homeCount}`);
+    const toolRel = articles.find((article) => article.slug.includes("/tools/upgrade-machine-unlock-checklist"));
+    if (toolRel) {
+      const toolHtml = read(`${toolRel.slug.replace(/^\/+|\/+$/g, "")}/index.html`);
+      const toolCount = (toolHtml.match(/data-ad-slot=/g) || []).length;
+      if (toolCount !== 2) fail(`tool page expected 2 ad slots when enabled, found ${toolCount}`);
+    }
+    const guideSample = articles.find((article) => article.category === "Guides" || article.slug.includes("/guides/"));
+    if (guideSample) {
+      const gHtml = read(`${guideSample.slug.replace(/^\/+|\/+$/g, "")}/index.html`);
+      const rendered = (gHtml.match(/data-ad-slot=/g) || []).length;
+      if (rendered !== 3) {
+        fail(`guides article expected 3 ad placements when enabled, found ${rendered}`);
+      }
+    }
+  }
 }
 
 const audit = writeBuildAudit(root, { extraErrors: errors });

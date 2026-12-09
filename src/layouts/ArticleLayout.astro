@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import AdSlot from "../components/AdSlot.astro";
 import GuideCard from "../components/GuideCard.astro";
 import MixedTool from "../components/MixedTool.astro";
 import { siteConfig, sitePath } from "../lib/config";
@@ -47,7 +48,6 @@ const published = guide.data.published_at
       : String(guide.data.published_at).slice(0, 10))
   : guideDate(guide);
 const quickAnswer = guide.data.quickAnswer?.trim() || firstParagraph(markdown);
-const adSlot = "<!-- Ad Slot -->";
 const toc = extractToc(markdown);
 const steps = extractSteps(markdown).map((step) => ({
   ...step,
@@ -60,6 +60,11 @@ const featuredAlreadyInBody = Boolean(
   guide.data.featured_image && markdown.includes(guide.data.featured_image),
 );
 const isChecklistArticle = /\/tools\/upgrade-machine-unlock-checklist\/?$/.test(path);
+const isSettingsArticle = category.id === "Settings" || category.slug === "settings";
+/** Standalone Guides articles get the 3-slot article set. Settings and the tool page do not. */
+const showGuideAds = !isChecklistArticle && !isSettingsArticle;
+/** Tool page uses its own 2 placements (dock + below workspace). */
+const showToolAds = isChecklistArticle;
 const patchLabel = freshnessLabel(guide.data.game_version, guide.data.updated_at);
 const jsonLd = articleGraph({
   title: guide.data.seo_title,
@@ -89,7 +94,7 @@ const jsonLd = articleGraph({
 >
   {
     isChecklistArticle ? (
-      <article class="checklist-article mx-auto px-4 py-8 sm:px-6 sm:py-10">
+      <article class="checklist-article mx-auto px-4 py-8 sm:px-6 sm:py-10" data-no-ads>
         <nav class="crumbs mb-6 text-sm text-[var(--text-muted)]" aria-label="Breadcrumb">
           <ol class="flex flex-wrap items-center gap-2">
             <li><a href={sitePath("/")}>Home</a></li>
@@ -106,13 +111,14 @@ const jsonLd = articleGraph({
           <MixedTool />
         </div>
 
+        {showToolAds && <AdSlot variant="in-content" label="tool-below-workspace" />}
+
         <div class="checklist-lower mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
           <div class="min-w-0">
             <aside class="quick-answer max-w-3xl" aria-label="Quick answer">
               <p class="kicker">Quick Answer</p>
               <p set:html={inlineMarkdownToHtml(quickAnswer)} />
             </aside>
-            <Fragment set:html={adSlot} />
 
             {
               toc.length > 0 && (
@@ -178,7 +184,6 @@ const jsonLd = articleGraph({
 
           <aside class="lg:pt-2">
             <div class="toc-sticky space-y-4">
-              <Fragment set:html={adSlot} />
               {
                 toc.length > 0 && (
                   <nav class="toc hidden lg:block" aria-label="On this page">
@@ -198,7 +203,7 @@ const jsonLd = articleGraph({
         </div>
       </article>
     ) : (
-      <article class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
+      <article class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10" data-no-ads={isSettingsArticle ? true : undefined}>
         <nav class="crumbs mb-6 text-sm text-[var(--text-muted)]" aria-label="Breadcrumb">
           <ol class="flex flex-wrap items-center gap-2">
             <li><a href={sitePath("/")}>Home</a></li>
@@ -227,7 +232,6 @@ const jsonLd = articleGraph({
               <p class="kicker">Quick Answer</p>
               <p set:html={inlineMarkdownToHtml(quickAnswer)} />
             </aside>
-            <Fragment set:html={adSlot} />
 
             {
               toc.length > 0 && (
@@ -290,6 +294,8 @@ const jsonLd = articleGraph({
               )
             }
 
+            {showGuideAds && <AdSlot variant="in-content" label="before-related" />}
+
             {
               related.length > 0 && (
                 <section class="mt-12 max-w-3xl" aria-labelledby="related-heading">
@@ -306,7 +312,6 @@ const jsonLd = articleGraph({
 
           <aside class="lg:pt-28">
             <div class="toc-sticky space-y-4">
-              <Fragment set:html={adSlot} />
               {
                 toc.length > 0 && (
                   <nav class="toc hidden lg:block" aria-label="On this page">
@@ -321,6 +326,7 @@ const jsonLd = articleGraph({
                   </nav>
                 )
               }
+              {showGuideAds && <AdSlot variant="sidebar" label="sidebar-below-toc" />}
             </div>
           </aside>
         </div>

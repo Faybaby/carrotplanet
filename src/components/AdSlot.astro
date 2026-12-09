@@ -1,0 +1,49 @@
+---
+import { adsenseClient, adsenseEnabled } from "../lib/adsense.mjs";
+
+interface Props {
+  /** in-content / homepage responsive; sidebar is fixed 300×250 */
+  variant?: "in-content" | "sidebar" | "homepage";
+  /** Optional stable id for audits */
+  label?: string;
+}
+
+const { variant = "in-content", label = "ad" } = Astro.props;
+const enabled = adsenseEnabled && Boolean(adsenseClient);
+---
+
+{
+  enabled ? (
+    <aside
+      class:list={[
+        "ad-slot",
+        variant === "sidebar" && "ad-slot--sidebar",
+        variant === "homepage" && "ad-slot--homepage",
+        variant === "in-content" && "ad-slot--in-content",
+      ]}
+      data-ad-slot={label}
+      data-ad-variant={variant}
+      aria-label="Advertisement"
+    >
+      {variant === "sidebar" ? (
+        <ins
+          class="adsbygoogle"
+          style="display:inline-block;width:300px;height:250px"
+          data-ad-client={adsenseClient}
+          data-ad-format="rectangle"
+        />
+      ) : (
+        <ins
+          class="adsbygoogle"
+          style="display:block"
+          data-ad-client={adsenseClient}
+          data-ad-format="auto"
+          data-full-width-responsive="true"
+        />
+      )}
+      <script is:inline>
+        (window.adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </aside>
+  ) : null
+}

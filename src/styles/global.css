@@ -1860,3 +1860,106 @@ html.reading-mode .hub-sources {
     transition: none;
   }
 }
+
+
+/* AdSense slots: only present when ADSENSE_PUB_ID + ads.txt are configured. */
+.ad-slot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 1.25rem 0;
+  overflow: hidden;
+  min-height: 250px;
+}
+
+.ad-slot--sidebar {
+  width: 300px;
+  max-width: 100%;
+  min-height: 250px;
+  margin: 0.75rem auto 0;
+}
+
+.ad-slot--homepage {
+  margin: 1.5rem 0;
+}
+
+.ad-slot--in-content {
+  max-width: 48rem;
+}
+
+.ad-slot-mount {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-height: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.reading-mode .ad-slot,
+.reading-mode .ad-slot-mount,
+.reading-article .ad-slot,
+.reading-article .ad-slot-mount {
+  display: none !important;
+  min-height: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Mixed-site footer: borderless 3-column layout (2fr 1fr 1fr). */
+.site-footer-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.site-footer-heading {
+  margin: 0 0 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.site-footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+@media (min-width: 768px) {
+  .site-footer-grid {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+/* Footer link columns: soft gray by default, carrot orange on hover.
+   Night uses the requested #94A3B8. Day uses the muted gray so the links
+   stay readable on the light canvas. The brand title stays white at night. */
+.site-footer .site-footer-links a {
+  color: #94A3B8;
+  text-decoration: none;
+}
+.site-footer .site-footer-links a:hover,
+.site-footer .site-footer-links a:focus-visible {
+  color: var(--accent-primary);
+}
+.site-footer .site-footer-brand > a,
+.site-footer .site-footer-brand > a span {
+  color: #FFFFFF;
+}
+html[data-theme="light"] .site-footer .site-footer-links a {
+  color: #4B5563;
+}
+html[data-theme="light"] .site-footer .site-footer-links a:hover,
+html[data-theme="light"] .site-footer .site-footer-links a:focus-visible {
+  color: var(--accent-primary);
+}
+html[data-theme="light"] .site-footer .site-footer-brand > a,
+html[data-theme="light"] .site-footer .site-footer-brand > a span {
+  color: var(--text-main);
+}

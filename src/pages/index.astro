@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import AdSlot from "../components/AdSlot.astro";
 import GuideCard from "../components/GuideCard.astro";
 import ToolHome from "../components/ToolHome.astro";
 import SearchBox from "../components/SearchBox.astro";
@@ -102,8 +103,17 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
         <section id="guides" class="guides-anchor" aria-labelledby="guides-heading">
           <h2 id="guides-heading" class="text-2xl font-semibold tracking-tight">Guides</h2>
           <div class="mt-6 grid gap-4 md:grid-cols-3">
-            {guides.map((guide) => <GuideCard guide={guide} />)}
+            {guides.slice(0, 3).map((guide) => <GuideCard guide={guide} />)}
           </div>
+          <AdSlot variant="homepage" label="home-after-row1" />
+          {
+            guides.length > 3 && (
+              <div class="mt-4 grid gap-4 md:grid-cols-3">
+                {guides.slice(3).map((guide) => <GuideCard guide={guide} />)}
+              </div>
+            )
+          }
+          <AdSlot variant="homepage" label="home-before-footer" />
         </section>
       </div>
     </>

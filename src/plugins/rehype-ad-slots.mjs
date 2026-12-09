@@ -1,14 +1,8 @@
-/** Insert an ad comment before the second H2 (mid-article). */
+/**
+ * Leave article images in markdown order.
+ * The standalone Guides "after lead image" ad is inserted later into built
+ * HTML under dist/guides/, so reading mode, Settings, and the tool page stay clean.
+ */
 export function rehypeAdSlots() {
-  return (tree) => {
-    if (!tree.children) return;
-    const h2Indexes = tree.children
-      .map((node, index) =>
-        node.type === "element" && node.tagName === "h2" ? index : -1,
-      )
-      .filter((index) => index >= 0);
-    if (h2Indexes.length < 2) return;
-    const at = h2Indexes[1];
-    tree.children.splice(at, 0, { type: "comment", value: " Ad Slot " });
-  };
+  return () => {};
 }
