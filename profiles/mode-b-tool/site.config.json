@@ -1,0 +1,64 @@
+{
+  "siteName": "AFK Throne Gear Compare",
+  "domain": "afkthronecalculator.com",
+  "domainPurchase": "unconfirmed",
+  "domainNote": "Recommended hostname only. Purchase is not confirmed. The upstream tool package left domain as \u5f85\u786e\u8ba4.",
+  "primaryKeyword": "AFK Throne gear compare",
+  "gameName": "AFK Throne",
+  "steamAppId": "5588000",
+  "steamUrl": "https://store.steampowered.com/app/5588000/AFK_Throne/",
+  "developer": "Ascending Games",
+  "publisher": "Ascending Games",
+  "accentColor": "#E2B657",
+  "themeMode": "dark",
+  "gscVerification": "",
+  "ga4Id": "",
+  "showTodoPlaceholders": true,
+  "siteMode": "tool",
+  "routeTag": "[TRIGGER_05 | \u8f7b\u91cf\u5de5\u5177\u5355\u9875]",
+  "pathPrefix": "",
+  "monetization": "AdSense",
+  "contentMixTarget": "tool homepage + 4-6 helper pages for AdSense/mixed",
+  "patchLabel": "Demo live \u00b7 full planned Dec 30, 2026",
+  "friendLinks": [
+    {
+      "name": "Steam store",
+      "url": "https://store.steampowered.com/app/5588000/AFK_Throne/"
+    },
+    {
+      "name": "Demo store",
+      "url": "https://store.steampowered.com/app/5642070/AFK_Throne_Demo/"
+    },
+    {
+      "name": "Ascending Games",
+      "url": "https://ascendinggames.com/"
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/XdvqgZA9gq"
+    }
+  ],
+  "themeTokens": {
+    "geometryLanguage": "dark-fantasy / classic RPG rounded",
+    "geometryRationale": "Steam store frames AFK Throne as a chibi dark-fantasy idle RPG (Casual/Indie/RPG). Classic 6\u20138px card radii with a 1\u20132px metal-gold border. Primary accent kept at existing #E2B657; secondary and surfaces are derived dark-fantasy values, not claimed as official store hexes (capsule fetch did not yield a verified palette dump).",
+    "canvas": "#121018",
+    "surface": "#1c1824",
+    "text": "#f4efe6",
+    "muted": "#c2b8a6",
+    "primaryAccent": "#E2B657",
+    "secondaryAccent": "#C4893A",
+    "borderSubtle": "#3a342c",
+    "borderAccent": "#E2B657",
+    "borderWidth": "1px",
+    "radiusLg": "8px",
+    "radiusMd": "6px",
+    "radiusSm": "4px",
+    "fontDisplay": "Georgia, 'Times New Roman', serif",
+    "fontBody": "Inter, ui-sans-serif, system-ui, sans-serif",
+    "fontMono": "ui-monospace, SFMono-Regular, Menlo, monospace",
+    "header": "rgb(18 16 24 / 0.92)",
+    "shadow": "0 14px 36px rgb(0 0 0 / 0.4)",
+    "onAccent": "#1a1408"
+  },
+  "categories": []
+}

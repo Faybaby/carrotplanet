@@ -1,0 +1,63 @@
+{
+  "siteName": "Nebula Haulers (Mother Hub Slice)",
+  "domain": "mother-guides.example",
+  "domainPurchase": "example",
+  "domainNote": "DEMO mother-site hostname. Subdirectory slice only; legal pages and root robots are owned by the mother site.",
+  "primaryKeyword": "Nebula Haulers guide",
+  "gameName": "Nebula Haulers",
+  "steamAppId": "9990001",
+  "steamUrl": "https://store.steampowered.com/app/9990001/Nebula_Haulers/",
+  "developer": "Lumen Drift Studios",
+  "publisher": "Cinderwake Publishing",
+  "accentColor": "#22D3EE",
+  "themeMode": "dark",
+  "gscVerification": "",
+  "ga4Id": "",
+  "showTodoPlaceholders": true,
+  "siteMode": "content",
+  "routeTag": "[\u6bcd\u7ad9\u5b50\u76ee\u5f55\u627f\u63a5]",
+  "pathPrefix": "/games/nebula-haulers",
+  "monetization": "AdSense",
+  "contentMixTarget": "15-20 guides (DEMO currently has 3)",
+  "patchLabel": "Demo v0.9.4",
+  "friendLinks": [],
+  "themeTokens": {
+    "geometryLanguage": "sci-fi / automation hard corners",
+    "geometryRationale": "Fictional hauler / logistics sim. Hard micro-radius and 1px line frames match a terminal/automation UI; no soft capsule radii.",
+    "canvas": "#07111f",
+    "surface": "#0f1c2e",
+    "text": "#e8eef7",
+    "muted": "#9db0c7",
+    "primaryAccent": "#22D3EE",
+    "secondaryAccent": "#38BDF8",
+    "borderSubtle": "#243447",
+    "borderAccent": "#22D3EE",
+    "borderWidth": "1px",
+    "radiusLg": "4px",
+    "radiusMd": "4px",
+    "radiusSm": "2px",
+    "fontDisplay": "Inter, ui-sans-serif, system-ui, sans-serif",
+    "fontBody": "Inter, ui-sans-serif, system-ui, sans-serif",
+    "fontMono": "ui-monospace, SFMono-Regular, Menlo, monospace",
+    "header": "rgb(7 17 31 / 0.92)",
+    "shadow": "0 12px 32px rgb(0 0 0 / 0.35)",
+    "onAccent": "#082f49"
+  },
+  "categories": [
+    {
+      "id": "beginner",
+      "name": "Beginner",
+      "slug": "beginner"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "slug": "settings"
+    },
+    {
+      "id": "economy",
+      "name": "Economy",
+      "slug": "economy"
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "game": "Carrot Planet",
+  "steamAppId": "5520870",
+  "demoAppId": "5533940",
+  "notice": "Flamethrower was removed in Demo 3.2 and is no longer an upgrade. Costs the game has not published are left blank.",
+  "version": {
+    "label": "Demo Update 3.1 (includes 3.2)"
+  },
+  "formulas": {
+    "suction_power_costs": [
+      18200,
+      47320,
+      104000,
+      184000
+    ],
+    "carrot_rockets_mastered_percent": 5,
+    "paid_teleport_cooldown_minutes": 5,
+    "dock_zone_shapes": [
+      "3x3 square",
+      "5x5 round",
+      "5x5 square",
+      "7x7 round"
+    ]
+  },
+  "presets": [
+    {
+      "id": "early-automation",
+      "label": "Early automation",
+      "notes": "Tick Bunny terminal tools, conveyor belts, and Splitters first.",
+      "checked": [
+        "bunny_terminal",
+        "suction_power",
+        "conveyor_belts",
+        "splitter"
+      ]
+    },
+    {
+      "id": "robot-harvest",
+      "label": "Robot harvest",
+      "notes": "Prioritize Bunnybots, Dock Zone, Carrot rockets gate, then Giant Grip.",
+      "checked": [
+        "bunnybots",
+        "dock_zone",
+        "carrot_rockets",
+        "giant_grip"
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "id": "pitchfork_power",
+      "name": "Pitchfork Power",
+      "category": "tool_upgrade",
+      "place": "Bunny terminal",
+      "cost": "Not published",
+      "status": "pending_verify",
+      "group": "tool_upgrade"
+    },
+    {
+      "id": "suction_power",
+      "name": "Suction Power",
+      "category": "tool_upgrade",
+      "place": "Bunny terminal",
+      "cost": "18200 / 47320 / 104000 / 184000",
+      "status": "verified",
+      "group": "tool_upgrade",
+      "known_cost_levels": [
+        18200,
+        47320,
+        104000,
+        184000
+      ]
+    },
+    {
+      "id": "seeds",
+      "name": "Seeds",
+      "category": "planting_tool",
+      "place": "Planting mode action bar",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "planting"
+    },
+    {
+      "id": "rake",
+      "name": "Rake",
+      "category": "planting_tool",
+      "place": "Planting mode action bar",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "planting"
+    },
+    {
+      "id": "planting_pylon",
+      "name": "Planting Pylon",
+      "category": "planting_machine",
+      "place": "mastered sector",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "planting"
+    },
+    {
+      "id": "pylon_reach",
+      "name": "Pylon Reach",
+      "category": "planting_upgrade",
+      "place": "Bunny terminal",
+      "cost": "Not published",
+      "status": "pending_verify",
+      "group": "planting"
+    },
+    {
+      "id": "sprinkler_satellites",
+      "name": "Sprinkler Satellites",
+      "category": "planting_machine",
+      "place": "planted sectors",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "planting"
+    },
+    {
+      "id": "seedbot_nest",
+      "name": "Seedbot Nest",
+      "category": "planting_machine",
+      "place": "planted or mastered sectors",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "planting"
+    },
+    {
+      "id": "seedbots",
+      "name": "Seedbots",
+      "category": "planting_robot",
+      "place": "Seedbot Nest",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "planting"
+    },
+    {
+      "id": "bunnybots",
+      "name": "Bunnybots",
+      "category": "harvest_robot",
+      "place": "Bunnybot dock",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "robots"
+    },
+    {
+      "id": "dock_zone",
+      "name": "Dock Zone",
+      "category": "harvest_upgrade",
+      "place": "Bunny terminal",
+      "cost": "Not published",
+      "status": "verified_shape_sequence",
+      "group": "robots",
+      "shape_sequence": [
+        "3x3 square",
+        "5x5 round",
+        "5x5 square",
+        "7x7 round"
+      ]
+    },
+    {
+      "id": "carrot_rockets",
+      "name": "Carrot rockets",
+      "category": "harvest_ability",
+      "place": "Bunnybots",
+      "cost": "Unlock at 5% sectors mastered",
+      "status": "verified",
+      "group": "robots"
+    },
+    {
+      "id": "giant_grip",
+      "name": "Giant Grip",
+      "category": "robot_upgrade",
+      "place": "Bunny terminal",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "robots"
+    },
+    {
+      "id": "rabbitor",
+      "name": "Rabbitor",
+      "category": "harvest_robot",
+      "place": "unknown",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "robots"
+    },
+    {
+      "id": "push_raker",
+      "name": "Push Raker",
+      "category": "vehicle_or_tool",
+      "place": "unknown",
+      "cost": "Order reward 10000",
+      "status": "verified_order_reward",
+      "group": "vehicles"
+    },
+    {
+      "id": "buggy",
+      "name": "Buggy",
+      "category": "vehicle",
+      "place": "garage",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "vehicles"
+    },
+    {
+      "id": "tractor",
+      "name": "Tractor",
+      "category": "vehicle",
+      "place": "garage",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "vehicles"
+    },
+    {
+      "id": "shuttle",
+      "name": "Shuttle",
+      "category": "vehicle",
+      "place": "garage",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "vehicles"
+    },
+    {
+      "id": "burrow_express",
+      "name": "Burrow Express",
+      "category": "vehicle",
+      "place": "unknown",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "vehicles"
+    },
+    {
+      "id": "splitter",
+      "name": "Splitters",
+      "category": "belt_machine",
+      "place": "automation build",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "automation"
+    },
+    {
+      "id": "conveyor_belts",
+      "name": "conveyor belts",
+      "category": "belt_machine",
+      "place": "build mode",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "automation"
+    },
+    {
+      "id": "bunny_terminal",
+      "name": "Bunny terminal",
+      "category": "hub_ui",
+      "place": "station",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "system"
+    },
+    {
+      "id": "safe_harvest",
+      "name": "Safe Harvest",
+      "category": "shrine_effect",
+      "place": "shrine or slot machine",
+      "cost": "Not published",
+      "status": "verified_name_only",
+      "group": "system"
+    },
+    {
+      "id": "paid_teleports",
+      "name": "Paid teleports",
+      "category": "system",
+      "place": "map",
+      "cost": "5-minute cooldown (fee not published)",
+      "status": "verified_cooldown_only",
+      "group": "system"
+    }
+  ],
+  "ledger": [
+    {
+      "name": "Suction Power",
+      "kind": "tool_upgrade",
+      "value": "18200 / 47320 / 104000 / 184000",
+      "source": "Demo Update 2.2 news"
+    },
+    {
+      "name": "Carrot rockets gate",
+      "kind": "harvest_ability",
+      "value": "5% sectors mastered",
+      "source": "Demo 3.1 notes"
+    },
+    {
+      "name": "Paid teleports cooldown",
+      "kind": "system",
+      "value": "5 minutes per player",
+      "source": "Demo Update 2.2 news"
+    },
+    {
+      "name": "Dock Zone shapes",
+      "kind": "harvest_upgrade",
+      "value": "3x3 sq → 5x5 round → 5x5 sq → 7x7 round",
+      "source": "Demo 3.1 notes"
+    },
+    {
+      "name": "Co-op player cap",
+      "kind": "system",
+      "value": "Up to 16",
+      "source": "Demo Update 2.2 news"
+    },
+    {
+      "name": "Push Raker order reward",
+      "kind": "order",
+      "value": "10000",
+      "source": "Demo Update 2.2 news"
+    },
+    {
+      "name": "Pitchfork Power prices",
+      "kind": "tool_upgrade",
+      "value": "Not published",
+      "source": "Not published"
+    },
+    {
+      "name": "Planting Pylon cost",
+      "kind": "planting_machine",
+      "value": "Not published",
+      "source": "Not published"
+    },
+    {
+      "name": "Giant Grip cost",
+      "kind": "robot_upgrade",
+      "value": "Not published",
+      "source": "Not published"
+    },
+    {
+      "name": "Flamethrower",
+      "kind": "removed_from_demo",
+      "value": "Removed in Demo 3.2",
+      "source": "Demo 3.2 notes"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import { affiliationLine, contactEmail, siteConfig, sitePath } from "../lib/config";
+
+const isTool = siteConfig.isTool;
+const title = isTool ? `About ${siteConfig.siteName} (2026)` : "About";
+const description = `${siteConfig.siteName} is an unofficial fan-made ${isTool ? "tool" : "guide site"} for the Steam version of ${siteConfig.gameName}. It is not affiliated with ${siteConfig.developer}.`;
+const forbidStore = Boolean((siteConfig as any).forbidSteamStoreLinks);
+const newsUrl = (siteConfig as any).authoritativeOutbound || `https://store.steampowered.com/news/app/${siteConfig.steamAppId}/`;
+---
+
+<PageLayout title={title} description={description} path={sitePath("/about/")} documentTitle={isTool ? title : undefined}>
+  {isTool ? (
+    <>
+      <h1>About this tool</h1>
+      <p>
+        {siteConfig.siteName} is an unofficial fan-made tool for {siteConfig.gameName}. {affiliationLine()}
+      </p>
+    </>
+  ) : (
+    <>
+      <h1>About this guide site</h1>
+      <p>
+        {siteConfig.siteName} is an <strong>Unofficial Fan-Made Guide Site</strong> for the Steam version of {siteConfig.gameName}
+        (App ID {siteConfig.steamAppId}, Demo App ID {(siteConfig as any).demoAppId || "5533940"}).
+        {affiliationLine()}
+      </p>
+      <p>
+        This site covers Steam Carrot Planet by Carrot Cult only. It is not affiliated with Carrot Cult, and it is not a guide for the unrelated itch.io prototype that shares the same name.
+      </p>
+      <h2>Data verification</h2>
+      <p>
+        Guides follow Demo Update 3.1, including the 3.2 baseline. Numbers such as Suction Power costs, the 5% Carrot rockets gate, the Paid teleports cooldown, Dock Zone shapes, and the 16-player co-op cap are taken from those notes. If a cost has not been published, it is left blank.
+      </p>
+      <h2>What you will find here</h2>
+      <p>
+        The Tools section has the interactive Upgrade and Machine Unlock Checklist and a short list of known facts. Guides, Tools, and Settings articles cover automation, co-op, and settings. The full game is still unreleased, with a planned store date of December 11, 2026.
+      </p>
+      <h2>Who operates it</h2>
+      <p>
+        The site is run independently of {siteConfig.developer}. Editors summarize routes and settings in their own words. They do not speak for the studio, they do not sell in-game items, and they do not take account credentials.
+      </p>
+      <h2>Corrections</h2>
+      <p>
+        If a step, number, or screenshot note is wrong for the listed game version, write to
+        <a href={`mailto:${contactEmail()}`}>{contactEmail()}</a> with the page URL and the version you are playing.
+        The <a href={sitePath("/contact/")}>contact page</a> explains what to include.
+      </p>
+      <p>
+        {forbidStore ? (
+          <>
+            Authoritative public references used for this build are Steam news posts for App ID {siteConfig.steamAppId}:
+            <a href={newsUrl} rel="noopener noreferrer">{newsUrl}</a>.
+            Store product pages are intentionally not linked from this fan site.
+          </>
+        ) : (
+          <>
+            Store page used as the official reference:
+            <a href={siteConfig.steamUrl} rel="noopener noreferrer">{siteConfig.steamUrl}</a>.
+          </>
+        )}
+      </p>
+    </>
+  )}
+</PageLayout>

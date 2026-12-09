@@ -1,0 +1,639 @@
+---
+import mixedData from "../../profiles/carrot-planet-mixed/data.json";
+
+interface Props {
+  embed?: boolean;
+}
+const { embed = false } = Astro.props as Props;
+
+const checklist = mixedData.checklist;
+const formulas = mixedData.formulas;
+const byId = Object.fromEntries(checklist.map((item) => [item.id, item]));
+
+const categories = [
+  {
+    id: "early",
+    label: "Early & Tools",
+    ids: ["bunny_terminal", "pitchfork_power", "suction_power"],
+  },
+  {
+    id: "automation",
+    label: "Automation & Rockets",
+    ids: [
+      "conveyor_belts",
+      "splitter",
+      "bunnybots",
+      "dock_zone",
+      "carrot_rockets",
+      "giant_grip",
+      "rabbitor",
+    ],
+  },
+  {
+    id: "planting",
+    label: "Planting",
+    ids: [
+      "seeds",
+      "rake",
+      "planting_pylon",
+      "pylon_reach",
+      "sprinkler_satellites",
+      "seedbot_nest",
+      "seedbots",
+    ],
+  },
+  {
+    id: "vehicles",
+    label: "Vehicles",
+    ids: ["push_raker", "buggy", "tractor", "shuttle", "burrow_express"],
+  },
+  {
+    id: "utility",
+    label: "Utility",
+    ids: ["safe_harvest", "paid_teleports"],
+  },
+];
+
+const placed = categories.flatMap((cat) => cat.ids);
+const missing = checklist.filter((item) => !placed.includes(item.id)).map((item) => item.id);
+if (missing.length || placed.length !== checklist.length) {
+  throw new Error(
+    `Checklist category map mismatch. missing=${missing.join(",")} placed=${placed.length} total=${checklist.length}`,
+  );
+}
+
+const blurbs = {
+  bunny_terminal: "Station hub for buying upgrades. Demo Update 2.2 made double-click buy immediately.",
+  pitchfork_power:
+    "Bought at the Bunny terminal. Demo Update 2.2 changed its price, but the new price was not published.",
+  suction_power: "Four published Bunny terminal prices: 18,200 / 47,320 / 104,000 / 184,000.",
+  conveyor_belts: "Place them outside the station pad and feed the station belt sockets.",
+  splitter: "Split one belt line. After Demo Update 2.3, a blocked output reroutes to the other side.",
+  bunnybots: "Harvest robots that work from a Bunnybot dock.",
+  dock_zone: "Expands the dock work area: 3×3 square → 5×5 round → 5×5 square → 7×7 round.",
+  carrot_rockets: "Bunnybots ability locked until 5% sectors mastered.",
+  giant_grip: "Lets Bunnybots pull giant carrots. Price not published.",
+  rabbitor: "Pulls giant carrots by default after Demo Update 2.3.",
+  seeds: "Named planting-mode action-bar item. No published price.",
+  rake: "Named planting-mode action-bar item. No published price.",
+  planting_pylon: "Placed on a mastered sector. No published price.",
+  pylon_reach: "Bunny terminal planting upgrade. Price not published.",
+  sprinkler_satellites: "Named planting machine for planted sectors. No published price.",
+  seedbot_nest: "Named planting machine for planted or mastered sectors.",
+  seedbots: "Named planting robots associated with the Seedbot Nest.",
+  push_raker: "Order reward 10,000.",
+  buggy: "Named garage vehicle. No published price.",
+  tractor: "Named garage vehicle. No published price.",
+  shuttle: "Named garage vehicle. No published price.",
+  burrow_express: "Named vehicle. No published price.",
+  safe_harvest: "Named shrine or slot-machine effect.",
+  paid_teleports: "5-minute cooldown per player. Fee not published.",
+};
+
+const badges = {
+  suction_power: "18.2k → 184k",
+  dock_zone: "3×3 → 7×7",
+  carrot_rockets: "5% Mastery",
+  push_raker: "Order Reward: 10,000",
+  paid_teleports: "5-min Cooldown",
+};
+
+const displayNames = {
+  bunny_terminal: "Bunny Terminal",
+  pitchfork_power: "Pitchfork Power",
+  suction_power: "Suction Power",
+  conveyor_belts: "Conveyor Belts",
+  splitter: "Splitters",
+  bunnybots: "Bunnybots",
+  dock_zone: "Dock Zone",
+  carrot_rockets: "Carrot Rockets",
+  giant_grip: "Giant Grip",
+  rabbitor: "Rabbitor",
+  seeds: "Seeds",
+  rake: "Rake",
+  planting_pylon: "Planting Pylon",
+  pylon_reach: "Pylon Reach",
+  sprinkler_satellites: "Sprinkler Satellites",
+  seedbot_nest: "Seedbot Nest",
+  seedbots: "Seedbots",
+  push_raker: "Push Raker",
+  buggy: "Buggy",
+  tractor: "Tractor",
+  shuttle: "Shuttle",
+  burrow_express: "Burrow Express",
+  safe_harvest: "Safe Harvest",
+  paid_teleports: "Paid Teleports",
+};
+
+function kindLabel(kind) {
+  const map = {
+    tool_upgrade: "Tool Upgrade",
+    harvest_ability: "Harvest Ability",
+    system: "System",
+    harvest_upgrade: "Harvest Upgrade",
+    order: "Order",
+    planting_machine: "Planting Machine",
+    robot_upgrade: "Robot Upgrade",
+    removed_from_demo: "Removed From Demo",
+  };
+  return map[kind] || String(kind || "").replace(/_/g, " ").replace(/\b\w/g, (ch) => ch.toUpperCase());
+}
+
+const ledger = mixedData.ledger
+  .filter((row) => {
+    const value = String(row.value || "").trim().toLowerCase();
+    return value && value !== "not published" && value !== "unreleased" && !value.includes("unreleased");
+  })
+  .map((row) => ({
+    ...row,
+    kindLabel: kindLabel(row.kind),
+  }));
+
+const cardItems = categories.flatMap((cat) =>
+  cat.ids.map((id) => {
+    const item = byId[id];
+    return {
+      id,
+      category: cat.id,
+      name: displayNames[id] || item.name,
+      blurb: blurbs[id] || "",
+      badge: badges[id] || "",
+    };
+  }),
+);
+---
+
+<section id="tool" class="scroll-mt-24 hub-tool" aria-labelledby="tool-heading" data-mixed-hub>
+  {!embed && (
+  <header class="hub-hero">
+    <p class="hub-eyebrow">PROGRESSION PLANNER</p>
+    <h1 id="tool-heading" class="hub-title">Carrot Planet Upgrades &amp; Machine Unlock Guide</h1>
+    <p class="hub-subtitle">
+      Track your route from hand-picking carrots to Bunnybot fleets, check verified Suction Power prices, and preview every Dock Zone footprint.
+    </p>
+  </header>
+  )}
+  {embed && <h2 id="tool-heading" class="sr-only">Upgrade and Machine Unlock Checklist</h2>}
+
+  <div class="hub-dashboard" data-mixed-checklist>
+    <section class="hub-left card" aria-label="Unlock checklist">
+      <div class="hub-toolbar">
+        <div class="hub-progress-block">
+          <div class="hub-progress-meta">
+            <p class="hub-progress-label" id="checklist-progress-label" data-progress-label>
+              0 / {checklist.length} Unlocked · 0%
+            </p>
+          </div>
+          <div class="hub-progress-rail">
+            <div
+              class="checklist-progress-track hub-progress-track"
+              role="progressbar"
+              aria-labelledby="checklist-progress-label"
+              aria-valuemin="0"
+              aria-valuemax={checklist.length}
+              aria-valuenow="0"
+              data-progress-track
+            >
+              <div class="checklist-progress-fill" data-progress-fill></div>
+            </div>
+            <div class="hub-carrot-marker" data-carrot-marker aria-hidden="true">
+              <svg class="hub-carrot-marker-svg" viewBox="0 0 32 22" fill="none" focusable="false">
+                <path d="M9 11C5.5 7.5 3 7.5 1.5 9.5C3.5 11.2 6.2 11.5 9 11Z" fill="#4ade80"></path>
+                <path d="M9 11C5.5 14.5 3 14.5 1.5 12.5C3.5 10.8 6.2 10.5 9 11Z" fill="#22c55e"></path>
+                <path d="M9.5 11C6 9.5 4 6 5.5 4.5C7.5 5.5 8.8 8.2 9.5 11Z" fill="#16a34a"></path>
+                <path d="M9.5 6.2C13 5.4 22.5 7.6 29.2 10.1C30.3 10.5 30.3 11.5 29.2 11.9C22.5 14.4 13 16.6 9.5 15.8C7.6 15.3 7.6 6.7 9.5 6.2Z" fill="url(#hub-carrot-grad)"></path>
+                <path d="M14 8.2V11.2M18.5 10.8V13.4M23 9.4V11.4" stroke="#c2410c" stroke-width="1.2" stroke-linecap="round" opacity="0.55"></path>
+                <defs>
+                  <linearGradient id="hub-carrot-grad" x1="8" y1="6" x2="30" y2="16" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#fb923c"></stop>
+                    <stop offset="1" stop-color="#ea580c"></stop>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="hub-toolbar-actions">
+          <div class="hub-status-pills" role="group" aria-label="Filter checklist">
+            <button type="button" class="hub-status-pill" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="hub-status-pill" data-filter="remaining" aria-pressed="false">Remaining</button>
+            <button type="button" class="hub-status-pill" data-filter="unlocked" aria-pressed="false">Unlocked</button>
+          </div>
+          <button type="button" class="btn btn-secondary checklist-reset" data-reset>Reset Progress</button>
+        </div>
+      </div>
+
+      <div class="hub-tabs no-scrollbar" role="tablist" aria-label="Upgrade categories">
+        {
+          categories.map((cat) => (
+            <button
+              type="button"
+              class="hub-tab"
+              role="tab"
+              data-category={cat.id}
+              aria-selected={cat.id === "automation" ? "true" : "false"}
+            >
+              {cat.label}
+              <span class="hub-tab-count">{cat.ids.length}</span>
+            </button>
+          ))
+        }
+        <button type="button" class="hub-tab" role="tab" data-category="all" aria-selected="false">
+          All
+          <span class="hub-tab-count">{checklist.length}</span>
+        </button>
+      </div>
+
+      <div class="hub-cards" data-cards-grid>
+        {
+          cardItems.map((item) => (
+            <button
+              type="button"
+              class="unlock-card"
+              data-check-row
+              data-item-card={item.id}
+              data-card-category={item.category}
+              aria-pressed="false"
+            >
+              <span class="unlock-check" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+              <span class="unlock-card-title">{item.name}</span>
+              <span class="unlock-card-blurb">{item.blurb}</span>
+              {item.badge && <span class="unlock-card-badge">{item.badge}</span>}
+              <input type="checkbox" class="sr-only" value={item.id} data-item={item.id} tabindex="-1" aria-hidden="true" />
+            </button>
+          ))
+        }
+      </div>
+
+      <div class="hub-empty" data-empty-state hidden>
+        <p>No upgrades match this filter.</p>
+        <button type="button" class="btn" data-clear-filters>Show all in this category</button>
+      </div>
+    </section>
+
+    <aside class="hub-right" aria-label="Quick calculators">
+      <div class="card hub-lookup">
+        <div class="hub-lookup-head">
+          <p class="hub-lookup-title">Suction Power Cost</p>
+          <span class="hub-verified">Verified Demo</span>
+        </div>
+        <p class="hub-lookup-copy">Pick your current Suction level to see next cost and total left to max.</p>
+        <div class="lookup-pills hub-level-pills" role="group" aria-label="Current Suction Power level">
+          {[0, 1, 2, 3, 4].map((level) => (
+            <button type="button" class="lookup-pill" data-suction-level={level} aria-pressed={level === 0 ? "true" : "false"}>
+              Lv.{level}
+            </button>
+          ))}
+        </div>
+        <div class="hub-kpi-grid">
+          <div class="hub-kpi">
+            <p class="hub-kpi-label">Next Level Cost</p>
+            <p class="hub-kpi-value" data-suction-next>18,200</p>
+          </div>
+          <div class="hub-kpi">
+            <p class="hub-kpi-label">Total Left to Max</p>
+            <p class="hub-kpi-value hub-kpi-accent" data-suction-remaining>353,520</p>
+          </div>
+        </div>
+        <div class="hub-suction-bar" aria-hidden="true">
+          <div class="hub-suction-track">
+            <div class="hub-suction-fill" data-suction-fill></div>
+          </div>
+          <div class="hub-suction-ticks">
+            <span>18.2k</span>
+            <span>47.3k</span>
+            <span>104k</span>
+            <span>184k</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card hub-lookup">
+        <div class="hub-lookup-head">
+          <p class="hub-lookup-title">Dock Zone Footprint</p>
+          <span class="hub-verified" data-dock-tiles>9 tiles</span>
+        </div>
+        <p class="hub-lookup-copy">Preview the Bunnybot work area at each Dock Zone level.</p>
+        <div class="lookup-pills hub-level-pills" role="group" aria-label="Current Dock Zone level">
+          {[0, 1, 2, 3].map((level) => (
+            <button type="button" class="lookup-pill" data-dock-level={level} aria-pressed={level === 0 ? "true" : "false"}>
+              Lv.{level}
+            </button>
+          ))}
+        </div>
+        <div class="dock-preview hub-dock-preview">
+          <div class="dock-grid" data-dock-grid aria-hidden="true"></div>
+          <div class="hub-dock-copy">
+            <p class="hub-dock-shape" data-dock-result>3×3 Square</p>
+            <p class="hub-dock-note">3×3 Square → 5×5 Round → 5×5 Square → 7×7 Round</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  {!embed && (
+  <p class="tool-footnote hub-footnote">{mixedData.notice}</p>
+  )}
+
+  {!embed && (
+  <details class="card hub-sources">
+    <summary>Verified Demo Data &amp; Patch Sources</summary>
+    <div class="ledger-frame mt-3">
+      <div class="overflow-x-auto">
+        <table class="min-w-full text-left text-sm">
+          <thead>
+            <tr class="border-b border-[var(--border-subtle)] text-[var(--text-muted)]">
+              <th class="px-3 py-2 font-semibold">Name</th>
+              <th class="px-3 py-2 font-semibold">Kind</th>
+              <th class="px-3 py-2 font-semibold">Value</th>
+              <th class="px-3 py-2 font-semibold">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              ledger.map((row) => (
+                <tr class="border-b border-[var(--border-subtle)]" data-ledger-row data-search={`${row.name} ${row.kindLabel} ${row.value} ${row.source}`.toLowerCase()}>
+                  <td class="px-3 py-2">{row.name}</td>
+                  <td class="px-3 py-2">{row.kindLabel}</td>
+                  <td class="px-3 py-2">{row.value}</td>
+                  <td class="px-3 py-2">{row.source}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </details>
+  )}
+</section>
+
+<script define:vars={{ formulas }}>
+  (() => {
+    const hub = document.querySelector("[data-mixed-hub]");
+    const root = hub?.querySelector("[data-mixed-checklist]");
+    if (!hub || !root) return;
+
+    const boxes = [...root.querySelectorAll("[data-item]")];
+    const cards = [...root.querySelectorAll("[data-item-card]")];
+    const key = "carrot-planet-mixed-checklist-v1";
+    const costs = formulas.suction_power_costs || [18200, 47320, 104000, 184000];
+    const shapes = formulas.dock_zone_shapes || ["3x3 square", "5x5 round", "5x5 square", "7x7 round"];
+    const shapeLabels = ["3×3 Square", "5×5 Round", "5×5 Square", "7×7 Round"];
+    const progressLabel = root.querySelector("[data-progress-label]");
+    const progressTrack = root.querySelector("[data-progress-track]");
+    const progressFill = root.querySelector("[data-progress-fill]");
+    const emptyState = root.querySelector("[data-empty-state]");
+    const suctionNext = hub.querySelector("[data-suction-next]");
+    const suctionRemaining = hub.querySelector("[data-suction-remaining]");
+    const suctionFill = hub.querySelector("[data-suction-fill]");
+    const dockTiles = hub.querySelector("[data-dock-tiles]");
+    let filter = "all";
+    let category = "automation";
+    let suctionLevel = 0;
+    let dockLevel = 0;
+
+    function formatNum(n) {
+      return Number(n).toLocaleString("en-US");
+    }
+
+    function checkedIds() {
+      return boxes.filter((box) => box.checked).map((box) => box.value);
+    }
+
+    function setChecked(ids) {
+      const set = new Set(ids || []);
+      boxes.forEach((box) => {
+        box.checked = set.has(box.value);
+      });
+      syncCards();
+    }
+
+    function syncCards() {
+      cards.forEach((card) => {
+        const id = card.getAttribute("data-item-card");
+        const box = root.querySelector(`[data-item="${id}"]`);
+        const unlocked = Boolean(box && box.checked);
+        card.classList.toggle("is-unlocked", unlocked);
+        card.setAttribute("aria-pressed", unlocked ? "true" : "false");
+      });
+    }
+
+    function updateProgressBar(done, total) {
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      const complete = total > 0 && done === total;
+      if (progressLabel) {
+        progressLabel.textContent = complete
+          ? "All Milestones Done"
+          : `${done} / ${total} Unlocked · ${pct}%`;
+      }
+      if (progressFill) {
+        progressFill.style.width = `${pct}%`;
+        progressFill.classList.toggle("is-complete", complete);
+      }
+      const marker = root.querySelector("[data-carrot-marker]");
+      if (marker) {
+        const clampedPct = Math.max(3, Math.min(97, pct));
+        marker.style.left = `${clampedPct}%`;
+        marker.classList.toggle("is-complete", complete);
+      }
+      if (progressTrack) {
+        progressTrack.setAttribute("aria-valuenow", String(done));
+        progressTrack.classList.toggle("is-complete", complete);
+      }
+    }
+
+    function applyFilter() {
+      let visible = 0;
+      cards.forEach((card) => {
+        const id = card.getAttribute("data-item-card");
+        const box = root.querySelector(`[data-item="${id}"]`);
+        const checked = Boolean(box && box.checked);
+        const cat = card.getAttribute("data-card-category");
+        const catOk = category === "all" || cat === category;
+        const statusOk =
+          filter === "all" ||
+          (filter === "remaining" && !checked) ||
+          (filter === "unlocked" && checked);
+        const show = catOk && statusOk;
+        card.hidden = !show;
+        if (show) visible += 1;
+      });
+      if (emptyState) emptyState.hidden = visible > 0;
+    }
+
+    function save() {
+      try {
+        const prev = JSON.parse(localStorage.getItem(key) || "null") || {};
+        localStorage.setItem(
+          key,
+          JSON.stringify({
+            ...prev,
+            checked: checkedIds(),
+            suctionLevel,
+            dockLevel,
+          }),
+        );
+      } catch (_) {}
+    }
+
+    function renderSuction() {
+      hub.querySelectorAll("[data-suction-level]").forEach((btn) => {
+        const level = Number(btn.getAttribute("data-suction-level"));
+        btn.setAttribute("aria-pressed", level === suctionLevel ? "true" : "false");
+      });
+      if (suctionLevel >= costs.length) {
+        if (suctionNext) suctionNext.textContent = "Maxed";
+        if (suctionRemaining) suctionRemaining.textContent = "0";
+        if (suctionFill) suctionFill.style.width = "100%";
+        return;
+      }
+      const next = costs[suctionLevel];
+      const remaining = costs.slice(suctionLevel).reduce((sum, n) => sum + n, 0);
+      if (suctionNext) suctionNext.textContent = formatNum(next);
+      if (suctionRemaining) suctionRemaining.textContent = formatNum(remaining);
+      if (suctionFill) {
+        const pct = (suctionLevel / costs.length) * 100;
+        suctionFill.style.width = `${pct}%`;
+      }
+    }
+
+    function renderDock() {
+      const result = hub.querySelector("[data-dock-result]");
+      const grid = hub.querySelector("[data-dock-grid]");
+      hub.querySelectorAll("[data-dock-level]").forEach((btn) => {
+        const level = Number(btn.getAttribute("data-dock-level"));
+        btn.setAttribute("aria-pressed", level === dockLevel ? "true" : "false");
+      });
+      const shape = shapes[Math.min(dockLevel, shapes.length - 1)] || "";
+      const label = shapeLabels[Math.min(dockLevel, shapeLabels.length - 1)] || shape;
+      const match = String(shape).match(/(\d+)\s*x\s*(\d+)/i);
+      const n = match ? Number(match[1]) : 3;
+      const round = /round/i.test(shape);
+      if (result) result.textContent = label;
+      if (dockTiles) {
+        const tileCounts = [9, 21, 25, 37];
+        dockTiles.textContent = `${tileCounts[Math.min(dockLevel, tileCounts.length - 1)] || n * n} tiles`;
+      }
+      if (!grid) return;
+      // Use a fixed 7×7 blueprint with active cells for round/square fidelity.
+      const size = 7;
+      const center = 3;
+      grid.style.setProperty("--n", String(size));
+      grid.classList.toggle("is-round", false);
+      grid.innerHTML = "";
+      const isActive = (r, c) => {
+        const dr = Math.abs(r - center);
+        const dc = Math.abs(c - center);
+        if (dockLevel === 0) return dr <= 1 && dc <= 1;
+        if (dockLevel === 1) return dr <= 2 && dc <= 2 && !(dr === 2 && dc === 2);
+        if (dockLevel === 2) return dr <= 2 && dc <= 2;
+        return dr * dr + dc * dc <= 10;
+      };
+      for (let r = 0; r < size; r += 1) {
+        for (let c = 0; c < size; c += 1) {
+          const cell = document.createElement("span");
+          if (isActive(r, c)) cell.classList.add("is-active");
+          if (r === center && c === center) cell.classList.add("is-center");
+          grid.appendChild(cell);
+        }
+      }
+    }
+
+    function render() {
+      syncCards();
+      const checked = checkedIds();
+      updateProgressBar(checked.length, boxes.length);
+      applyFilter();
+      renderSuction();
+      renderDock();
+      save();
+    }
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(key) || "null");
+      if (saved && Array.isArray(saved.checked)) setChecked(saved.checked);
+      if (saved && Number.isInteger(saved.suctionLevel)) {
+        suctionLevel = Math.max(0, Math.min(4, saved.suctionLevel));
+      }
+      if (saved && Number.isInteger(saved.dockLevel)) {
+        dockLevel = Math.max(0, Math.min(3, saved.dockLevel));
+      }
+    } catch (_) {}
+
+    root.querySelectorAll("[data-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filter = btn.getAttribute("data-filter") || "all";
+        root.querySelectorAll("[data-filter]").forEach((other) => {
+          other.setAttribute("aria-pressed", other === btn ? "true" : "false");
+        });
+        applyFilter();
+      });
+    });
+
+    root.querySelectorAll("[role='tab'][data-category]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        category = btn.getAttribute("data-category") || "automation";
+        root.querySelectorAll("[role='tab'][data-category]").forEach((other) => {
+          other.setAttribute("aria-selected", other === btn ? "true" : "false");
+        });
+        applyFilter();
+      });
+    });
+
+    root.querySelector("[data-clear-filters]")?.addEventListener("click", () => {
+      filter = "all";
+      root.querySelectorAll("[data-filter]").forEach((btn) => {
+        btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === "all" ? "true" : "false");
+      });
+      applyFilter();
+    });
+
+    hub.querySelectorAll("[data-suction-level]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        suctionLevel = Math.max(0, Math.min(4, Number(btn.getAttribute("data-suction-level")) || 0));
+        render();
+      });
+    });
+    hub.querySelectorAll("[data-dock-level]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        dockLevel = Math.max(0, Math.min(3, Number(btn.getAttribute("data-dock-level")) || 0));
+        render();
+      });
+    });
+
+    root.querySelector("[data-reset]")?.addEventListener("click", () => {
+      setChecked([]);
+      filter = "all";
+      category = "automation";
+      root.querySelectorAll("[data-filter]").forEach((btn) => {
+        btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === "all" ? "true" : "false");
+      });
+      root.querySelectorAll("[role='tab'][data-category]").forEach((btn) => {
+        btn.setAttribute(
+          "aria-selected",
+          btn.getAttribute("data-category") === "automation" ? "true" : "false",
+        );
+      });
+      render();
+    });
+
+    cards.forEach((card) => {
+      card.addEventListener("click", () => {
+        const id = card.getAttribute("data-item-card");
+        const box = root.querySelector(`[data-item="${id}"]`);
+        if (!box) return;
+        box.checked = !box.checked;
+        render();
+      });
+    });
+
+    render();
+  })();
+</script>

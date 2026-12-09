@@ -1,0 +1,113 @@
+# BUILD_AUDIT
+
+- **Result**: PASS
+- **Built at (UTC)**: 2026-12-09T15:43:16.766Z
+- **Route tag**: [母站子目录承接]
+- **siteMode**: content
+- **Domain**: mother-guides.example
+- **pathPrefix**: `/games/nebula-haulers`
+- **Monetization**: AdSense
+- **Content mix target**: 15-20 guides (DEMO currently has 3)
+- **showTodoPlaceholders**: true
+- **feed.xml**: ok
+- **_headers**: present
+
+## themeTokens
+
+- **geometryLanguage**: `sci-fi / automation hard corners`
+- **geometryRationale**: `Fictional hauler / logistics sim. Hard micro-radius and 1px line frames match a terminal/automation UI; no soft capsule radii.`
+- **canvas**: `#07111f`
+- **surface**: `#0f1c2e`
+- **text**: `#e8eef7`
+- **muted**: `#9db0c7`
+- **primaryAccent**: `#22D3EE`
+- **secondaryAccent**: `#38BDF8`
+- **borderSubtle**: `#243447`
+- **borderAccent**: `#22D3EE`
+- **borderWidth**: `1px`
+- **radiusLg**: `4px`
+- **radiusMd**: `4px`
+- **radiusSm**: `2px`
+- **fontDisplay**: `Inter, ui-sans-serif, system-ui, sans-serif`
+- **fontBody**: `Inter, ui-sans-serif, system-ui, sans-serif`
+- **fontMono**: `ui-monospace, SFMono-Regular, Menlo, monospace`
+- **header**: `rgb(7 17 31 / 0.92)`
+- **shadow**: `0 12px 32px rgb(0 0 0 / 0.35)`
+- **onAccent**: `#082f49`
+
+## 9 hard checks
+
+| # | Check | Result | Detail |
+| --- | --- | --- | --- |
+| 1 | Dead links (anchors + assets) | PASS | 98 checked, 0 broken |
+| 2 | Orphan pages | PASS | every published HTML page has >=1 inbound link |
+| 3 | Trailing slash consistency | PASS | canonical, sitemap, and internal links use trailing slash |
+| 4 | Blank categories / empty tool modules | PASS | Beginner:ok, Settings:ok, Economy:ok |
+| 5 | Schema parse + WebApplication free offers | PASS | pages=8, article schemas=3 |
+| 6 | 404/search noindex and sitemap exclusion | PASS | ok |
+| 7 | Homepage dilution (ledger <=10, word count) | PASS | ledgerRows=0, homepageWords≈175 |
+| 8 | Mobile/perf (img attrs, _headers) | PASS | _headers=true; 2 images checked, 0 issues |
+| 9 | Visual themeTokens consistency | PASS | token vars present; 0 hardcoded radius class hits |
+
+## Parsed Markdown / JSON inventory
+
+| File | Slug | Status | updated_at |
+| --- | --- | --- | --- |
+| nebula-haulers-beginner-guide.md | nebula-haulers-beginner-guide | published | 2026-12-01 |
+| nebula-haulers-best-settings.md | nebula-haulers-best-settings | published | 2026-12-05 |
+| nebula-haulers-money-guide.md | nebula-haulers-money-guide | published | 2026-12-08 |
+
+
+## JSON-LD @graph types seen
+
+CollectionPage, ItemList, BreadcrumbList, WebPage, Article, Organization, HowTo, FAQPage, WebSite
+
+## CTR titles
+
+| File | Title | Result | Why |
+| --- | --- | --- | --- |
+| category/beginner/index.html | Beginner Guides / Nebula Haulers (Mother Hub Slice) | PASS | ok |
+| category/economy/index.html | Economy Guides / Nebula Haulers (Mother Hub Slice) | PASS | ok |
+| category/settings/index.html | Settings Guides / Nebula Haulers (Mother Hub Slice) | PASS | ok |
+| guides/nebula-haulers-beginner-guide/index.html | Nebula Haulers Beginner Guide (2026) | PASS | ok |
+| guides/nebula-haulers-best-settings/index.html | Nebula Haulers Best FPS Settings 2026 | PASS | ok |
+| guides/nebula-haulers-money-guide/index.html | Nebula Haulers Money Guide (2026) | PASS | ok |
+| index.html | Nebula Haulers Guide 2026 | PASS | ok |
+| search/index.html | Search guides / Nebula Haulers (Mother Hub Slice) | PASS | ok |
+
+## Meta description lengths (honest)
+
+Target band is **145–158** characters. Outside the band is reported, not silently padded.
+
+- `category/beginner/index.html`: 81 chars (target 145–158)
+- `category/economy/index.html`: 80 chars (target 145–158)
+- `category/settings/index.html`: 81 chars (target 145–158)
+- `guides/nebula-haulers-beginner-guide/index.html`: 121 chars (target 145–158)
+- `guides/nebula-haulers-best-settings/index.html`: 118 chars (target 145–158)
+- `guides/nebula-haulers-money-guide/index.html`: 117 chars (target 145–158)
+- `index.html`: 118 chars (target 145–158)
+
+## Homepage dilution
+
+- Ledger rows (`data-ledger-row`): **0** (max 10)
+- Homepage word estimate: **175**
+
+
+## IMAGE_TODO
+
+2 marker(s) in `content/`.
+
+| File | Timestamp | Snippet |
+| --- | --- | --- |
+| nebula-haulers-beginner-guide.md | 01:23 | YouTube timestamp 01:23 - Bracket Mk I scanner selected on the Port Vesper fitting wall, cargo mass readout visible at the right edge |
+| nebula-haulers-best-settings.md | 04:16 | YouTube timestamp 04:16 - Graphics menu with Volumetric Nebula highlighted and the frame-time counter in the corner of the Port Vesper hangar |
+
+## Internal links
+
+- HTML files: 8
+- Root-relative links checked: 98
+- Broken: 0
+
+## Problems
+
+- none

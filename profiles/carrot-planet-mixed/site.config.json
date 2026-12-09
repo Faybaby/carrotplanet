@@ -1,0 +1,66 @@
+{
+  "siteName": "Carrot Planet Guide",
+  "domain": "carrotplanetguide.com",
+  "domainPurchase": "confirmed",
+  "domainNote": "",
+  "primaryKeyword": "Carrot Planet wiki",
+  "gameName": "Carrot Planet",
+  "steamAppId": "5520870",
+  "steamUrl": "https://store.steampowered.com/app/5520870/Carrot_Planet/",
+  "demoAppId": "5533940",
+  "developer": "Carrot Cult",
+  "publisher": "Carrot Cult",
+  "accentColor": "#F07800",
+  "themeMode": "dark",
+  "gscVerification": "",
+  "ga4Id": "",
+  "showTodoPlaceholders": false,
+  "siteMode": "mixed",
+  "routeTag": "[工具+撰写混用站]",
+  "pathPrefix": "",
+  "monetization": "AdSense",
+  "contentMixTarget": "1 homepage interactive checklist + 1 compact ledger + 10 to 15 guides (this pack: 15)",
+  "patchLabel": "Demo Update 3.1 (includes 3.2)",
+  "forbidSteamStoreLinks": true,
+  "authoritativeOutbound": "https://store.steampowered.com/news/app/5520870/",
+  "friendLinks": [],
+  "themeTokens": {
+    "geometryLanguage": "cozy farming / cartoon co-op soft radii",
+    "geometryRationale": "Steam header and screenshots for App 5520870 show cozy cartoon space-rabbit farming with orange carrots and green fields on a deep night sky. Prompt 05 cozy/cartoon lane: cards 12–16px, buttons 8–10px, pill tags. Locked one soft system; not hard automation corners.",
+    "canvas": "#14162E",
+    "surface": "#1C1E3C",
+    "text": "#F5F0E8",
+    "muted": "#A8B8C9",
+    "primaryAccent": "#F07800",
+    "secondaryAccent": "#48A800",
+    "borderSubtle": "#34325A",
+    "borderAccent": "#F07800",
+    "borderWidth": "1px",
+    "radiusLg": "14px",
+    "radiusMd": "10px",
+    "radiusSm": "9999px",
+    "fontDisplay": "Inter, ui-sans-serif, system-ui, sans-serif",
+    "fontBody": "Inter, ui-sans-serif, system-ui, sans-serif",
+    "fontMono": "ui-monospace, SFMono-Regular, Menlo, monospace",
+    "header": "rgb(20 22 46 / 0.92)",
+    "shadow": "0 14px 36px rgb(0 0 0 / 0.32)",
+    "onAccent": "#1A0A00"
+  },
+  "categories": [
+    {
+      "id": "Guides",
+      "name": "Guides",
+      "slug": "guides"
+    },
+    {
+      "id": "Tools",
+      "name": "Tools",
+      "slug": "tools"
+    },
+    {
+      "id": "Settings",
+      "name": "Settings",
+      "slug": "settings"
+    }
+  ]
+}

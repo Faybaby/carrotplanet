@@ -1,0 +1,95 @@
+---
+import SearchBox from "./SearchBox.astro";
+import { categoriesWithGuides, guideArticleNumber, guidePath, guidesInContentOrder, type Guide } from "../lib/guides";
+import { siteConfig, sitePath } from "../lib/config";
+
+interface Props {
+  guides: Guide[];
+}
+
+const { guides } = Astro.props;
+const categories = categoriesWithGuides(guides);
+const ordered = siteConfig.isTool ? [] : await guidesInContentOrder();
+const initials = siteConfig.gameName
+  .split(/\s+/)
+  .filter(Boolean)
+  .slice(0, 2)
+  .map((word) => word[0])
+  .join("")
+  .toUpperCase();
+const home = sitePath("/");
+const showCategories = !siteConfig.isTool;
+const toolLinks = shouldShowToolNav();
+function shouldShowToolNav() {
+  if (!siteConfig.isTool) return [] as Array<[string, string]>;
+  if (siteConfig.monetization === "Affiliate") {
+    return [["/", "Tool"]] as Array<[string, string]>;
+  }
+  return [
+    ["/", "Compare"],
+    ["/help/presets/", "Presets"],
+    ["/help/faq/", "FAQ"],
+    ["/help/patch-notes/", "Patch notes"],
+  ] as Array<[string, string]>;
+}
+
+const pathname = Astro.url.pathname;
+const currentGuide = ordered.find((guide) => {
+  const path = guidePath(guide).replace(/\/$/, "");
+  const here = pathname.replace(/\/$/, "");
+  return here === path || here.endsWith(path);
+});
+const readingHref = currentGuide
+  ? `${sitePath("/read/")}#article-${guideArticleNumber(currentGuide, ordered)}`
+  : sitePath("/read/");
+---
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:px-6 lg:flex-row lg:items-center">
+    <div class="flex items-center justify-between gap-4">
+      <a href={home} class="flex items-center gap-2 font-semibold text-[var(--text-main)] no-underline">
+        <span class="brand-mark grid h-8 w-8 place-items-center text-sm font-bold" aria-hidden="true">
+          {initials}
+        </span>
+        <span>{siteConfig.siteName}</span>
+      </a>
+    </div>
+    <nav class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm" aria-label="Primary">
+      {
+        siteConfig.isTool ? (
+          toolLinks.map(([href, label]) => (
+            <a class="font-medium no-underline" href={sitePath(href)}>
+              {label}
+            </a>
+          ))
+        ) : (
+          <>
+            {siteConfig.isMixed && (
+              <a class="font-medium no-underline" href={sitePath("/tools/upgrade-machine-unlock-checklist/#tool")}>
+                Checklist
+              </a>
+            )}
+            {categories.map(({ category }) => (
+              <a class="font-medium no-underline" href={sitePath(`/category/${category.slug}/`)}>
+                {category.name}
+              </a>
+            ))}
+          </>
+        )
+      }
+      {!(siteConfig as any).forbidSteamStoreLinks && (
+        <a class="font-medium no-underline" href={siteConfig.steamUrl} rel="noopener noreferrer">Steam</a>
+      )}
+    </nav>
+    <div class="flex items-center gap-2 lg:ml-auto lg:w-auto">
+      <a class="theme-chip" href={readingHref}>Reading mode</a>
+      <button type="button" class="theme-chip" data-theme-toggle aria-label="Toggle day and night theme">
+        Day / Night
+      </button>
+      <div class="lg:w-72">
+        <SearchBox />
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,72 @@
+{
+  "game": "Nebula Haulers",
+  "demo": true,
+  "notice": "DEMO mixed-site ledger. Labels come from the fictional Nebula Haulers guide pack only. No unpublished numeric formulas.",
+  "version": {
+    "label": "Demo v0.9.4"
+  },
+  "presets": [
+    {
+      "id": "rust-ice",
+      "label": "Rust-Ice Run loop",
+      "notes": "Scanner fitted, short Vesper contract twice before upgrades."
+    },
+    {
+      "id": "ice-fps",
+      "label": "Dense-ice FPS pass",
+      "notes": "Cut volumetric ice and shadows first; keep scanner readable."
+    }
+  ],
+  "ledger": [
+    {
+      "name": "Rust-Ice Run",
+      "kind": "contract",
+      "source": "beginner guide"
+    },
+    {
+      "name": "Port Vesper",
+      "kind": "hub",
+      "source": "beginner guide"
+    },
+    {
+      "name": "Bracket Mk I scanner",
+      "kind": "fitting",
+      "source": "beginner guide"
+    },
+    {
+      "name": "Skiff starter ship",
+      "kind": "hull",
+      "source": "beginner guide"
+    },
+    {
+      "name": "Ion Pellets",
+      "kind": "fuel",
+      "source": "beginner guide"
+    },
+    {
+      "name": "Cinder Arc",
+      "kind": "hazard lane",
+      "source": "beginner guide"
+    },
+    {
+      "name": "Dense ice FPS preset",
+      "kind": "settings",
+      "source": "settings guide"
+    },
+    {
+      "name": "Vesper credit contracts",
+      "kind": "economy",
+      "source": "money guide"
+    },
+    {
+      "name": "Fuel scoop priority",
+      "kind": "upgrade",
+      "source": "beginner guide"
+    },
+    {
+      "name": "Pirate lane delay",
+      "kind": "risk rule",
+      "source": "money guide"
+    }
+  ]
+}

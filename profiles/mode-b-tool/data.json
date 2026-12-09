@@ -1,0 +1,593 @@
+{
+  "game": "AFK Throne",
+  "game_localized": {
+    "schinese": "挂机王座",
+    "tchinese": "掛機王座",
+    "japanese": "放置の王座",
+    "koreana": "방치왕좌",
+    "russian": "Трон AFK"
+  },
+  "app_id": 5588000,
+  "demo_app_id": 5642070,
+  "developer": "Ascending Games",
+  "publisher": "Ascending Games",
+  "official_links": {
+    "store": "https://store.steampowered.com/app/5588000/AFK_Throne/",
+    "demo_store": "https://store.steampowered.com/app/5642070/AFK_Throne_Demo/",
+    "website": "https://ascendinggames.com/",
+    "discord": "https://discord.gg/XdvqgZA9gq",
+    "support_email": "knoring@foxmail.com"
+  },
+  "domain": "待确认",
+  "tool_form": "gear_affix_compare_and_rune_board_checker",
+  "tool_form_label_zh": "交互计算器 / 配装模拟器（Gear Affix Compare + Rune Board Synergy Checker；可扩展 Pet Hatchery）",
+  "dedicated_server_applicable": false,
+  "dedicated_server_notes": "不适用建服形态：Steam categories 无 Dedicated Server；Valve Dedicated Servers List 无条目；商店要求联网+Steam 登录的官方 hosted 在线服务，非自建 DS。",
+  "version": {
+    "label": "Demo 已上线 / 正式版预发售（待核实正式版号）",
+    "demo_release": "Nov 27, 2026",
+    "full_planned_release": "Dec 30, 2026",
+    "patch_build": null,
+    "patch_notes": "[待验证] Steam News API count=0；商店新闻页无补丁公告",
+    "alignment_note": "本包对齐商店英文文案与 Demo 讨论区（采集日 2026-12-09 CST），非游戏内 datamine。"
+  },
+  "core_keywords": [
+    "afk throne gear",
+    "afk throne rune board",
+    "afk throne pet hatchery"
+  ],
+  "seo_p0": [
+    "afk throne gear",
+    "afk throne rune board",
+    "afk throne pet hatchery"
+  ],
+  "pain_points": [
+    "Compare gear affixes across 8 quality tiers / 8 slots and decide upgrades (store markets side-by-side compare + right-click equip).",
+    "Plan shared 6-Slot Team Rune Board set synergies vs per-hero Combat Talent trees.",
+    "Understand Forge ops: fuse / reforge / gems / Legendary Powers / 12-rank Masterworking / Sanctification.",
+    "Model Hatchery egg mutations (Blue -> Purple -> Ancient Red) and Codex/Prismatic chase.",
+    "Clarify demo to full progress wipe and trading/identify rules for Mythic / Market items."
+  ],
+  "competitor_gap": "截至采集日未发现 AFK Throne 专用 Gear/Rune/Pet 计算器。SERP 上 Deskrawl / Task Bar Hero 等桌面放置工具属于其他游戏，数值不可复用。官方仅有商店机制文案，无公开 affix 区间表或符文套装表。",
+  "gear": {
+    "quality_tiers": {
+      "count": 8,
+      "range_official": "Crude -> Mythic",
+      "named_endpoints": [
+        "Crude",
+        "Mythic"
+      ],
+      "full_ordered_list": null,
+      "notes": "[待验证] 商店仅写 eight quality tiers from Crude to Mythic，未公布中间 6 档官方英文原词完整名单。",
+      "sources": [
+        "steam_store_5588000",
+        "steam_appdetails_5588000",
+        "steam_store_5642070"
+      ]
+    },
+    "slots": {
+      "count": 8,
+      "names": null,
+      "notes": "[待验证] 商店确认 eight gear slots，未列出各槽位官方英文名。",
+      "sources": [
+        "steam_store_5588000",
+        "steam_appdetails_5588000"
+      ]
+    },
+    "affixes": {
+      "compare_ui": "comparing affixes side-by-side",
+      "equip_action": "equipping upgrades with a single right-click",
+      "affix_pool": null,
+      "roll_ranges": null,
+      "notes": "[待验证] 无公开 affix 名称列表/掷骰区间；禁止用 Deskrawl 等他游数值填表。",
+      "sources": [
+        "steam_store_5588000"
+      ]
+    },
+    "sources": [
+      "steam_store_5588000",
+      "steam_appdetails_5588000"
+    ]
+  },
+  "forge": {
+    "name": "Forge",
+    "operations": [
+      {
+        "key": "fuse",
+        "label": "fuse",
+        "detail": null,
+        "status": "official_named",
+        "notes": "商店列名；具体材料/成功率 [待验证]"
+      },
+      {
+        "key": "reforge",
+        "label": "reforge",
+        "detail": null,
+        "status": "official_named",
+        "notes": "商店列名；具体规则 [待验证]"
+      },
+      {
+        "key": "socket_gems",
+        "label": "socket gems",
+        "detail": null,
+        "status": "official_named",
+        "notes": "商店列名；宝石表 [待验证]"
+      },
+      {
+        "key": "extract_legendary_powers",
+        "label": "extract Legendary Powers",
+        "detail": null,
+        "status": "official_named",
+        "notes": "商店列名；可提取对象与损耗 [待验证]"
+      },
+      {
+        "key": "masterworking",
+        "label": "Masterworking",
+        "detail": "12-rank Masterworking (+25% milestone crits)",
+        "status": "official_partial",
+        "notes": "官方文案确认 12-rank 与 +25% milestone crits 措辞；各 rank 消耗、哪些 rank 触发 milestone、crit 计算方式 [待验证]"
+      },
+      {
+        "key": "sanctification",
+        "label": "Sanctification",
+        "detail": "seal endgame relics through Sanctification",
+        "status": "official_named",
+        "notes": "商店列名；Sanctify Stones 关联交易；具体步骤 [待验证]"
+      }
+    ],
+    "masterworking": {
+      "max_rank": 12,
+      "milestone_crits_text": "+25% milestone crits",
+      "milestone_ranks": null,
+      "cost_table": null,
+      "formula": null,
+      "notes": "[待验证] 仅有商店短语；无逐步公式表。"
+    },
+    "sources": [
+      "steam_store_5588000",
+      "steam_store_5642070",
+      "steam_appdetails_5588000"
+    ]
+  },
+  "heroes_and_talents": {
+    "primary_attributes": [
+      "Strength",
+      "Agility",
+      "Intelligence"
+    ],
+    "signature_skills_per_hero": 3,
+    "combat_talent": {
+      "branches": 3,
+      "name": "Combat Talent",
+      "free_respec": true
+    },
+    "notes": "商店确认；各英雄名单与天赋节点数值 [待验证]",
+    "sources": [
+      "steam_store_5588000"
+    ]
+  },
+  "rune_board": {
+    "name": "Team Rune Board",
+    "slots": 6,
+    "scope": "shared (team)",
+    "synergies": "set synergies (game-changing)",
+    "set_bonus_table": null,
+    "rune_list": null,
+    "notes": "[待验证] 无公开符文名、套装件数阈值与加成数值。玩家讨论出现「队伍天赋」点不了（可能相关 UI）。",
+    "related_discussion": "https://steamcommunity.com/app/5588000/discussions/0/573807881774810694/",
+    "sources": [
+      "steam_store_5588000",
+      "steam_discussions"
+    ]
+  },
+  "hatchery": {
+    "name": "Hatchery",
+    "nests": 3,
+    "charge_method": "idling — no stamina bars",
+    "egg_example": "Rare Blue Egg",
+    "mutation_path": [
+      "Blue",
+      "Purple",
+      "Ancient Red"
+    ],
+    "mutation_notes": "商店写 Blue -> Purple -> Ancient Red double mutation；各阶段概率 [待验证]",
+    "codex": {
+      "name": "Codex",
+      "size": 100,
+      "label": "100-monster Codex"
+    },
+    "aura_look_separation": "pair any pet aura with any follower look",
+    "variants": [
+      "Prismatic"
+    ],
+    "sources": [
+      "steam_store_5588000",
+      "steam_store_5642070"
+    ]
+  },
+  "rifts": {
+    "modes": [
+      "solo",
+      "Steam friends"
+    ],
+    "doors": [
+      {
+        "name": "Safe Blue Doors",
+        "risk": "safe"
+      },
+      {
+        "name": "Danger Red Doors",
+        "risk": "high-reward"
+      }
+    ],
+    "reward_tables": null,
+    "notes": "[待验证] 无门奖励倍率表",
+    "sources": [
+      "steam_store_5588000"
+    ]
+  },
+  "trade_house": {
+    "name": "Starlight Trade House",
+    "tradable_examples": [
+      "Mythic gear",
+      "Prismatic Codices",
+      "Hero Contracts",
+      "Sanctify Stones"
+    ],
+    "features": [
+      "7-day price trends",
+      "Treasure Pavilion"
+    ],
+    "upcoming": [
+      "Steam Community Market integration"
+    ],
+    "binding_notes": "[待验证] 商店未在本轮 detailed_description 中写明 identify/equip 绑定细则；讨论区有未鉴定装备交易可见性问题",
+    "related_discussion": "https://steamcommunity.com/app/5588000/discussions/0/573808248245758102/",
+    "sources": [
+      "steam_store_5588000",
+      "steam_discussions"
+    ]
+  },
+  "upcoming_systems": {
+    "demo_playable_now": [
+      "ten chapters",
+      "8-tier Mythic loot",
+      "12-rank Masterworking & Sanctification",
+      "3-branch Combat Talents",
+      "6-slot Team Rune Board",
+      "Egg Hatchery & Monster Codex",
+      "online Co-op Rifts",
+      "Starlight Trade House"
+    ],
+    "full_release_or_updates": [
+      "World Bosses",
+      "Void Spire",
+      "Paragon Throne Keystones (four)",
+      "more heroes",
+      "Steam Community Market",
+      "Hero Wardrobe Skins",
+      "Cosmetics Shop"
+    ],
+    "demo_progress": "Demo progress resets prior to full launch.",
+    "sources": [
+      "steam_store_5642070",
+      "steam_store_5588000"
+    ]
+  },
+  "requirements": {
+    "network": "An internet connection and Steam login are required. One Steam account is one game account.",
+    "languages_interface_count": 20,
+    "pc_minimum": {
+      "os": "Windows 10 (64-bit)",
+      "cpu": "Dual-core 2.0 GHz or faster with SSE4.2 support",
+      "ram_gb": 4,
+      "gpu": "Integrated graphics with OpenGL 3.3 or DirectX 11 support",
+      "storage": "500 MB",
+      "notes": "Desktop companion game. A 1920x1080 or larger display is recommended."
+    },
+    "pc_recommended": {
+      "os": "Windows 11 (64-bit)",
+      "cpu": "Quad-core processor",
+      "ram_gb": 8,
+      "gpu": "Dedicated graphics card with DirectX 11 support",
+      "storage": "1 GB"
+    },
+    "mac_in_appdetails": "mac_requirements present on full appdetails but platforms.mac=false on store API; treat Mac support as pending verification",
+    "sources": [
+      "steam_appdetails_5588000",
+      "steam_store_5588000"
+    ]
+  },
+  "calculator_inputs": [
+    {
+      "id": "gear_slot",
+      "type": "enum",
+      "label": "Gear slot (1 of 8)",
+      "values": null,
+      "notes": "[待验证] 槽位英文名"
+    },
+    {
+      "id": "quality_tier",
+      "type": "enum",
+      "label": "Quality tier",
+      "values_partial": [
+        "Crude",
+        "Mythic"
+      ],
+      "notes": "仅端点确认；完整 8 档 [待验证]"
+    },
+    {
+      "id": "affix_rolls",
+      "type": "object[]",
+      "label": "Affix name + rolled value",
+      "notes": "[待验证] affix 池与区间"
+    },
+    {
+      "id": "masterwork_rank",
+      "type": "int",
+      "min": 0,
+      "max": 12,
+      "label": "Masterworking rank"
+    },
+    {
+      "id": "rune_board_loadout",
+      "type": "string[6]",
+      "label": "Team Rune Board occupancy",
+      "notes": "[待验证] 符文 ID"
+    },
+    {
+      "id": "hatchery_egg_tier",
+      "type": "enum",
+      "values": [
+        "Blue",
+        "Purple",
+        "Ancient Red"
+      ],
+      "label": "Egg / mutation tier"
+    },
+    {
+      "id": "hero_attribute",
+      "type": "enum",
+      "values": [
+        "Strength",
+        "Agility",
+        "Intelligence"
+      ]
+    }
+  ],
+  "calculator_outputs": [
+    {
+      "id": "affix_delta",
+      "label": "Side-by-side affix delta vs equipped",
+      "formula_status": "[待验证]"
+    },
+    {
+      "id": "upgrade_recommend",
+      "label": "Keep / replace recommendation",
+      "formula_status": "[待验证] — 前端可先做 UI 差值，数值权重待补"
+    },
+    {
+      "id": "masterwork_milestone_hint",
+      "label": "Whether +25% milestone crits text applies",
+      "formula_status": "官方短语可用；触发 rank [待验证]"
+    },
+    {
+      "id": "rune_set_synergy",
+      "label": "Active set synergies on 6-Slot Team Rune Board",
+      "formula_status": "[待验证]"
+    },
+    {
+      "id": "hatchery_mutation_odds",
+      "label": "Mutation chance Blue->Purple->Ancient Red",
+      "formula_status": "[待验证]"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "masterworking_milestone_crits",
+      "expression": null,
+      "official_copy": "push 12-rank Masterworking (+25% milestone crits)",
+      "status": "[待验证] 详细公式",
+      "sources": [
+        "steam_store_5588000"
+      ]
+    },
+    {
+      "id": "hatchery_double_mutation",
+      "expression": null,
+      "official_copy": "Blue -> Purple -> Ancient Red double mutation",
+      "status": "[待验证] 概率与条件",
+      "sources": [
+        "steam_store_5588000"
+      ]
+    },
+    {
+      "id": "gear_affix_compare",
+      "expression": null,
+      "official_copy": "comparing affixes side-by-side",
+      "status": "[待验证] 比较字段与评分权重",
+      "sources": [
+        "steam_store_5588000"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does AFK Throne Demo progress carry over to the full game?",
+      "a": "No. Official Demo store copy states: \"Demo progress resets prior to full launch.\"",
+      "evidence_urls": [
+        "https://store.steampowered.com/app/5642070/AFK_Throne_Demo/"
+      ],
+      "official_terms": [
+        "Demo",
+        "full launch"
+      ]
+    },
+    {
+      "q": "How many gear quality tiers and gear slots are there?",
+      "a": "Official store copy: eight quality tiers from Crude to Mythic across eight gear slots, with side-by-side affix compare and right-click equip.",
+      "evidence_urls": [
+        "https://store.steampowered.com/app/5588000/AFK_Throne/"
+      ],
+      "official_terms": [
+        "Crude",
+        "Mythic",
+        "affixes"
+      ]
+    },
+    {
+      "q": "What can I do at the Forge?",
+      "a": "Official systems named: fuse, reforge, socket gems, extract Legendary Powers, 12-rank Masterworking (+25% milestone crits), and Sanctification.",
+      "evidence_urls": [
+        "https://store.steampowered.com/app/5588000/AFK_Throne/"
+      ],
+      "official_terms": [
+        "Forge",
+        "Legendary Powers",
+        "Masterworking",
+        "Sanctification"
+      ]
+    },
+    {
+      "q": "How does the Team Rune Board work at a high level?",
+      "a": "Official copy: a shared 6-Slot Team Rune Board triggers set synergies. Exact rune IDs and set bonus numbers are not published on the store page (pending verification).",
+      "evidence_urls": [
+        "https://store.steampowered.com/app/5588000/AFK_Throne/"
+      ],
+      "official_terms": [
+        "Team Rune Board",
+        "set synergies"
+      ]
+    },
+    {
+      "q": "Is this a self-hosted Dedicated Server game?",
+      "a": "No evidence of player Dedicated Server tooling. Steam categories list Single-player / Multi-player / Online Co-op (etc.) but not Dedicated Server; Valve Dedicated Servers List has no AFK Throne entry; play requires internet + Steam login.",
+      "evidence_urls": [
+        "https://store.steampowered.com/app/5588000/AFK_Throne/",
+        "https://steamdb.info/app/5588000/",
+        "https://developer.valvesoftware.com/wiki/Dedicated_Servers_List"
+      ],
+      "official_terms": [
+        "Steam login"
+      ]
+    }
+  ],
+  "monetization": {
+    "type": "display_ads",
+    "primary": "展示广告（Gear Affix Compare / Rune Board 高停留计算器页）",
+    "secondary": "可选联盟：仅当后续做 Trade House 物价相关内容时再评估；非建服页，不以 Hostinger/GPortal/Shockbyte 为主推",
+    "notes": "F2P 游戏本身含 privilege card / monthly card / cosmetics（商店）；工具站变现与游戏内购分离。"
+  },
+  "pending_verification": [
+    "中间 6 档 quality tier 官方英文全名（仅确认 Crude…Mythic）",
+    "8 个 gear slot 官方英文名",
+    "affix 池、掷骰区间、评分权重",
+    "Masterworking 各 rank 消耗与 milestone 触发档位（仅有 +25% milestone crits 文案）",
+    "fuse/reforge/gem/Legendary Power/Sanctification 详细公式与材料表",
+    "Team Rune Board 符文列表与 set synergy 数值",
+    "Hatchery 突变概率与 nest 充能时间",
+    "Rift Blue/Red Door 奖励倍率",
+    "正式版 build/version 号与补丁说明",
+    "Mac 实际发售支持（appdetails 有 mac_requirements 但 platforms.mac=false）",
+    "未鉴定装备与 Steam Community Market / Starlight Trade House 绑定细则"
+  ],
+  "do_not_use": [
+    "Deskrawl / Task Bar Hero / AFK Journey 等他游的 affix 区间与符文表",
+    "臆造的中间 quality 名称或假端口/server.cfg",
+    "把 Online Co-op 误标为 Dedicated Server 建服包"
+  ],
+  "sources": [
+    {
+      "id": "steam_store_5588000",
+      "url": "https://store.steampowered.com/app/5588000/AFK_Throne/",
+      "type": "official_store",
+      "note": "Full game store page EN; coming soon Dec 30, 2026"
+    },
+    {
+      "id": "steam_store_5642070",
+      "url": "https://store.steampowered.com/app/5642070/AFK_Throne_Demo/",
+      "type": "official_store",
+      "note": "Demo store page EN; released Nov 27, 2026"
+    },
+    {
+      "id": "steam_appdetails_5588000",
+      "url": "https://store.steampowered.com/api/appdetails?appids=5588000&l=english",
+      "type": "steam_api",
+      "local": "raw/appdetails_5588000.json"
+    },
+    {
+      "id": "steam_appdetails_5642070",
+      "url": "https://store.steampowered.com/api/appdetails?appids=5642070&l=english",
+      "type": "steam_api",
+      "local": "raw/appdetails_5642070_demo.json"
+    },
+    {
+      "id": "steam_news_api",
+      "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=5588000&count=10",
+      "type": "steam_api",
+      "note": "count=0 empty"
+    },
+    {
+      "id": "steam_news_page",
+      "url": "https://store.steampowered.com/news/app/5588000",
+      "type": "steam_news",
+      "note": "No patch notes listed"
+    },
+    {
+      "id": "steam_discussions",
+      "url": "https://steamcommunity.com/app/5588000/discussions/",
+      "type": "community",
+      "local": "raw/discussions_5588000.html"
+    },
+    {
+      "id": "steam_discussions_demo",
+      "url": "https://steamcommunity.com/app/5642070/discussions/",
+      "type": "community",
+      "note": "Redirects to Demo store; no separate forum HTML"
+    },
+    {
+      "id": "steamdb",
+      "url": "https://steamdb.info/app/5588000/",
+      "type": "third_party",
+      "note": "No Dedicated Server category; Discord https://discord.gg/XdvqgZA9gq"
+    },
+    {
+      "id": "pcgw_opensearch",
+      "url": "https://www.pcgamingwiki.com/w/api.php?action=opensearch&search=AFK%20Throne&limit=10&format=json",
+      "type": "wiki",
+      "note": "Empty — no PCGW page"
+    },
+    {
+      "id": "valve_ds_list",
+      "url": "https://developer.valvesoftware.com/wiki/Dedicated_Servers_List",
+      "type": "valve",
+      "note": "AFK Throne not listed"
+    },
+    {
+      "id": "developer_site",
+      "url": "https://ascendinggames.com/",
+      "type": "official_site",
+      "note": "Marketing only; CN name 挂机王座; no formulas"
+    },
+    {
+      "id": "desktopidle",
+      "url": "https://desktopidle.com/games/afk-throne/",
+      "type": "aggregator",
+      "note": "Repeats Steam short blurb"
+    },
+    {
+      "id": "steamstat",
+      "url": "https://steamstat.io/app/5588000",
+      "type": "aggregator",
+      "note": "Mirrors store detailed_description"
+    },
+    {
+      "id": "discord_invite",
+      "url": "https://discord.gg/XdvqgZA9gq",
+      "type": "community",
+      "note": "Invite page empty via fetch; no patch text captured"
+    }
+  ],
+  "collected_at": "2026-12-09T06:42:00+08:00",
+  "collector": "03-Tool"
+}
