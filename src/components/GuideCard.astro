@@ -1,5 +1,6 @@
 ---
-import { guidePath, type Guide } from "../lib/guides";
+import { guideArticleNumber, guidesInContentOrder, type Guide } from "../lib/guides";
+import { sitePath } from "../lib/config";
 import { cardEyebrow, cardStamp, cardTitle } from "../lib/card-topics";
 
 interface Props {
@@ -8,6 +9,8 @@ interface Props {
 
 const { guide } = Astro.props;
 const eyebrow = cardEyebrow(guide);
+const ordered = await guidesInContentOrder();
+const readingHref = `${sitePath("/read/")}#article-${guideArticleNumber(guide, ordered)}`;
 
 // 18px minimal line icons (stroke = currentColor), one per topic.
 const icons: Record<string, string> = {
@@ -42,7 +45,7 @@ const icon = icons[eyebrow.topic] || icons.beginner;
     <span>{eyebrow.label}</span>
   </p>
   <h2 class="mt-2 text-xl font-semibold leading-snug tracking-tight">
-    <a class="guide-card-link text-[var(--text-main)] no-underline hover:text-[var(--accent-primary)]" href={guidePath(guide)}>
+    <a class="guide-card-link text-[var(--text-main)] no-underline hover:text-[var(--accent-primary)]" href={readingHref}>
       {cardTitle(guide)}
     </a>
   </h2>
