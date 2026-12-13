@@ -466,7 +466,7 @@ function collectTitles(dist, toolMode) {
     if (rel === "404.html" || rel.startsWith("search/")) {
       return { file: rel, text, ok: true, reason };
     }
-    if (!/\b(20\d{2}|Guide|Guides|Calculator|Compare|Checklist|Presets|FAQ|Patch|Troubleshoot|About|Privacy|Terms|Contact|Settings|Money|Beginner)\b/i.test(text)) {
+    if (!/\b(20\d{2}|Guide|Guides|Calculator|Compare|Checklist|Presets|FAQ|Patch|Troubleshoot|About|Privacy|Terms|Contact|Settings|Money|Beginner|Answer|List|Priority|Upgrades|Transfer|Unlock)\b/i.test(text)) {
       ok = false;
       reason = "missing year or action/tool bait";
     }

@@ -14,6 +14,16 @@ function fail(message) {
   errors.push(message);
 }
 
+function decodeHtmlEntities(text) {
+  return String(text)
+    .replace(/&amp;/gi, "&")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&apos;/gi, "'");
+}
+
 function read(rel) {
   const file = path.join(dist, rel);
   if (!fs.existsSync(file)) {
@@ -248,7 +258,8 @@ if (sampleHtml) {
     }
   }
   const title = sampleHtml.match(/<title>([^<]*)<\/title>/)?.[1] ?? "";
-  if (title.length > 60) fail(`sample <title> is ${title.length} characters`);
+  const titleLen = decodeHtmlEntities(title).length;
+  if (titleLen > 60) fail(`sample <title> is ${titleLen} characters`);
   const desc = sampleHtml.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "";
   if (desc.length === 0 || desc.length > 160) fail(`sample meta description length is ${desc.length}`);
   if (!sampleHtml.includes('rel="canonical"')) fail("sample missing canonical");
@@ -298,7 +309,7 @@ for (const html of [sampleHtml, home]) {
   if (!html) continue;
   for (const match of html.matchAll(/<img\b[^>]*>/g)) {
     const tag = match[0];
-    const isHero = (tag.includes("/images/hero.png") || tag.includes("/images/hero-keyart.jpg") || tag.includes("/images/hero-day.jpg")) && tag.includes('fetchpriority="high"');
+    const isHero = (tag.includes("/images/hero.png") || tag.includes("/images/hero-keyart.jpg") || tag.includes("/images/hero-day.jpg") || tag.includes("/images/hero-day-mobile.jpg")) && tag.includes('fetchpriority="high"');
     if (isHero) continue;
     if (!tag.includes('loading="lazy"') && tag.includes("src=")) fail(`image is not lazy: ${tag.slice(0, 120)}`);
   }

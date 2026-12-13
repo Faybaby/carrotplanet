@@ -52,7 +52,7 @@ If you only played the Demo, plan to start a new save in the full game. Keep the
 
 ### Step 4: Check the release-date page for launch status
 
-Check [Carrot Planet Wishlist and Release Date](/guides/carrot-planet-release-date/) when you want the verified release status in one place. Come back to this page for the save rule: Demo progress stays in the Demo.
+Check [Carrot Planet Release Date & Launch Guide](/guides/carrot-planet-release-date/) when you want the verified release status in one place. Come back to this page for the save rule: Demo progress stays in the Demo.
 
 ## Tips & Common Mistakes
 
@@ -64,4 +64,4 @@ Check [Carrot Planet Wishlist and Release Date](/guides/carrot-planet-release-da
 
 ## Related Guides
 - [Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal](/guides/carrot-planet-beginner-bunny-terminal/)
-- [Carrot Planet Wishlist and Release Date](/guides/carrot-planet-release-date/)
+- [Carrot Planet Release Date & Launch Guide](/guides/carrot-planet-release-date/)

@@ -252,10 +252,12 @@ const cardItems = categories.flatMap((cat) =>
             <button
               type="button"
               class="unlock-card"
+              role="checkbox"
               data-check-row
               data-item-card={item.id}
+              data-item={item.id}
               data-card-category={item.category}
-              aria-pressed="false"
+              aria-checked="false"
             >
               <span class="unlock-check" aria-hidden="true">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
@@ -265,7 +267,6 @@ const cardItems = categories.flatMap((cat) =>
               <span class="unlock-card-title">{item.name}</span>
               <span class="unlock-card-blurb">{item.blurb}</span>
               {item.badge && <span class="unlock-card-badge">{item.badge}</span>}
-              <input type="checkbox" class="sr-only" value={item.id} data-item={item.id} tabindex="-1" aria-hidden="true" />
             </button>
           ))
         }
@@ -382,7 +383,6 @@ const cardItems = categories.flatMap((cat) =>
     const root = hub?.querySelector("[data-mixed-checklist]");
     if (!hub || !root) return;
 
-    const boxes = [...root.querySelectorAll("[data-item]")];
     const cards = [...root.querySelectorAll("[data-item-card]")];
     const key = "carrot-planet-mixed-checklist-v1";
     const costs = formulas.suction_power_costs || [18200, 47320, 104000, 184000];
@@ -406,24 +406,26 @@ const cardItems = categories.flatMap((cat) =>
     }
 
     function checkedIds() {
-      return boxes.filter((box) => box.checked).map((box) => box.value);
+      return cards
+        .filter((card) => card.getAttribute("aria-checked") === "true")
+        .map((card) => card.getAttribute("data-item-card"))
+        .filter(Boolean);
     }
 
     function setChecked(ids) {
       const set = new Set(ids || []);
-      boxes.forEach((box) => {
-        box.checked = set.has(box.value);
+      cards.forEach((card) => {
+        const id = card.getAttribute("data-item-card");
+        const unlocked = set.has(id);
+        card.setAttribute("aria-checked", unlocked ? "true" : "false");
+        card.classList.toggle("is-unlocked", unlocked);
       });
-      syncCards();
     }
 
     function syncCards() {
       cards.forEach((card) => {
-        const id = card.getAttribute("data-item-card");
-        const box = root.querySelector(`[data-item="${id}"]`);
-        const unlocked = Boolean(box && box.checked);
+        const unlocked = card.getAttribute("aria-checked") === "true";
         card.classList.toggle("is-unlocked", unlocked);
-        card.setAttribute("aria-pressed", unlocked ? "true" : "false");
       });
     }
 
@@ -454,9 +456,7 @@ const cardItems = categories.flatMap((cat) =>
     function applyFilter() {
       let visible = 0;
       cards.forEach((card) => {
-        const id = card.getAttribute("data-item-card");
-        const box = root.querySelector(`[data-item="${id}"]`);
-        const checked = Boolean(box && box.checked);
+        const checked = card.getAttribute("aria-checked") === "true";
         const cat = card.getAttribute("data-card-category");
         const catOk = category === "all" || cat === category;
         const statusOk =
@@ -551,7 +551,7 @@ const cardItems = categories.flatMap((cat) =>
     function render() {
       syncCards();
       const checked = checkedIds();
-      updateProgressBar(checked.length, boxes.length);
+      updateProgressBar(checked.length, cards.length);
       applyFilter();
       renderSuction();
       renderDock();
@@ -628,10 +628,8 @@ const cardItems = categories.flatMap((cat) =>
 
     cards.forEach((card) => {
       card.addEventListener("click", () => {
-        const id = card.getAttribute("data-item-card");
-        const box = root.querySelector(`[data-item="${id}"]`);
-        if (!box) return;
-        box.checked = !box.checked;
+        const unlocked = card.getAttribute("aria-checked") === "true";
+        card.setAttribute("aria-checked", unlocked ? "false" : "true");
         render();
       });
     });

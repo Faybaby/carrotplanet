@@ -1,7 +1,7 @@
 # BUILD_AUDIT
 
-- **Result**: FAIL
-- **Built at (UTC)**: 2026-12-13T12:20:40.470Z
+- **Result**: PASS
+- **Built at (UTC)**: 2026-12-13T13:11:10.444Z
 - **Route tag**: [工具+撰写混用站]
 - **siteMode**: mixed
 - **Domain**: carrotplanetguide.com
@@ -45,9 +45,9 @@
 | 4 | Blank categories / empty tool modules | PASS | categories ok; ledger rows=7 |
 | 5 | Schema parse + WebApplication free offers | PASS | pages=26, article schemas=15 |
 | 6 | 404/search noindex and sitemap exclusion | PASS | ok |
-| 7 | Homepage dilution (ledger <=10, word count) | PASS | ledgerRows=7, homepageWords≈638 |
+| 7 | Homepage dilution (ledger <=10, word count) | PASS | ledgerRows=7, homepageWords≈639 |
 | 8 | Mobile/perf (img attrs, _headers) | PASS | _headers=true; 46 images checked, 0 issues |
-| 9 | Visual themeTokens consistency | FAIL | token vars present; 0 hardcoded radius class hits |
+| 9 | Visual themeTokens consistency | PASS | token vars present; 0 hardcoded radius class hits |
 
 ## Parsed Markdown / JSON inventory
 
@@ -93,7 +93,7 @@ WebPage, BreadcrumbList, CollectionPage, ItemList, Article, Organization, HowTo,
 | guides/carrot-planet-bunnybots-dock-zone/index.html | Carrot Planet Bunnybots Guide: Best Dock Zone Layouts [2026] | PASS | ok |
 | guides/carrot-planet-conveyor-splitters/index.html | Carrot Planet Conveyor Belts Guide: Splitters [2026] | PASS | ok |
 | guides/carrot-planet-coop-host/index.html | Carrot Planet Co-op Guide: Hosting 16 Players &amp; Fix Errors | PASS | ok |
-| guides/carrot-planet-demo-vs-full-game/index.html | Does Carrot Planet Demo Save Transfer to Full Game? [Answer] | FAIL | missing year or action/tool bait |
+| guides/carrot-planet-demo-vs-full-game/index.html | Does Carrot Planet Demo Save Transfer to Full Game? [Answer] | PASS | ok |
 | guides/carrot-planet-explosive-carrots-safe-harvest/index.html | Carrot Planet Explosive Carrots Guide: Safe Harvest [2026] | PASS | ok |
 | guides/carrot-planet-giant-carrots-orders/index.html | Carrot Planet Giant Carrot Guide: Orders [Demo 2.3] | PASS | ok |
 | guides/carrot-planet-planting-mode/index.html | Carrot Planet Planting Mode Guide [Demo 3.1] | PASS | ok |
@@ -108,7 +108,7 @@ WebPage, BreadcrumbList, CollectionPage, ItemList, Article, Organization, HowTo,
 | settings/carrot-planet-controller-camera/index.html | Carrot Planet Controller Guide: TPS &amp; FPS View [2026] | PASS | ok |
 | settings/carrot-planet-voice-chat/index.html | Carrot Planet Voice Chat Settings Guide [Demo 3.1] | PASS | ok |
 | terms/index.html | Terms of Use and DMCA / Carrot Planet Guide | PASS | ok |
-| tools/upgrade-machine-unlock-checklist/index.html | Carrot Planet Bunny Terminal Upgrades: Full List &amp; Priority | FAIL | missing year or action/tool bait |
+| tools/upgrade-machine-unlock-checklist/index.html | Carrot Planet Bunny Terminal Upgrades: Full List &amp; Priority | PASS | ok |
 
 ## Meta description lengths (honest)
 
@@ -138,7 +138,7 @@ Target band is **145–158** characters. Outside the band is reported, not silen
 ## Homepage dilution
 
 - Ledger rows (`data-ledger-row`): **7** (max 10)
-- Homepage word estimate: **638**
+- Homepage word estimate: **639**
 
 
 ## IMAGE_TODO
@@ -178,9 +178,4 @@ Target band is **145–158** characters. Outside the band is reported, not silen
 
 ## Problems
 
-- sample <title> is 61 characters
-- image is not lazy: <img class="hero-keyart-bg hero-day-art" src="/images/hero-day-mobile.jpg" width="1550" height="861" alt="" fetchpriorit
-- guides/carrot-planet-demo-vs-full-game/index.html title failed CTR check: missing year or action/tool bait (Does Carrot Planet Demo Save Transfer to Full Game? [Answer])
-- tools/upgrade-machine-unlock-checklist/index.html title failed CTR check: missing year or action/tool bait (Carrot Planet Bunny Terminal Upgrades: Full List &amp; Priority)
-- css still has mixed hardcoded radii in _astro/index.xx4QiGt8.css
-- CHECK 9 FAIL: Visual themeTokens consistency — token vars present; 0 hardcoded radius class hits
+- none

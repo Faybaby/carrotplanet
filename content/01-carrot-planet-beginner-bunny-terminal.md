@@ -89,7 +89,7 @@ Online Co-op supports up to **16** players on one planet. If you join a host on 
 ## Frequently Asked Questions
 
 ### Does Carrot Planet Demo progress carry into the full game?
-No. Official Demo news states the Demo uses its own save and does not transfer into the full release. Treat Demo hours as practice for the harvest-to-**Bunny terminal** loop, then expect a fresh start after launch. Wishlist the Steam full game separately if you want launch reminders. Read [how demo saves work](/guides/carrot-planet-demo-vs-full-game/).
+No. Official Demo news states the Demo uses its own save and does not transfer into the full release. Treat Demo hours as practice for the harvest-to-**Bunny terminal** loop, then expect a fresh start after launch. The full game is already out, so open the Steam full-game page when you are ready to start a fresh save. Read [how demo saves work](/guides/carrot-planet-demo-vs-full-game/).
 
 ### Where do I buy early upgrades in Carrot Planet?
 Buy them at the **Bunny terminal**. Open the card wall, read each upgrade, then **double-click** a card to purchase right away. In Online Co-op, a teammate purchase flashes the same card and shows **+1**. Use that flash as a notice that someone in your crew already bought the card.

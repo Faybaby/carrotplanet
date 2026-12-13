@@ -1,5 +1,5 @@
 ---
-title: "Carrot Planet Wishlist and Release Date"
+title: "Carrot Planet Release Date & Launch Guide"
 slug: "/guides/carrot-planet-release-date/"
 category: "Guides"
 tags: ["Release", "Demo", "Full Game", "Wishlist"]

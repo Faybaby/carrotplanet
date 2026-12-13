@@ -1,5 +1,4 @@
 ---
-import { render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import MixedTool from "../../components/MixedTool.astro";
 import { affiliationLine, siteConfig, sitePath } from "../../lib/config";
@@ -12,17 +11,18 @@ import {
 import { firstParagraph, inlineMarkdownToHtml } from "../../lib/markdown";
 import { derivedArticleCopy, mechanicsGameVersion } from "../../lib/release";
 import { pageSchema } from "../../lib/schema";
+import { renderReadingMarkdown } from "../../lib/reading-html.mjs";
 
 const ordered = await guidesInContentOrder();
 const rendered = [];
 for (const guide of ordered) {
-  const { Content } = await render(guide);
   const markdown = guideMarkdown(guide);
   const derived = derivedArticleCopy(guide);
   const quickAnswer = derived?.quickAnswer?.trim() || guide.data.quickAnswer?.trim() || firstParagraph(markdown);
   const versionLabel = mechanicsGameVersion(guide.data.game_version);
   const num = guideArticleNumber(guide, ordered);
-  rendered.push({ guide, Content, quickAnswer, versionLabel, num });
+  const bodyHtml = await renderReadingMarkdown(markdown, num);
+  rendered.push({ guide, quickAnswer, versionLabel, num, bodyHtml });
 }
 
 const title = `Carrot Planet Guides — Continuous Reading Mode [2026]`;
@@ -56,7 +56,7 @@ const jsonLd = pageSchema({
 
     <div class="reading-stream">
       {
-        rendered.map(({ guide, Content, quickAnswer, versionLabel, num }) => (
+        rendered.map(({ guide, quickAnswer, versionLabel, num, bodyHtml }) => (
           <article class="reading-article" id={`article-${num}`} data-article={num}>
             <h1>{guide.data.title}</h1>
             <aside class="quick-answer" aria-label="Quick answer">
@@ -71,12 +71,10 @@ const jsonLd = pageSchema({
                 <MixedTool embed />
               </div>
             )}
-            <div class="prose prose-theme">
-              <Content />
-            </div>
+            <div class="prose prose-theme" set:html={bodyHtml} />
             <p class="text-sm text-[var(--text-muted)]" style="margin-top:1.5rem;">
               Open this guide:
-              <a href={sitePath(guide.data.slug.startsWith("/") ? guide.data.slug : `/guides/${guide.data.slug}/`)}>
+              <a href={sitePath(guide.data.slug.startsWith("/") ? guide.data.slug : `/guides/${guide.data.slug}/`) }>
                 {guide.data.title}
               </a>
             </p>
@@ -95,7 +93,7 @@ const jsonLd = pageSchema({
       var articles = Array.prototype.slice.call(document.querySelectorAll("[data-article]"));
       if (!articles.length) return;
 
-      // Make heading ids unique across the continuous document.
+      // IDs are already prefixed in static HTML. Skip any id that already has the article prefix.
       articles.forEach(function (section) {
         var prefix = "article-" + section.getAttribute("data-article") + "-";
         section.querySelectorAll("[id]").forEach(function (el) {

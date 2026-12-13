@@ -1,7 +1,7 @@
 # BUILD_AUDIT
 
 - **Result**: PASS
-- **Built at (UTC)**: 2026-12-09T18:47:38.902Z
+- **Built at (UTC)**: 2026-12-13T13:11:10.444Z
 - **Route tag**: [工具+撰写混用站]
 - **siteMode**: mixed
 - **Domain**: carrotplanetguide.com
@@ -39,13 +39,13 @@
 
 | # | Check | Result | Detail |
 | --- | --- | --- | --- |
-| 1 | Dead links (anchors + assets) | PASS | 602 checked, 0 broken |
+| 1 | Dead links (anchors + assets) | PASS | 831 checked, 0 broken |
 | 2 | Orphan pages | PASS | every published HTML page has >=1 inbound link |
 | 3 | Trailing slash consistency | PASS | canonical, sitemap, and internal links use trailing slash |
-| 4 | Blank categories / empty tool modules | PASS | categories ok; ledger rows=10 |
+| 4 | Blank categories / empty tool modules | PASS | categories ok; ledger rows=7 |
 | 5 | Schema parse + WebApplication free offers | PASS | pages=26, article schemas=15 |
 | 6 | 404/search noindex and sitemap exclusion | PASS | ok |
-| 7 | Homepage dilution (ledger <=10, word count) | PASS | ledgerRows=10, homepageWords≈615 |
+| 7 | Homepage dilution (ledger <=10, word count) | PASS | ledgerRows=7, homepageWords≈639 |
 | 8 | Mobile/perf (img attrs, _headers) | PASS | _headers=true; 46 images checked, 0 issues |
 | 9 | Visual themeTokens consistency | PASS | token vars present; 0 hardcoded radius class hits |
 
@@ -61,12 +61,12 @@
 | 06-carrot-planet-conveyor-splitters.md | /guides/carrot-planet-conveyor-splitters/ | published | 2026-12-10 |
 | 07-carrot-planet-bunnybots-dock-zone.md | /guides/carrot-planet-bunnybots-dock-zone/ | published | 2026-12-10 |
 | 08-carrot-planet-voice-chat.md | /settings/carrot-planet-voice-chat/ | published | 2026-12-10 |
-| 09-carrot-planet-demo-vs-full-game.md | /guides/carrot-planet-demo-vs-full-game/ | published | 2026-12-10 |
+| 09-carrot-planet-demo-vs-full-game.md | /guides/carrot-planet-demo-vs-full-game/ | published | 2026-12-13 |
 | 10-carrot-planet-slot-machine-shrines.md | /guides/carrot-planet-slot-machine-shrines/ | published | 2026-12-10 |
 | 11-carrot-planet-explosive-carrots-safe-harvest.md | /guides/carrot-planet-explosive-carrots-safe-harvest/ | published | 2026-12-10 |
 | 12-carrot-planet-controller-camera.md | /settings/carrot-planet-controller-camera/ | published | 2026-12-10 |
 | 13-carrot-planet-coop-host.md | /guides/carrot-planet-coop-host/ | published | 2026-12-10 |
-| 14-carrot-planet-release-date.md | /guides/carrot-planet-release-date/ | published | 2026-12-10 |
+| 14-carrot-planet-release-date.md | /guides/carrot-planet-release-date/ | published | 2026-12-13 |
 | 15-carrot-planet-build-messages.md | /settings/carrot-planet-build-messages/ | published | 2026-12-10 |
 
 ## Data inventory
@@ -89,15 +89,15 @@ WebPage, BreadcrumbList, CollectionPage, ItemList, Article, Organization, HowTo,
 | category/settings/index.html | Settings guides / Carrot Planet Guide | PASS | ok |
 | category/tools/index.html | Tools guides / Carrot Planet Guide | PASS | ok |
 | contact/index.html | Contact / Carrot Planet Guide | PASS | ok |
-| guides/carrot-planet-beginner-bunny-terminal/index.html | Carrot Planet Wiki: Beginner Guide [2026] | PASS | ok |
-| guides/carrot-planet-bunnybots-dock-zone/index.html | Carrot Planet Bunnybots Guide: Dock Zone [Demo 3.1] | PASS | ok |
+| guides/carrot-planet-beginner-bunny-terminal/index.html | Carrot Planet Beginner Guide: Bunny Terminal &amp; Early Tips | PASS | ok |
+| guides/carrot-planet-bunnybots-dock-zone/index.html | Carrot Planet Bunnybots Guide: Best Dock Zone Layouts [2026] | PASS | ok |
 | guides/carrot-planet-conveyor-splitters/index.html | Carrot Planet Conveyor Belts Guide: Splitters [2026] | PASS | ok |
-| guides/carrot-planet-coop-host/index.html | Carrot Planet Multiplayer Host Guide: Voice Off [2026] | PASS | ok |
-| guides/carrot-planet-demo-vs-full-game/index.html | Carrot Planet Demo vs Full Game Save Guide [2026] | PASS | ok |
+| guides/carrot-planet-coop-host/index.html | Carrot Planet Co-op Guide: Hosting 16 Players &amp; Fix Errors | PASS | ok |
+| guides/carrot-planet-demo-vs-full-game/index.html | Does Carrot Planet Demo Save Transfer to Full Game? [Answer] | PASS | ok |
 | guides/carrot-planet-explosive-carrots-safe-harvest/index.html | Carrot Planet Explosive Carrots Guide: Safe Harvest [2026] | PASS | ok |
 | guides/carrot-planet-giant-carrots-orders/index.html | Carrot Planet Giant Carrot Guide: Orders [Demo 2.3] | PASS | ok |
 | guides/carrot-planet-planting-mode/index.html | Carrot Planet Planting Mode Guide [Demo 3.1] | PASS | ok |
-| guides/carrot-planet-release-date/index.html | Carrot Planet Release Date Guide [Dec 11, 2026] | PASS | ok |
+| guides/carrot-planet-release-date/index.html | Carrot Planet Release Date: Out Dec 11, 2026 | PASS | ok |
 | guides/carrot-planet-slot-machine-shrines/index.html | Carrot Planet Slot Machine Guide: Shrine Effects [2026] | PASS | ok |
 | guides/carrot-planet-vehicles-villagers-coop/index.html | Carrot Planet Co-op Guide: Vehicles &amp; Villagers [2026] | PASS | ok |
 | index.html | Carrot Planet Wiki &amp; Guides: Checklist, Co-op &amp; Builds [2026] | PASS | ok |
@@ -108,7 +108,7 @@ WebPage, BreadcrumbList, CollectionPage, ItemList, Article, Organization, HowTo,
 | settings/carrot-planet-controller-camera/index.html | Carrot Planet Controller Guide: TPS &amp; FPS View [2026] | PASS | ok |
 | settings/carrot-planet-voice-chat/index.html | Carrot Planet Voice Chat Settings Guide [Demo 3.1] | PASS | ok |
 | terms/index.html | Terms of Use and DMCA / Carrot Planet Guide | PASS | ok |
-| tools/upgrade-machine-unlock-checklist/index.html | Carrot Planet Upgrades Checklist [Demo 3.1] | PASS | ok |
+| tools/upgrade-machine-unlock-checklist/index.html | Carrot Planet Bunny Terminal Upgrades: Full List &amp; Priority | PASS | ok |
 
 ## Meta description lengths (honest)
 
@@ -123,9 +123,9 @@ Target band is **145–158** characters. Outside the band is reported, not silen
 - `guides/carrot-planet-bunnybots-dock-zone/index.html`: 129 chars (target 145–158)
 - `guides/carrot-planet-conveyor-splitters/index.html`: 139 chars (target 145–158)
 - `guides/carrot-planet-coop-host/index.html`: 140 chars (target 145–158)
-- `guides/carrot-planet-demo-vs-full-game/index.html`: 123 chars (target 145–158)
+- `guides/carrot-planet-demo-vs-full-game/index.html`: 97 chars (target 145–158)
 - `guides/carrot-planet-planting-mode/index.html`: 123 chars (target 145–158)
-- `guides/carrot-planet-release-date/index.html`: 107 chars (target 145–158)
+- `guides/carrot-planet-release-date/index.html`: 141 chars (target 145–158)
 - `guides/carrot-planet-slot-machine-shrines/index.html`: 142 chars (target 145–158)
 - `privacy/index.html`: 110 chars (target 145–158)
 - `read/index.html`: 140 chars (target 145–158)
@@ -137,8 +137,8 @@ Target band is **145–158** characters. Outside the band is reported, not silen
 
 ## Homepage dilution
 
-- Ledger rows (`data-ledger-row`): **10** (max 10)
-- Homepage word estimate: **615**
+- Ledger rows (`data-ledger-row`): **7** (max 10)
+- Homepage word estimate: **639**
 
 
 ## IMAGE_TODO
@@ -173,7 +173,7 @@ Target band is **145–158** characters. Outside the band is reported, not silen
 ## Internal links
 
 - HTML files: 26
-- Root-relative links checked: 602
+- Root-relative links checked: 831
 - Broken: 0
 
 ## Problems
