@@ -1,7 +1,7 @@
 # BUILD_AUDIT
 
 - **Result**: PASS
-- **Built at (UTC)**: 2026-12-13T13:39:02.987Z
+- **Built at (UTC)**: 2026-12-13T14:04:29.029Z
 - **Route tag**: [工具+撰写混用站]
 - **siteMode**: mixed
 - **Domain**: carrotplanetguide.com
@@ -90,7 +90,7 @@ WebPage, BreadcrumbList, CollectionPage, ItemList, Article, Organization, HowTo,
 | category/tools/index.html | Tools guides / Carrot Planet Guide | PASS | ok |
 | contact/index.html | Contact / Carrot Planet Guide | PASS | ok |
 | guides/carrot-planet-beginner-bunny-terminal/index.html | Carrot Planet Beginner Guide: Bunny Terminal &amp; Early Tips | PASS | ok |
-| guides/carrot-planet-bunnybots-dock-zone/index.html | Dock Zone Sizes &amp; Upgrade Guide | PASS | ok |
+| guides/carrot-planet-bunnybots-dock-zone/index.html | Carrot Planet Bunnybots: Dock Zone Sizes &amp; Upgrades | PASS | ok |
 | guides/carrot-planet-conveyor-splitters/index.html | Carrot Planet Conveyor Belts Guide: Splitters [2026] | PASS | ok |
 | guides/carrot-planet-coop-host/index.html | Carrot Planet Co-op Guide: Hosting 16 Players &amp; Fix Errors | PASS | ok |
 | guides/carrot-planet-demo-vs-full-game/index.html | Does Carrot Planet Demo Save Transfer to Full Game? [Answer] | PASS | ok |
