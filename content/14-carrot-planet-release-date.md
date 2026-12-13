@@ -18,40 +18,15 @@ updated_at: "2026-12-13"
 featured_image: "/images/hero-keyart.jpg"
 ---
 
-Use this page for the verified launch status. Use [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/) for the save rule. The status note above is the shared source for the current release fact.
-
 ![Carrot Planet key art showing two space rabbits and the Bunny Mothership](/images/hero-keyart.jpg)
 
-## Getting Started
+## Steam official source
 
-The Demo remains useful practice for the harvest loop. The Demo has its own save, and that progress does not carry into the full release.
+The release status on this page comes from the Steam store, checked on December 13, 2026. Demo save handling comes from the developer Demo announcement, “The Demo is OUT NOW.”
 
-| Detail | What to expect |
-| --- | --- |
-| Release status | See the verified status note at the top of this page |
-| Demo save | The Demo has its own save and does not carry into the full game |
-| **Planting mode** | Demo Update 3.1 brought **Planting mode** back from the full game |
+## What Demo players should do next
 
-## Step-by-Step Guide
-
-### Step 1: Read the verified release status
-
-Use the verified status note at the top of this page for the current release fact. Do not rely on older “planned date” wording copied from early Demo posts.
-
-### Step 2: Keep the Demo save in the Demo
-
-Play the Demo if you want to learn the harvest loop. Do not expect that Demo save to appear in the full game. Official news for “The Demo is OUT NOW” states the Demo has its own save and does not carry into the full release.
-
-### Step 3: Start a fresh save in the full game
-
-If you only played the Demo, plan a fresh full-game save. Demo Update 3.1 brought **Planting mode** back from the full game, but that does not move your Demo save forward.
-
-## Tips & Common Mistakes
-
-- Trust the verified status note on this page over older screenshots or videos.
-- The Demo has its own save and does not carry into the full game.
-- **Planting mode** in the Demo does not carry your Demo save into the full game.
-
+If you only played the Demo, start a fresh save in the full game. The Demo is still useful if you want to practice the harvest loop first. See [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/) for the comparison.
 
 ## Related Guides
 - [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/)

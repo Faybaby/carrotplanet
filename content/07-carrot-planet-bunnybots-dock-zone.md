@@ -9,7 +9,7 @@ keywords:
   - "Automation"
   - "Giant Carrots"
 target_keyword: "Carrot Planet Bunnybots"
-seo_title: "Carrot Planet Bunnybots Guide: Best Dock Zone Layouts [2026]"
+seo_title: "Dock Zone Sizes & Upgrade Guide"
 meta_description: "Bunnybot docks expand with Dock Zone: 3×3 square, 5×5 round, 5×5 square, then 7×7 round. Carrot rockets need 5% sectors mastered."
 description: "Bunnybot docks expand with Dock Zone: 3×3 square, 5×5 round, 5×5 square, then 7×7 round. Carrot rockets need 5% sectors mastered."
 quickAnswer: "Place a **Bunnybot** dock, then expand its work area with **Dock Zone**. Dock work counts whole sectors, and the shape sequence is **3×3 square**, **5×5 round**, **5×5 square**, then **7×7 round**. **Carrot rockets** on **Bunnybots** need **5%** sectors mastered."
