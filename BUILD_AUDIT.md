@@ -1,7 +1,7 @@
 # BUILD_AUDIT
 
 - **Result**: FAIL
-- **Built at (UTC)**: 2026-12-13T11:55:31.914Z
+- **Built at (UTC)**: 2026-12-13T12:20:40.470Z
 - **Route tag**: [工具+撰写混用站]
 - **siteMode**: mixed
 - **Domain**: carrotplanetguide.com

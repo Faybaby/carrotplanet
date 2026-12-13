@@ -42,6 +42,7 @@ export interface ThemeTokens {
 export interface SiteConfig {
   siteName: string;
   domain: string;
+  contactEmail?: string;
   domainPurchase: string;
   domainNote: string;
   primaryKeyword: string;
@@ -120,6 +121,8 @@ export function affiliationLine(): string {
 }
 
 export function contactEmail(): string {
+  const configured = siteConfig.contactEmail?.trim();
+  if (configured) return configured;
   return `contact@${siteConfig.domain}`;
 }
 
