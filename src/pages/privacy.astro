@@ -118,15 +118,18 @@ const isCarrotMixed = siteConfig.gameName === "Carrot Planet" && siteConfig.site
       </p>
     ) : (
       <p>
-        This deployment does not load Google Analytics.{" "}
         {
-          isCarrotMixed
-            ? null
-            : "The configuration file has an empty measurement ID."
+          isCarrotMixed ? (
+            <>This site does not currently use Google Analytics.</>
+          ) : (
+            <>
+              This deployment does not load Google Analytics. The configuration file has an empty measurement ID.
+              If the operator later adds a GA4 ID, the site will load Google’s tag, which may set cookies and
+              receive pages viewed, approximate location, and device information under
+              <a href="https://policies.google.com/privacy"> Google’s privacy policy</a>.
+            </>
+          )
         }
-        If the operator later adds a GA4 ID, the site will load Google’s tag, which may set cookies and
-        receive pages viewed, approximate location, and device information under
-        <a href="https://policies.google.com/privacy"> Google’s privacy policy</a>.
       </p>
     )
   }
