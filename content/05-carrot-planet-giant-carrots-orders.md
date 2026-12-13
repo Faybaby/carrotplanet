@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Giant Carrot Guide: Orders [Demo 2.3]"
 meta_description: "Vehicles and robots can harvest giant carrots. The Push Raker mothership order pays a fixed 10000, and order rewards no longer grow with Carrot Value."
 description: "Vehicles and robots can harvest giant carrots. The Push Raker mothership order pays a fixed 10000, and order rewards no longer grow with Carrot Value."
 quickAnswer: "Vehicles and robots can harvest **giant carrots**. The **mothership order** that asks you to collect one **giant carrot** with the **Push Raker** has a fixed reward of **10000**. **Mothership order** rewards are fixed now and no longer grow with **Carrot Value**."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/6c5924394ebff26343c708578c60f47ce78fd3e2/ss_6c5924394ebff26343c708578c60f47ce78fd3e2.1920x1080.jpg?t=1796733392"
 ---

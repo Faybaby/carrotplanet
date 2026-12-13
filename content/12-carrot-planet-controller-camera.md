@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Controller Guide: TPS & FPS View [2026]"
 meta_description: "TPS View and FPS View are the named views in Carrot Planet. Keep those view names separate from Voice chat controls in the Voice tab."
 description: "TPS View and FPS View are the named views in Carrot Planet. Keep those view names separate from Voice chat controls in the Voice tab."
 quickAnswer: "The named views are **TPS View** and **FPS View**. Use those names when you look for a view. Keep them separate from **Voice chat** controls, which are in the **Voice** tab."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/d6dc569df984c8b7861e9681db168f32f480ee0f/ss_d6dc569df984c8b7861e9681db168f32f480ee0f.1920x1080.jpg?t=1796733392"
 ---

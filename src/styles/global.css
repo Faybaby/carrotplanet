@@ -1081,6 +1081,24 @@ html:not([data-theme="light"]) .game-intro {
 .guide-card:hover {
   transform: translateY(-2px);
 }
+.guide-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+.guide-card-read-link {
+  position: relative;
+  z-index: 2;
+  font-weight: 600;
+  color: var(--accent-primary);
+  text-decoration: none;
+}
+.guide-card-read-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
 
 /* Header search: small dark keycap "/" at the right of the input. */
 .search input[data-search-input] {
@@ -1962,4 +1980,54 @@ html[data-theme="light"] .site-footer .site-footer-links a:focus-visible {
 html[data-theme="light"] .site-footer .site-footer-brand > a,
 html[data-theme="light"] .site-footer .site-footer-brand > a span {
   color: var(--text-main);
+}
+
+/* Mobile fit: keep checklist, reading mode, and long URLs inside the viewport.
+   Grid items default to min-width:auto, so nowrap tabs and wide tables were
+   stretching the column past the screen. */
+.hub-dashboard {
+  grid-template-columns: minmax(0, 1fr);
+}
+.hub-left,
+.hub-right,
+.hub-lookup,
+.hub-tabs {
+  min-width: 0;
+  max-width: 100%;
+}
+.hub-tabs {
+  overflow-x: auto;
+}
+
+.reading-shell {
+  grid-template-columns: minmax(0, 1fr);
+}
+.reading-shell > *,
+.reading-rail,
+.reading-stream,
+.reading-article,
+.reading-article .prose {
+  min-width: 0;
+  max-width: 100%;
+}
+.prose .overflow-x-auto {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.prose a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (min-width: 960px) {
+  .reading-shell {
+    grid-template-columns: 16.5rem minmax(0, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .hub-dashboard {
+    grid-template-columns: minmax(0, 1.95fr) minmax(17rem, 0.95fr);
+  }
 }

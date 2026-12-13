@@ -1,11 +1,13 @@
 ---
 import PageLayout from "../layouts/PageLayout.astro";
 import { contactEmail, siteConfig } from "../lib/config";
+import { adsenseEnabled } from "../lib/adsense.mjs";
 
 const title = "Privacy Policy";
 const description = `Privacy policy for ${siteConfig.siteName}: cookies, server logs, client-side search, and third-party advertising.`;
 const email = contactEmail();
 const analyticsOn = siteConfig.ga4Id.trim().length > 0;
+const isCarrotMixed = siteConfig.gameName === "Carrot Planet" && siteConfig.siteMode === "mixed";
 ---
 
 <PageLayout title={title} description={description} path="/privacy/">
@@ -13,8 +15,8 @@ const analyticsOn = siteConfig.ga4Id.trim().length > 0;
   <p>
     This policy describes how {siteConfig.siteName} ({siteConfig.domain}) handles information when you read
     guides for {siteConfig.gameName}. The site is a static publication. It does not offer accounts, comments,
-    or a checkout. This policy is a working template for an independent fan site and is not legal advice.
-    Last updated December 8, 2026.
+    or a checkout.
+    Last updated December 13, 2026.
   </p>
 
   {
@@ -30,8 +32,12 @@ const analyticsOn = siteConfig.ga4Id.trim().length > 0;
 
   <h2>Who we are</h2>
   <p>
-    {siteConfig.siteName} is an independent fan publication. It is not {siteConfig.developer} and it is not
-    {siteConfig.publisher}. Privacy questions go to <a href={`mailto:${email}`}>{email}</a>.
+    {
+      siteConfig.developer === siteConfig.publisher
+        ? `This is an independent fan site. It is not affiliated with ${siteConfig.developer}.`
+        : `This is an independent fan site. It is not affiliated with ${siteConfig.developer} or ${siteConfig.publisher}.`
+    }
+    Privacy questions go to <a href={`mailto:${email}`}>{email}</a>.
   </p>
 
   <h2>Information this site processes</h2>
@@ -52,6 +58,35 @@ const analyticsOn = siteConfig.ga4Id.trim().length > 0;
     </li>
   </ul>
   <p>We do not ask for Steam passwords, payment cards, or government ID numbers.</p>
+
+  {
+    isCarrotMixed && (
+      <>
+        <h2 id="browser-storage">Browser storage</h2>
+        <p>
+          This site keeps two small settings in your browser’s localStorage so they are remembered on your
+          next visit:
+        </p>
+        <ul>
+          <li>
+            <strong><code>carrot-planet-mixed-checklist-v1</code></strong> saves your progress in the Bunny
+            Terminal upgrade checklist: which upgrade items you have ticked, and the Suction Power and
+            Dock Zone levels you selected. The homepage reads the ticked items to show your progress badge.
+          </li>
+          <li>
+            <strong><code>cp-theme</code></strong> saves your day or night theme choice
+            (<code>light</code> or <code>dark</code>) so pages open with the theme you picked.
+          </li>
+        </ul>
+        <p>
+          Clearing this site’s browser data (site data or localStorage) resets these settings: the checklist
+          starts empty and pages return to the default theme. The checklist’s Reset Progress button clears
+          the ticked items.
+        </p>
+        <p>These values stay in your browser and are not sent to our servers.</p>
+      </>
+    )
+  }
 
   <h2>Cookies</h2>
   <p>
@@ -83,11 +118,23 @@ const analyticsOn = siteConfig.ga4Id.trim().length > 0;
 
   <h2>Third-party advertising</h2>
   <p>
-    Article templates reserve positions for third-party ads, including Google AdSense if the operator is
-    approved. Those positions are HTML comments until an ad script is installed, so this demo does not
-    contact an ad network by itself. When ads are enabled, the advertising partner may use cookies or
-    similar identifiers to measure impressions, limit how often you see an ad, and, where the law allows,
-    personalize ads. Google describes those technologies at
+    {
+      adsenseEnabled ? (
+        <>
+          This site loads Google AdSense to show ads. Google and its advertising partners may use cookies or
+          similar identifiers to measure impressions, limit how often you see an ad, and, where the law
+          allows, personalize ads.
+        </>
+      ) : (
+        <>
+          This site does not currently show third-party ads. Google AdSense is not enabled for this build,
+          so pages do not load an ad script and do not contact an ad network. If ads are enabled later,
+          this page will be updated, and the advertising partner may use cookies or similar identifiers to
+          measure impressions, limit how often you see an ad, and, where the law allows, personalize ads.
+        </>
+      )
+    }
+    Google describes those technologies at
     <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.
   </p>
   <p>

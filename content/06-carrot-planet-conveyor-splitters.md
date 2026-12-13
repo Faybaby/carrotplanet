@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Conveyor Belts Guide: Splitters [2026]"
 meta_description: "Connect conveyor belts to the station belt sockets, then add Splitters. If one Splitter output is blocked, items reroute to the other side."
 description: "Connect conveyor belts to the station belt sockets, then add Splitters. If one Splitter output is blocked, items reroute to the other side."
 quickAnswer: "Place **conveyor belts** outside the station pad and connect them to the station **belt sockets** so harvest returns without hand hauling. Add **Splitters** when one belt must feed two directions. After Demo Update 2.3, if one **Splitter** output is blocked, items reroute to the other side."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3e21027fca404b2abfe87aaec3df23ef88156611/ss_3e21027fca404b2abfe87aaec3df23ef88156611.1920x1080.jpg?t=1796733392"
 ---

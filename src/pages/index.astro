@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AdSlot from "../components/AdSlot.astro";
 import GuideCard from "../components/GuideCard.astro";
+import ReleaseStatus from "../components/ReleaseStatus.astro";
 import ToolHome from "../components/ToolHome.astro";
 import SearchBox from "../components/SearchBox.astro";
 import { siteConfig, sitePath } from "../lib/config";
@@ -94,7 +95,7 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
               <li>1–16 Online Co-op</li>
               <li>Incremental Automation</li>
               <li>Steam PC</li>
-              <li>Demo Live</li>
+              <ReleaseStatus variant="homepage" />
             </ul>
           </div>
         </div>

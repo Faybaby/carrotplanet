@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Co-op Guide: Vehicles & Villagers [2026]"
 meta_description: "Online Co-op supports up to 16 players. Following villagers take a spare seat on a two-seat vehicle, and Paid teleports have a 5-minute cooldown."
 description: "Online Co-op supports up to 16 players. Following villagers take a spare seat on a two-seat vehicle, and Paid teleports have a 5-minute cooldown."
 quickAnswer: "**Online Co-op** supports up to **16** players on one planet. A following **villager** jumps into a spare seat on a vehicle with two or more seats, and you keep priority for a seat. **Paid teleports** are limited to once every **5** minutes per player, and free teleports are not on that cooldown."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/e5708a1a479e36dd68d6a5645319023a8da589f3/ss_e5708a1a479e36dd68d6a5645319023a8da589f3.1920x1080.jpg?t=1796733392"
 ---

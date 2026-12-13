@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Planting Mode Guide [Demo 3.1]"
 meta_description: "Replanting a mastered sector does not lower completion. Press Q to enter Planting mode, then use Seeds, Rake, and Seedbots."
 description: "Replanting a mastered sector does not lower completion. Press Q to enter Planting mode, then use Seeds, Rake, and Seedbots."
 quickAnswer: "Replanting a **mastered sector** does not lower its completion. Press **Q** to switch into **Planting mode** (**A** on an AZERTY keyboard), then plant with **Seeds** or the **Rake**. Build a **Planting Pylon** on a **mastered sector** so nearby sectors can be planted, and use a **Seedbot Nest** when you want **Seedbots** to replant for you."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/f719fc2f3129e1dc1abf43f08cd6e4ee62952cb8/ss_f719fc2f3129e1dc1abf43f08cd6e4ee62952cb8.1920x1080.jpg?t=1796733392"
 ---

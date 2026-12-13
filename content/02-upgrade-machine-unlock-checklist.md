@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Bunny Terminal Upgrades: Full List & Priority"
 meta_description: "Use this checklist for verified Suction Power costs, Dock Zone shapes, Carrot rockets timing, and safe machine placement rules."
 description: "Use this checklist for verified Suction Power costs, Dock Zone shapes, Carrot rockets timing, and safe machine placement rules."
 quickAnswer: "Buy tool upgrades at the **Bunny terminal**, then place **machines**, **conveyor belts**, **Splitters**, and **Bunnybot** docks outside the station pad. The published numbers on this page are the **Suction Power** price chain, the **Dock Zone** shape sequence, and the **Carrot rockets** gate at **5%** sectors mastered."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/30d30952d0652d8b367fede3bd625882a235ec95/ss_30d30952d0652d8b367fede3bd625882a235ec95.1920x1080.jpg?t=1796733392"
 ---

@@ -1,11 +1,14 @@
 ---
 import PageLayout from "../layouts/PageLayout.astro";
 import { affiliationLine, contactEmail, siteConfig, sitePath } from "../lib/config";
+import { aboutReleaseSentence, getReleaseFacts } from "../lib/release";
 
 const isTool = siteConfig.isTool;
 const title = isTool ? `About ${siteConfig.siteName} (2026)` : "About";
 const description = `${siteConfig.siteName} is an unofficial fan-made ${isTool ? "tool" : "guide site"} for the Steam version of ${siteConfig.gameName}. It is not affiliated with ${siteConfig.developer}.`;
 const forbidStore = Boolean((siteConfig as any).forbidSteamStoreLinks);
+const releaseAbout = aboutReleaseSentence();
+const hasReleaseFacts = Boolean(getReleaseFacts());
 const newsUrl = (siteConfig as any).authoritativeOutbound || `https://store.steampowered.com/news/app/${siteConfig.steamAppId}/`;
 ---
 
@@ -34,7 +37,12 @@ const newsUrl = (siteConfig as any).authoritativeOutbound || `https://store.stea
       </p>
       <h2>What you will find here</h2>
       <p>
-        The Tools section has the interactive Upgrade and Machine Unlock Checklist and a short list of known facts. Guides, Tools, and Settings articles cover automation, co-op, and settings. The full game is still unreleased, with a planned store date of December 11, 2026.
+        The Tools section has the interactive Upgrade and Machine Unlock Checklist and a short list of known facts. Guides, Tools, and Settings articles cover automation, co-op, and settings.
+        {hasReleaseFacts ? (
+          <> {releaseAbout}</>
+        ) : (
+          <> The full game is still unreleased, with a planned store date of December 11, 2026.</>
+        )}
       </p>
       <h2>Who operates it</h2>
       <p>

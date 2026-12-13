@@ -9,62 +9,49 @@ keywords:
   - "Full Game"
   - "Wishlist"
 target_keyword: "Carrot Planet release date"
-seo_title: "Carrot Planet Release Date Guide [Dec 11, 2026]"
-meta_description: "The full game is planned for Dec 11, 2026. The Demo has its own save and does not carry into the full game."
-description: "The full game is planned for Dec 11, 2026. The Demo has its own save and does not carry into the full game."
-quickAnswer: "The full game is planned for **Dec 11, 2026**. The Demo has its own save and does not carry into the full game. Plan a fresh save when the full game launches."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
-updated_at: "2026-12-10"
+seo_title: "Carrot Planet Release Date: Out Dec 11, 2026"
+meta_description: "Carrot Planet released December 11, 2026. Demo saves do not transfer. See verified status and what Demo players should do next."
+description: "Carrot Planet released Dec 11, 2026. Demo saves do not transfer into the full game."
+quickAnswer: "Carrot Planet released on **December 11, 2026**. Demo saves do not transfer into the full game. Start a fresh full-game save if you only played the Demo."
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
+updated_at: "2026-12-13"
 featured_image: "/images/hero-keyart.jpg"
 ---
 
-Use this page for the planned launch date. Use [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/) for the save rule.
+Use this page for the verified launch status. Use [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/) for the save rule. The status note above is the shared source for the current release fact.
 
 ![Carrot Planet key art showing two space rabbits and the Bunny Mothership](/images/hero-keyart.jpg)
 
 ## Getting Started
 
-The full game is planned for **Dec 11, 2026**. Until then, the Demo is the playable version. The Demo has its own save, and that progress does not carry into the full release.
+The Demo remains useful practice for the harvest loop. The Demo has its own save, and that progress does not carry into the full release.
 
 | Detail | What to expect |
 | --- | --- |
-| Full game date | Planned **Dec 11, 2026** |
+| Release status | See the verified status note at the top of this page |
 | Demo save | The Demo has its own save and does not carry into the full game |
 | **Planting mode** | Demo Update 3.1 brought **Planting mode** back from the full game |
 
 ## Step-by-Step Guide
 
-### Step 1: Note the planned full-game date
+### Step 1: Read the verified release status
 
-The full game is planned for **Dec 11, 2026**. Keep that date as the planned launch timing.
+Use the verified status note at the top of this page for the current release fact. Do not rely on older “planned date” wording copied from early Demo posts.
 
 ### Step 2: Keep the Demo save in the Demo
 
-Play the Demo if you want to learn the harvest loop before launch. Do not expect that Demo save to appear in the full game. Official news for “The Demo is OUT NOW” states the Demo has its own save and does not carry into the full release.
+Play the Demo if you want to learn the harvest loop. Do not expect that Demo save to appear in the full game. Official news for “The Demo is OUT NOW” states the Demo has its own save and does not carry into the full release.
 
-### Step 3: Start a fresh save at launch
+### Step 3: Start a fresh save in the full game
 
-When the full game launches, plan a fresh save. Demo Update 3.1 brought **Planting mode** back from the full game, but that does not move your Demo save forward.
+If you only played the Demo, plan a fresh full-game save. Demo Update 3.1 brought **Planting mode** back from the full game, but that does not move your Demo save forward.
 
 ## Tips & Common Mistakes
 
-- The planned full-game date is **Dec 11, 2026**.
+- Trust the verified status note on this page over older screenshots or videos.
 - The Demo has its own save and does not carry into the full game.
 - **Planting mode** in the Demo does not carry your Demo save into the full game.
 
-## Frequently Asked Questions
-
-### When is the Carrot Planet full game planned to release?
-The full game is planned for **Dec 11, 2026**. Until then, the Demo is the playable version to learn the harvest loop. Plan a fresh save when the full game launches, because the Demo has its own save and does not carry forward.
-
-### Does Demo progress carry into the full game?
-No. The Demo has its own save, and that progress does not carry into the full release. Official news for “The Demo is OUT NOW” states this save rule. Treat Demo hours as practice before the planned date of **Dec 11, 2026**.
-
-### Is Planting mode already in the Demo?
-Yes. Demo Update 3.1 brought **Planting mode** back from the full game. You can use **Planting mode** in the Demo. That does not carry the Demo save into the full game when it launches on the planned date of **Dec 11, 2026**.
-
-### Should I wait for the full game instead of playing the Demo?
-Play the Demo if you want to practice the opening loop before **Dec 11, 2026**. Harvest carrots and buy upgrades at the **Bunny terminal**. Remember that the Demo save stays in the Demo and does not carry into the full game.
 
 ## Related Guides
 - [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/)

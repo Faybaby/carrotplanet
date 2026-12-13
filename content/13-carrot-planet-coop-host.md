@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Co-op Guide: Hosting 16 Players & Fix Errors"
 meta_description: "The host can turn Voice chat off for everyone in the Multiplayer tab. If versions differ, a join shows both versions and asks you to update."
 description: "The host can turn Voice chat off for everyone in the Multiplayer tab. If versions differ, a join shows both versions and asks you to update."
 quickAnswer: "If you are the host and want **Voice chat** off for everyone, use the **Multiplayer** tab. Per-player mute is in the **Voice** tab and mutes one player. If a join shows a version mismatch, the game shows both versions and asks you to update."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/e5708a1a479e36dd68d6a5645319023a8da589f3/ss_e5708a1a479e36dd68d6a5645319023a8da589f3.1920x1080.jpg?t=1796733392"
 ---

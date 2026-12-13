@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Build Messages: Too Close to the Base [2026]"
 meta_description: "You’re standing in the way is red preview text, not a fault. Too close to the base means the placement is too close to the station pad."
 description: "You’re standing in the way is red preview text, not a fault. Too close to the base means the placement is too close to the station pad."
 quickAnswer: "If the machine preview turns red with **You’re standing in the way**, step aside. That warning is normal placement feedback, not a fault. If the preview says **Too close to the base**, move the placement away from the station pad."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3e21027fca404b2abfe87aaec3df23ef88156611/ss_3e21027fca404b2abfe87aaec3df23ef88156611.1920x1080.jpg?t=1796733392"
 ---

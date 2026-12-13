@@ -25,7 +25,7 @@ const email = contactEmail();
   <h2>Copyright and trademarks</h2>
   <p>
     Copyright takedown notices must include the items listed on the <a href="/terms/">Terms and DMCA page</a>.
-    Trademark questions about {siteConfig.gameName}, {siteConfig.developer}, or {siteConfig.publisher} can use
+    Trademark questions about {siteConfig.gameName}{siteConfig.developer === siteConfig.publisher ? ` or ${siteConfig.developer}` : `, ${siteConfig.developer}, or ${siteConfig.publisher}`} can use
     the same address. The site already states that it is unofficial and does not claim those marks.
   </p>
 

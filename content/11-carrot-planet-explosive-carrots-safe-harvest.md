@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Explosive Carrots Guide: Safe Harvest [2026]"
 meta_description: "Turn off Explosive carrots in Gameplay settings. That change affects only you. Safe Harvest defuses a pulled boomer carrot into a defused carrot."
 description: "Turn off Explosive carrots in Gameplay settings. That change affects only you. Safe Harvest defuses a pulled boomer carrot into a defused carrot."
 quickAnswer: "You can turn **Explosive carrots** off in **Gameplay** settings, and that change affects only you. Turn it on if an order or a **villager** wants **boomer** carrots. While **Safe Harvest** is active, a pulled **boomer carrot** is immediately defused into a **defused carrot**."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/871ad0c1d01a940f52562eb3266b39f1a3c085b1/ss_871ad0c1d01a940f52562eb3266b39f1a3c085b1.1920x1080.jpg?t=1796733392"
 ---

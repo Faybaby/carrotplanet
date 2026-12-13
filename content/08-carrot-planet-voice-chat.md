@@ -13,7 +13,7 @@ seo_title: "Carrot Planet Voice Chat Settings Guide [Demo 3.1]"
 meta_description: "Demo Update 3.1 added Voice chat. Set the microphone, voice activation or push to talk (hold T), and per-player mute in the Voice tab."
 description: "Demo Update 3.1 added Voice chat. Set the microphone, voice activation or push to talk (hold T), and per-player mute in the Voice tab."
 quickAnswer: "Demo Update 3.1 added **Voice chat**. Open the **Voice** tab to set the microphone, voice activation or **push to talk** (hold **T**), device, volume, per-player mute, and the **Cute voice filter**. The host can turn **Voice chat** off for everyone in the **Multiplayer** tab."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/7a3ed89dbba095aa302ab34908584443c2e772da/ss_7a3ed89dbba095aa302ab34908584443c2e772da.1920x1080.jpg?t=1796733392"
 ---

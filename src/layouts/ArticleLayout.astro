@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
 import AdSlot from "../components/AdSlot.astro";
+import ReleaseStatus from "../components/ReleaseStatus.astro";
 import GuideCard from "../components/GuideCard.astro";
 import MixedTool from "../components/MixedTool.astro";
 import { siteConfig, sitePath } from "../lib/config";
@@ -15,6 +16,11 @@ import {
 } from "../lib/guides";
 import { extractFaqs, extractSteps, extractToc, firstParagraph, inlineMarkdownToHtml } from "../lib/markdown";
 import { articleGraph } from "../lib/schema";
+import {
+  derivedArticleCopy,
+  isDemoSaveGuide,
+  isReleaseDateGuide,
+} from "../lib/release";
 
 function freshnessLabel(version: string | undefined, updated: string | Date | undefined): string {
   const rawVersion = version?.trim() ?? "";
@@ -47,13 +53,21 @@ const published = guide.data.published_at
       ? guide.data.published_at.toISOString().slice(0, 10)
       : String(guide.data.published_at).slice(0, 10))
   : guideDate(guide);
-const quickAnswer = guide.data.quickAnswer?.trim() || firstParagraph(markdown);
+const derived = derivedArticleCopy(guide);
+const quickAnswer = derived?.quickAnswer?.trim() || guide.data.quickAnswer?.trim() || firstParagraph(markdown);
+const seoTitle = derived?.seoTitle || guide.data.seo_title;
+const metaDescription = derived?.metaDescription || guide.data.meta_description;
+const headerDescription = derived?.description || guide.data.description || guide.data.meta_description;
+const showReleaseStatus = Boolean(derived) && (isReleaseDateGuide(guide) || isDemoSaveGuide(guide));
 const toc = extractToc(markdown);
 const steps = extractSteps(markdown).map((step) => ({
   ...step,
   id: toc.find((item) => item.text === step.heading)?.id,
 }));
-const faqs = extractFaqs(markdown);
+const markdownFaqs = extractFaqs(markdown);
+const faqs = derived?.faqs?.length
+  ? derived.faqs.map((faq) => ({ heading: faq.heading, text: faq.text }))
+  : markdownFaqs;
 const related = relatedGuides(guide, guides);
 const image = guide.data.featured_image || "/images/hero.png";
 const featuredAlreadyInBody = Boolean(
@@ -67,8 +81,8 @@ const showGuideAds = !isChecklistArticle && !isSettingsArticle;
 const showToolAds = isChecklistArticle;
 const patchLabel = freshnessLabel(guide.data.game_version, guide.data.updated_at);
 const jsonLd = articleGraph({
-  title: guide.data.seo_title,
-  description: guide.data.meta_description,
+  title: seoTitle,
+  description: metaDescription,
   path,
   datePublished: published,
   dateModified: guideDate(guide),
@@ -84,8 +98,8 @@ const jsonLd = articleGraph({
 ---
 
 <BaseLayout
-  title={guide.data.seo_title}
-  description={guide.data.meta_description}
+  title={seoTitle}
+  description={metaDescription}
   path={path}
   ogType="article"
   image={image}
@@ -119,6 +133,12 @@ const jsonLd = articleGraph({
               <p class="kicker">Quick Answer</p>
               <p set:html={inlineMarkdownToHtml(quickAnswer)} />
             </aside>
+
+            {showReleaseStatus && (
+              <div class="mt-6 max-w-3xl">
+                <ReleaseStatus variant="article" />
+              </div>
+            )}
 
             {
               toc.length > 0 && (
@@ -225,13 +245,19 @@ const jsonLd = articleGraph({
               <h1 class="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
                 {guide.data.title}
               </h1>
-              <p class="mt-3 text-[var(--text-muted)]">{guide.data.description || guide.data.meta_description}</p>
+              <p class="mt-3 text-[var(--text-muted)]">{headerDescription}</p>
             </header>
 
             <aside class="quick-answer max-w-3xl" aria-label="Quick answer">
               <p class="kicker">Quick Answer</p>
               <p set:html={inlineMarkdownToHtml(quickAnswer)} />
             </aside>
+
+            {showReleaseStatus && (
+              <div class="mt-6 max-w-3xl">
+                <ReleaseStatus variant="article" />
+              </div>
+            )}
 
             {
               toc.length > 0 && (
@@ -280,6 +306,23 @@ const jsonLd = articleGraph({
                 </p>
               )}
             </div>
+
+
+            {
+              derived?.faqs?.length ? (
+                <section class="mt-10 max-w-3xl" aria-labelledby="faq-heading">
+                  <h2 id="faq-heading" class="text-2xl font-semibold tracking-tight">Frequently Asked Questions</h2>
+                  <div class="mt-4 space-y-5">
+                    {derived.faqs.map((faq) => (
+                      <div>
+                        <h3 class="text-lg font-semibold tracking-tight">{faq.heading}</h3>
+                        <p class="mt-2 text-[var(--text-muted)] leading-7">{faq.text}</p>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              ) : null
+            }
 
             {
               siteConfig.isMixed && (

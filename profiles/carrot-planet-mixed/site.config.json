@@ -62,5 +62,22 @@
       "name": "Settings",
       "slug": "settings"
     }
-  ]
+  ],
+  "releaseFacts": {
+    "release": {
+      "status": "released",
+      "actualDate": "2026-12-11",
+      "expectedDate": null,
+      "source": "Steam 商店",
+      "verifiedOn": "2026-12-13"
+    },
+    "demo": {
+      "saveTransfer": "no",
+      "source": "开发者 Demo 公告"
+    },
+    "mechanicsBaseline": {
+      "scope": "demo",
+      "fullGameVerified": false
+    }
+  }
 }

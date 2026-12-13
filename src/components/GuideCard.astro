@@ -1,7 +1,8 @@
 ---
-import { guideArticleNumber, guidesInContentOrder, type Guide } from "../lib/guides";
+import { guideArticleNumber, guidePath, guidesInContentOrder, type Guide } from "../lib/guides";
 import { sitePath } from "../lib/config";
 import { cardEyebrow, cardStamp, cardTitle } from "../lib/card-topics";
+import { guideCardDescription } from "../lib/release";
 
 interface Props {
   guide: Guide;
@@ -10,7 +11,9 @@ interface Props {
 const { guide } = Astro.props;
 const eyebrow = cardEyebrow(guide);
 const ordered = await guidesInContentOrder();
+const primaryHref = guidePath(guide);
 const readingHref = `${sitePath("/read/")}#article-${guideArticleNumber(guide, ordered)}`;
+const description = guideCardDescription(guide) ?? guide.data.description;
 
 // 18px minimal line icons (stroke = currentColor), one per topic.
 const icons: Record<string, string> = {
@@ -45,12 +48,13 @@ const icon = icons[eyebrow.topic] || icons.beginner;
     <span>{eyebrow.label}</span>
   </p>
   <h2 class="mt-2 text-xl font-semibold leading-snug tracking-tight">
-    <a class="guide-card-link text-[var(--text-main)] no-underline hover:text-[var(--accent-primary)]" href={readingHref}>
+    <a class="guide-card-link text-[var(--text-main)] no-underline hover:text-[var(--accent-primary)]" href={primaryHref}>
       {cardTitle(guide)}
     </a>
   </h2>
-  <p class="mt-3 text-[0.98rem] leading-7 text-[var(--text-muted)]">{guide.data.description}</p>
-  <p class="mt-4 text-sm text-[var(--text-muted)]">
-    {cardStamp(guide)}
+  <p class="mt-3 text-[0.98rem] leading-7 text-[var(--text-muted)]">{description}</p>
+  <p class="guide-card-meta mt-4 text-sm text-[var(--text-muted)]">
+    <span>{cardStamp(guide)}</span>
+    <a class="guide-card-read-link" href={readingHref}>Continuous reading</a>
   </p>
 </article>

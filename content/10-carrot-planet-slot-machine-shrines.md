@@ -12,7 +12,7 @@ seo_title: "Carrot Planet Slot Machine Guide: Shrine Effects [2026]"
 meta_description: "A three-carrot slot machine win can trigger Juicy Carrots and Safe Harvest. Safe Harvest defuses a pulled boomer carrot into a defused carrot."
 description: "A three-carrot slot machine win can trigger Juicy Carrots and Safe Harvest. Safe Harvest defuses a pulled boomer carrot into a defused carrot."
 quickAnswer: "A three-carrot win on the **slot machine** can trigger **Juicy Carrots** and **Safe Harvest**. While **Safe Harvest** is active, a pulled **boomer carrot** is immediately defused into a **defused carrot**. The **Stat Menu** in the **Pause Menu** tracks **slot machine spins**."
-game_version: "Demo Update 3.1 (includes 3.2 baseline); full game unreleased"
+game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/5333f57735ea677ef1ed2d6be2f2df7f486d4bfa/ss_5333f57735ea677ef1ed2d6be2f2df7f486d4bfa.1920x1080.jpg?t=1796733392"
 ---

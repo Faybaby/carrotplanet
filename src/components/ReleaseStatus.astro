@@ -1,0 +1,38 @@
+---
+import {
+  demoSaveSentence,
+  getReleaseFacts,
+  homepageStatusLabel,
+  releaseDateSentence,
+} from "../lib/release";
+
+interface Props {
+  variant?: "homepage" | "about" | "article" | "inline";
+}
+
+const { variant = "article" } = Astro.props;
+const facts = getReleaseFacts();
+const home = homepageStatusLabel(facts);
+const dateLine = releaseDateSentence(facts);
+const demoLine = demoSaveSentence(facts);
+const checked = facts?.release.verifiedOn
+  ? " · Checked " + facts.release.verifiedOn
+  : "";
+---
+
+{
+  !facts ? null : variant === "homepage" ? (
+    <li>{home}</li>
+  ) : variant === "inline" ? (
+    <span>{home}</span>
+  ) : (
+    <aside class="release-status card max-w-3xl p-5" aria-label="Verified release status">
+      <p class="text-sm font-semibold uppercase tracking-wide text-[var(--accent-primary)]">Verified status</p>
+      <p class="mt-2 text-[var(--text-main)]">{dateLine} {demoLine}</p>
+      <p class="mt-2 text-sm text-[var(--text-muted)]">
+        Source: {facts.release.source}{checked}
+        · Demo save rule from {facts.demo.source}
+      </p>
+    </aside>
+  )
+}
