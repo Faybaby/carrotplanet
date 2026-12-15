@@ -22,11 +22,11 @@ featured_image: "/images/hero-keyart.jpg"
 
 ## Steam official source
 
-The release status on this page comes from the Steam store, checked on December 13, 2026. Demo save handling comes from the developer Demo announcement, “The Demo is OUT NOW.”
+The release status on this page comes from the Steam store. Demo save handling comes from the developer Demo announcement, “The Demo is OUT NOW.”
 
 ## What Demo players should do next
 
-If you only played the Demo, start a fresh save in the full game. The Demo is still useful if you want to practice the harvest loop first. See [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/) for the comparison.
+Check the save transfer answer above before switching versions. The Demo is still useful if you want to practice the harvest loop first. See [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/) for the comparison.
 
 ## Related Guides
 - [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/)

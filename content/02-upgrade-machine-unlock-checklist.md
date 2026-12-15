@@ -74,6 +74,8 @@ Place a **Bunnybot** dock, then grow its work area with **Dock Zone**: **3×3 sq
 
 ### Step 6: Handle giant carrots with Rabbitor or Giant Grip
 
+In the full game, you can harvest without a robot. See [five ways to harvest giant carrots in 1.4](/guides/carrot-planet-giant-carrots-orders/) for which tools leave them on the ground and which sends them home.
+
 After Demo Update 2.3, **Rabbitor** pulls **giant carrots** by default. **Bunnybots** need **Giant Grip** for the same job, and that cost is still unpublished—check the card before buying.
 
 [IMAGE_TODO: YouTube时间戳 00:00 - ecDq181c2KE 官方短片 Carrot Empire Automation]
@@ -84,7 +86,7 @@ After Demo Update 2.3, **Rabbitor** pulls **giant carrots** by default. **Bunnyb
 
 - Pin the four **Suction Power** prices beside your checklist. They are the safest published upgrade chain right now.
 - Treat a missing price as unknown. Read the card at the **Bunny terminal** instead of trusting an old video.
-- Re-check official news for App **5520870** after the full game ships on the planned **Dec 11, 2026** date. Demo numbers can move.
+- The values in this table come from the Demo. In the full game, check the numbers on the in-game upgrade cards.
 - If Online Co-op joins fail, compare client versions before rebuilding your factory.
 
 ## Frequently Asked Questions

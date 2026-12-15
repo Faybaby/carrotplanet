@@ -18,27 +18,25 @@ updated_at: "2026-12-13"
 featured_image: "/images/hero-keyart.jpg"
 ---
 
-Play the Demo to learn the harvest loop, then expect a fresh save in the full game. Demo Update 3.1 brought **Planting mode** back from the full game, so that planting loop is already in the Demo. The status note above carries the shared release fact used across the site.
+Play the Demo to learn the harvest loop before switching to the full game. Demo Update 3.1 brought **Planting mode** back from the full game, so that planting loop is already in the Demo. The status note above carries the shared release fact used across the site.
 
 ![Carrot Planet key art showing two space rabbits and the Bunny Mothership](/images/hero-keyart.jpg)
 
 ## Getting Started
 
-Install the Demo if you want a separate practice save. The save rule is simple: the Demo has its own save, and that progress does not carry into the full release.
+Use the quick answer above to check whether you can bring your Demo progress with you.
 
 | Topic | Detail |
 | --- | --- |
-| Demo save | The Demo has its own save and does not carry into the full game |
+| Demo save | Check the transfer rule in the quick answer |
 | Release status | See the verified status note at the top of this page |
 | **Planting mode** | Demo Update 3.1 brought **Planting mode** back from the full game |
 
 ## Step-by-Step Guide
 
-### Step 1: Treat the Demo save as Demo-only
+### Step 1: Check the Demo save rule
 
-Play the Demo and build your harvest, upgrade, and automation habits there. Do not expect that Demo save to appear in the full game.
-
-Official news for “The Demo is OUT NOW” states the Demo has its own save and does not carry into the full release.
+Before you spend hours upgrading your Demo base, check the transfer rule above. Keep a copy of your progress until you have checked your saves in the full game.
 
 ### Step 2: Use Planting mode in the Demo
 
@@ -46,18 +44,18 @@ Demo Update 3.1 brought **Planting mode** back from the full game. A **mastered 
 
 Use that loop in the Demo if you want to practice replanting.
 
-### Step 3: Plan a fresh start in the full game
+### Step 3: Practice the opening route
 
-If you only played the Demo, plan to start a new save in the full game. Keep the Demo for practice if you want. Your Demo hours still teach the opening loop: harvest carrots, buy upgrades at the **Bunny terminal**, then move into **machines** and **conveyor belts**.
+Harvest carrots, buy upgrades at the **Bunny terminal**, then move into **machines** and **conveyor belts**. You can practice that sequence in the Demo.
 
 ### Step 4: Check the release-date page for launch status
 
-Check [Carrot Planet Release Date & Launch Guide](/guides/carrot-planet-release-date/) when you want the verified release status in one place. Come back to this page for the save rule: Demo progress stays in the Demo.
+Check [Carrot Planet Release Date & Launch Guide](/guides/carrot-planet-release-date/) when you want the verified release status in one place.
 
 ## Tips & Common Mistakes
 
-- Do not plan around carrying a Demo save into the full game. The Demo has its own save.
-- Demo Update 3.1 brought **Planting mode** back from the full game. That does not move your Demo save forward.
+- Check save compatibility separately from feature availability. Both versions can include **Planting mode**.
+
 - Trust the verified status note on this page over older “planned date” posts.
 - Play the Steam version of **Carrot Planet**. Do not mix it with the unrelated itch prototype that shares the name.
 

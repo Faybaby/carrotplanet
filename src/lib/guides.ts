@@ -1,3 +1,4 @@
+import { derivedArticleCopy } from "./release";
 import fs from "node:fs";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { categoryByKey, siteConfig, sitePath } from "./config";
@@ -75,7 +76,13 @@ export async function publishedGuides(): Promise<Guide[]> {
       );
     }
   }
-  return guides.sort((a, b) => guideDate(b).localeCompare(guideDate(a)) || a.data.title.localeCompare(b.data.title));
+  // Keep feeds and search results in sync with the article and card templates.
+  return guides.map((guide) => {
+    const copy = derivedArticleCopy(guide);
+    if (!copy) return guide;
+    return { ...guide, data: { ...guide.data, seo_title: copy.seoTitle,
+      meta_description: copy.metaDescription, description: copy.description, quickAnswer: copy.quickAnswer } };
+  }).sort((a, b) => guideDate(b).localeCompare(guideDate(a)) || a.data.title.localeCompare(b.data.title));
 }
 
 export function categoryOf(guide: Guide) {
