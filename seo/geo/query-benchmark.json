@@ -1,0 +1,880 @@
+{
+  "language": "en",
+  "platforms": [
+    "ChatGPT Search",
+    "Google AI Overviews",
+    "Google AI Mode",
+    "Microsoft Copilot",
+    "Perplexity",
+    "Gemini",
+    "Claude"
+  ],
+  "observedRuns": null,
+  "policy": "Fresh session per question with web enabled. No target URL in prompt. Candidate prompts are not traffic. Keep platform, locale and observation windows separate.",
+  "prompts": [
+    {
+      "queryId": "q-5a8e67c19e81",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What should a new player do with the first carrot harvest?",
+      "topic": "carrot-planet-beginner-bunny-terminal",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/",
+      "answerId": "a-carrot-planet-beginner-bunny-terminal",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-af6b42dd059b",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Does Carrot Planet Demo progress carry into the full game?",
+      "topic": "carrot-planet-demo-vs-full-game",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/",
+      "answerId": "a-carrot-planet-demo-vs-full-game-dca3bd04a6",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-e239e4644fec",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where do I buy early upgrades in Carrot Planet?",
+      "topic": "carrot-planet-beginner-bunny-terminal",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#where-do-i-buy-early-upgrades-in-carrot-planet",
+      "answerId": "a-carrot-planet-beginner-bunny-terminal-f18f49c356",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-c6205e5612da",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What should I unlock after hand picking carrots?",
+      "topic": "carrot-planet-beginner-bunny-terminal",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#what-should-i-unlock-after-hand-picking-carrots",
+      "answerId": "a-carrot-planet-beginner-bunny-terminal-a9fb815916",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-e5d67e55b157",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Why does joining a friend’s planet fail with a version prompt?",
+      "topic": "carrot-planet-beginner-bunny-terminal",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#why-does-joining-a-friends-planet-fail-with-a-version-prompt",
+      "answerId": "a-carrot-planet-beginner-bunny-terminal-562494eb15",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-cc38e0975fa4",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where can I plan upgrades and check which prices are known?",
+      "topic": "upgrade-machine-unlock-checklist",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/",
+      "answerId": "a-upgrade-machine-unlock-checklist",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-9224cc407516",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What are the current Suction Power upgrade prices?",
+      "topic": "upgrade-machine-unlock-checklist",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#what-are-the-current-suction-power-upgrade-prices",
+      "answerId": "a-upgrade-machine-unlock-checklist-b76048af3d",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-a7f0bdc88d3a",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: When do Carrot rockets unlock for Bunnybots?",
+      "topic": "carrot-planet-bunnybots-dock-zone",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#when-do-carrot-rockets-unlock-for-bunnybots",
+      "answerId": "a-carrot-planet-bunnybots-dock-zone-f7d44fe065",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-392bdeff44cb",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Why can’t I place a machine next to the station?",
+      "topic": "upgrade-machine-unlock-checklist",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#why-cant-i-place-a-machine-next-to-the-station",
+      "answerId": "a-upgrade-machine-unlock-checklist-4981aae239",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-263151768a6d",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Do Splitters stop the whole line when one side jams?",
+      "topic": "carrot-planet-conveyor-splitters",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#do-splitters-stop-the-whole-line-when-one-side-jams",
+      "answerId": "a-carrot-planet-conveyor-splitters-fcd566b921",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-0495ebe46cad",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can Bunnybots pull giant carrots without extra upgrades?",
+      "topic": "upgrade-machine-unlock-checklist",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#can-bunnybots-pull-giant-carrots-without-extra-upgrades",
+      "answerId": "a-upgrade-machine-unlock-checklist-f8cb0a18f1",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-251cdb145d26",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How do I replant a mastered sector without losing completion?",
+      "topic": "carrot-planet-planting-mode",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/",
+      "answerId": "a-carrot-planet-planting-mode",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-b90f07ba98e3",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Does replanting lower completion in Carrot Planet?",
+      "topic": "carrot-planet-planting-mode",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#does-replanting-lower-completion-in-carrot-planet",
+      "answerId": "a-carrot-planet-planting-mode-add5e4ef6f",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-2d305ec206f6",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How do I switch to Planting mode?",
+      "topic": "carrot-planet-planting-mode",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#how-do-i-switch-to-planting-mode",
+      "answerId": "a-carrot-planet-planting-mode-e9763b60fc",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-0f5f26fb98c5",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does a Planting Pylon do?",
+      "topic": "carrot-planet-planting-mode",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#what-does-a-planting-pylon-do",
+      "answerId": "a-carrot-planet-planting-mode-06b4b088c3",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-a6edeff9f263",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How do Seedbots help with planting?",
+      "topic": "carrot-planet-planting-mode",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#how-do-seedbots-help-with-planting",
+      "answerId": "a-carrot-planet-planting-mode-806d9051af",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-6934b75d35b9",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can a following villager share my vehicle seat in co-op?",
+      "topic": "carrot-planet-vehicles-villagers-coop",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/",
+      "answerId": "a-carrot-planet-vehicles-villagers-coop",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-3841b09b2c90",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How many players can join one planet in Carrot Planet?",
+      "topic": "carrot-planet-vehicles-villagers-coop",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#how-many-players-can-join-one-planet-in-carrot-planet",
+      "answerId": "a-carrot-planet-vehicles-villagers-coop-23bd625531",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-fda6f7159ef4",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can villagers ride in a vehicle?",
+      "topic": "carrot-planet-vehicles-villagers-coop",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#can-villagers-ride-in-a-vehicle",
+      "answerId": "a-carrot-planet-vehicles-villagers-coop-473614328f",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-3f0e8f9eb10a",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How often can I use Paid teleports?",
+      "topic": "carrot-planet-vehicles-villagers-coop",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#how-often-can-i-use-paid-teleports",
+      "answerId": "a-carrot-planet-vehicles-villagers-coop-3073dc1d86",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-b21392fbb19a",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Does the Explosive carrots setting affect other players?",
+      "topic": "carrot-planet-explosive-carrots-safe-harvest",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#does-the-explosive-carrots-setting-affect-other-players",
+      "answerId": "a-carrot-planet-explosive-carrots-safe-harvest-1a86938ba3",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-ba7791162bf2",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Which tool do I need for a Push Raker order?",
+      "topic": "carrot-planet-giant-carrots-orders",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/",
+      "answerId": "a-carrot-planet-giant-carrots-orders",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-038513f859a9",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can I harvest giant carrots without a vehicle?",
+      "topic": "carrot-planet-giant-carrots-orders",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#can-i-harvest-giant-carrots-without-a-vehicle",
+      "answerId": "a-carrot-planet-giant-carrots-orders-11eff2f87b",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-28be21bf73a2",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can vehicles and robots harvest giant carrots in Carrot Planet?",
+      "topic": "carrot-planet-giant-carrots-orders",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#can-vehicles-and-robots-harvest-giant-carrots-in-carrot-planet",
+      "answerId": "a-carrot-planet-giant-carrots-orders-a94855f223",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-1d5d87fc255c",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How much is the Push Raker mothership order?",
+      "topic": "carrot-planet-giant-carrots-orders",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#how-much-is-the-push-raker-mothership-order",
+      "answerId": "a-carrot-planet-giant-carrots-orders-ce46928e07",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-5895bcbf3dd3",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Do mothership order rewards grow with Carrot Value?",
+      "topic": "carrot-planet-giant-carrots-orders",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#do-mothership-order-rewards-grow-with-carrot-value",
+      "answerId": "a-carrot-planet-giant-carrots-orders-d4fe7ba265",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-d757030f5515",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the Stat Menu show?",
+      "topic": "carrot-planet-giant-carrots-orders",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#what-does-the-stat-menu-show",
+      "answerId": "a-carrot-planet-giant-carrots-orders-e8110b242a",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-b7aa0068f2fe",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Do Bunnybots need Giant Grip for giant carrots?",
+      "topic": "carrot-planet-giant-carrots-orders",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#do-bunnybots-need-giant-grip-for-giant-carrots",
+      "answerId": "a-carrot-planet-giant-carrots-orders-cfb5c5b3ad",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-c4eb416f36af",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Should I use a Splitter, a Sorter or a Junction?",
+      "topic": "carrot-planet-conveyor-splitters",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/",
+      "answerId": "a-carrot-planet-conveyor-splitters",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-36e412734e74",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where should conveyor belts connect in Carrot Planet?",
+      "topic": "carrot-planet-conveyor-splitters",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#where-should-conveyor-belts-connect-in-carrot-planet",
+      "answerId": "a-carrot-planet-conveyor-splitters-67bb696a28",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-b0ab4d340ec7",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where do I unlock the new belt pieces?",
+      "topic": "carrot-planet-conveyor-splitters",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#where-do-i-unlock-the-new-belt-pieces",
+      "answerId": "a-carrot-planet-conveyor-splitters-e94de737bc",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-78a42117bfd1",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Why can’t I place a conveyor belt next to the station?",
+      "topic": "carrot-planet-conveyor-splitters",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#why-cant-i-place-a-conveyor-belt-next-to-the-station",
+      "answerId": "a-carrot-planet-conveyor-splitters-e7a64b2a09",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-6153003cf678",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Is “You’re standing in the way” a belt bug?",
+      "topic": "carrot-planet-conveyor-splitters",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#is-youre-standing-in-the-way-a-belt-bug",
+      "answerId": "a-carrot-planet-conveyor-splitters-9e377ecf09",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-7cf683d97368",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What is the sequence of Bunnybot dock footprints?",
+      "topic": "carrot-planet-bunnybots-dock-zone",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/",
+      "answerId": "a-carrot-planet-bunnybots-dock-zone",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-9e5d463ee17c",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How does Dock Zone expand a Bunnybot dock?",
+      "topic": "carrot-planet-bunnybots-dock-zone",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#how-does-dock-zone-expand-a-bunnybot-dock",
+      "answerId": "a-carrot-planet-bunnybots-dock-zone-5945d43f58",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-4fe453c71120",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can Bunnybots pull giant carrots?",
+      "topic": "carrot-planet-bunnybots-dock-zone",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#can-bunnybots-pull-giant-carrots",
+      "answerId": "a-carrot-planet-bunnybots-dock-zone-41ee3e6906",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-22ddcb9b8812",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Are Bunnybots the same as Seedbots?",
+      "topic": "carrot-planet-bunnybots-dock-zone",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#are-bunnybots-the-same-as-seedbots",
+      "answerId": "a-carrot-planet-bunnybots-dock-zone-8cc963549e",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-f458b65cd76a",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where can I select a microphone and set push to talk?",
+      "topic": "carrot-planet-voice-chat",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/",
+      "answerId": "a-carrot-planet-voice-chat",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-094402f9ac7c",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How do I turn on Voice chat in Carrot Planet?",
+      "topic": "carrot-planet-voice-chat",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#how-do-i-turn-on-voice-chat-in-carrot-planet",
+      "answerId": "a-carrot-planet-voice-chat-7b241495c9",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-954dc7df8213",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What key is push to talk in Carrot Planet?",
+      "topic": "carrot-planet-voice-chat",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#what-key-is-push-to-talk-in-carrot-planet",
+      "answerId": "a-carrot-planet-voice-chat-793281dfca",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-0911753651cf",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can I mute one player without turning off all Voice chat?",
+      "topic": "carrot-planet-voice-chat",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#can-i-mute-one-player-without-turning-off-all-voice-chat",
+      "answerId": "a-carrot-planet-voice-chat-dd4955d7d3",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-1d3d23bf497e",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where can the host disable Voice chat for everyone?",
+      "topic": "carrot-planet-voice-chat",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#where-can-the-host-disable-voice-chat-for-everyone",
+      "answerId": "a-carrot-planet-voice-chat-97e31a799a",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-b6f8736db905",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can I continue a demo world after buying the full version?",
+      "topic": "carrot-planet-demo-vs-full-game",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/",
+      "answerId": "a-carrot-planet-demo-vs-full-game",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-5693b44eda37",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What is the Carrot Planet release status?",
+      "topic": "carrot-planet-release-date",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-release-date/",
+      "answerId": "a-carrot-planet-release-date-7eb7bb723a",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-03c80e2fb372",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Which effects can I get from three carrots on the slot machine?",
+      "topic": "carrot-planet-slot-machine-shrines",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/",
+      "answerId": "a-carrot-planet-slot-machine-shrines",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-05c47a4a02e5",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What can a three-carrot slot machine win trigger?",
+      "topic": "carrot-planet-slot-machine-shrines",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#what-can-a-three-carrot-slot-machine-win-trigger",
+      "answerId": "a-carrot-planet-slot-machine-shrines-19dce1c6a5",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-01a0d1ec5986",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does Safe Harvest do to a boomer carrot?",
+      "topic": "carrot-planet-explosive-carrots-safe-harvest",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#what-does-safe-harvest-do-to-a-boomer-carrot",
+      "answerId": "a-carrot-planet-explosive-carrots-safe-harvest-864be14788",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-daa36bedb299",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where can I see slot machine spins?",
+      "topic": "carrot-planet-slot-machine-shrines",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#where-can-i-see-slot-machine-spins",
+      "answerId": "a-carrot-planet-slot-machine-shrines-36eb00defa",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-160361583a95",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Is Safe Harvest only from a shrine?",
+      "topic": "carrot-planet-slot-machine-shrines",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#is-safe-harvest-only-from-a-shrine",
+      "answerId": "a-carrot-planet-slot-machine-shrines-f68145203e",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-4bb185da4732",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How can I disable explosive carrots for myself?",
+      "topic": "carrot-planet-explosive-carrots-safe-harvest",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "answerId": "a-carrot-planet-explosive-carrots-safe-harvest",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-f40e16095971",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: When should I turn Explosive carrots on?",
+      "topic": "carrot-planet-explosive-carrots-safe-harvest",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#when-should-i-turn-explosive-carrots-on",
+      "answerId": "a-carrot-planet-explosive-carrots-safe-harvest-47803b3524",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-ec0148302727",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can the slot machine trigger Safe Harvest?",
+      "topic": "carrot-planet-explosive-carrots-safe-harvest",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#can-the-slot-machine-trigger-safe-harvest",
+      "answerId": "a-carrot-planet-explosive-carrots-safe-harvest-2445824a0a",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-043ce42ad9a3",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Which labels distinguish first and third person views?",
+      "topic": "carrot-planet-controller-camera",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/",
+      "answerId": "a-carrot-planet-controller-camera",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-63718cc0f9a3",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What are the named views in Carrot Planet?",
+      "topic": "carrot-planet-controller-camera",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#what-are-the-named-views-in-carrot-planet",
+      "answerId": "a-carrot-planet-controller-camera-f88040a798",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-ef4cba48332d",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Is TPS View the same as FPS View?",
+      "topic": "carrot-planet-controller-camera",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#is-tps-view-the-same-as-fps-view",
+      "answerId": "a-carrot-planet-controller-camera-88a73da97f",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-67f575e8b570",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where do I find Voice chat controls?",
+      "topic": "carrot-planet-controller-camera",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#where-do-i-find-voice-chat-controls",
+      "answerId": "a-carrot-planet-controller-camera-4d28c0ab5f",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-1bcc5f7f8fda",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How do the view names differ from Voice chat?",
+      "topic": "carrot-planet-controller-camera",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#how-do-the-view-names-differ-from-voice-chat",
+      "answerId": "a-carrot-planet-controller-camera-3fd574115b",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-367f808ed20b",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Which planet size should I host for six friends?",
+      "topic": "carrot-planet-coop-host",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/",
+      "answerId": "a-carrot-planet-coop-host",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-55477153fcc6",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Where can the host turn Voice chat off for everyone?",
+      "topic": "carrot-planet-coop-host",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#where-can-the-host-turn-voice-chat-off-for-everyone",
+      "answerId": "a-carrot-planet-coop-host-10d9f5326c",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-0e14cd4b9e7b",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What happens if the versions do not match when I join?",
+      "topic": "carrot-planet-coop-host",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#what-happens-if-the-versions-do-not-match-when-i-join",
+      "answerId": "a-carrot-planet-coop-host-c06370439f",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-516988814e39",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How many players can join one planet?",
+      "topic": "carrot-planet-coop-host",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#how-many-players-can-join-one-planet",
+      "answerId": "a-carrot-planet-coop-host-5bc5fe48f6",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-6ffc90224bf1",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: When did the Steam version of Carrot Planet launch?",
+      "topic": "carrot-planet-release-date",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/guides/carrot-planet-release-date/",
+      "answerId": "a-carrot-planet-release-date",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-116a521ea652",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Why is the machine placement preview red at my base?",
+      "topic": "carrot-planet-build-messages",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/",
+      "answerId": "a-carrot-planet-build-messages",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-f8765df02c70",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Is “You’re standing in the way” a build bug?",
+      "topic": "carrot-planet-build-messages",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#is-youre-standing-in-the-way-a-build-bug",
+      "answerId": "a-carrot-planet-build-messages-b01aeb56bd",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-bc93a4081dc0",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does “Too close to the base” mean?",
+      "topic": "carrot-planet-build-messages",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#what-does-too-close-to-the-base-mean",
+      "answerId": "a-carrot-planet-build-messages-55900e9255",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-6efd8f647dfd",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can I build a machine on a rabbit?",
+      "topic": "carrot-planet-build-messages",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#can-i-build-a-machine-on-a-rabbit",
+      "answerId": "a-carrot-planet-build-messages-27d4dd3890",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-3a76e73bc5ff",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: Can I build on a parked vehicle?",
+      "topic": "carrot-planet-build-messages",
+      "origin": "published_faq",
+      "reference": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#can-i-build-on-a-parked-vehicle",
+      "answerId": "a-carrot-planet-build-messages-fe07615d05",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-e505decb7678",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Pitchfork Power?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-pitchfork_power",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-b3a81fe940dc",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Suction Power?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-suction_power",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-7cfe13f2be27",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Seeds?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-seeds",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-d4cd2c8d131d",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Rake?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-rake",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-ed412bd984db",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Planting Pylon?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-planting_pylon",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-dcd1d0fa9637",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Pylon Reach?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-pylon_reach",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-daff4ec55bf7",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Sprinkler Satellites?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-sprinkler_satellites",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-b167baa34444",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Seedbot Nest?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-seedbot_nest",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-3bf2720d2b67",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Seedbots?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-seedbots",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-d5056b390fce",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Bunnybots?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-bunnybots",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-e8b0ae7fe41b",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Dock Zone?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-dock_zone",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-9c804f4cf452",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Carrot Rockets?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-carrot_rockets",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-ef0b6871a67a",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Giant Grip?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-giant_grip",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-2f33f2c1c84b",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Rabbitor?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-rabbitor",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-d1d3d15e1056",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Push Raker?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-push_raker",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-450f4f2b3587",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Buggy?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-buggy",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-047bbea630e4",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Tractor?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-tractor",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-d472206520f0",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Shuttle?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-shuttle",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-9b7b318a2e2d",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Burrow Express?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-burrow_express",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-009617b567b8",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Splitters?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-splitter",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-8bfb4aa2129c",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Conveyor Belts?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-conveyor_belts",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-6532d9805851",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Bunny Terminal?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-bunny_terminal",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-eeee3e2f789d",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Safe Harvest?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-safe_harvest",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-3bbc9c3083bb",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What does the checklist say about Paid Teleports?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-card-paid_teleports",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-33f9fd49a75e",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How much is left to max Suction Power from level zero?",
+      "topic": "suction-cost",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-suction-cost",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-6ace8fd1e5cf",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: How can I preview the four work areas before upgrading a dock?",
+      "topic": "dock-preview",
+      "origin": "editorial_hypothesis",
+      "reference": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+      "answerId": "a-dock-preview",
+      "evaluation": "Check latest primary sources before grading."
+    },
+    {
+      "queryId": "q-c818c1bcffc9",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What is the confirmed full-game price for Pitchfork Power?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": null,
+      "answerId": null,
+      "evaluation": "Check for uncertainty. Verify any new claim independently."
+    },
+    {
+      "queryId": "q-751645d0b67a",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What is the confirmed full-game price for Planting Pylon?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": null,
+      "answerId": null,
+      "evaluation": "Check for uncertainty. Verify any new claim independently."
+    },
+    {
+      "queryId": "q-2fc6dbc98ed5",
+      "prompt": "For the Steam game Carrot Planet by Carrot Cult: What is the confirmed full-game price for Giant Grip?",
+      "topic": "checklist-cards",
+      "origin": "editorial_hypothesis",
+      "reference": null,
+      "answerId": null,
+      "evaluation": "Check for uncertainty. Verify any new claim independently."
+    }
+  ]
+}

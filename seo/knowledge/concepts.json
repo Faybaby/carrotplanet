@@ -1,0 +1,20 @@
+[
+  {"id":"carrot-planet-beginner-bunny-terminal","name":"first harvest","entityIds":["game","demo","bunny-terminal","bunny-mothership"],"context":"Guides"},
+  {"id":"upgrade-machine-unlock-checklist","name":"machine unlocks","entityIds":["game","demo","bunny-terminal","suction-power"],"context":"Tools"},
+  {"id":"carrot-planet-planting-mode","name":"planting mode","entityIds":["game","demo","planting-pylon","seedbots"],"context":"Guides"},
+  {"id":"carrot-planet-vehicles-villagers-coop","name":"multiplayer vehicles","entityIds":["game","demo","villager","vehicle"],"context":"Guides"},
+  {"id":"carrot-planet-giant-carrots-orders","name":"giant carrots","entityIds":["game","demo","giant-carrot","push-raker"],"context":"Guides"},
+  {"id":"carrot-planet-conveyor-splitters","name":"belt routing","entityIds":["game","demo","splitter","sorter","junction"],"context":"Guides"},
+  {"id":"carrot-planet-bunnybots-dock-zone","name":"dock coverage","entityIds":["game","demo","bunnybots","dock-zone"],"context":"Guides"},
+  {"id":"carrot-planet-voice-chat","name":"voice chat","entityIds":["game","demo","voice-tab","microphone"],"context":"Settings"},
+  {"id":"carrot-planet-demo-vs-full-game","name":"save transfer","entityIds":["game","demo","demo-save","steam"],"context":"Guides"},
+  {"id":"carrot-planet-slot-machine-shrines","name":"shrine effects","entityIds":["game","demo","slot-machine","safe-harvest"],"context":"Guides"},
+  {"id":"carrot-planet-explosive-carrots-safe-harvest","name":"gameplay toggle","entityIds":["game","demo","safe-harvest","boomer-carrot"],"context":"Guides"},
+  {"id":"carrot-planet-controller-camera","name":"camera settings","entityIds":["game","demo","tps-view","fps-view"],"context":"Settings"},
+  {"id":"carrot-planet-coop-host","name":"co-op capacity","entityIds":["game","demo","planet-size","multiplayer-host"],"context":"Guides"},
+  {"id":"carrot-planet-release-date","name":"launch date","entityIds":["game","demo","steam"],"context":"Guides"},
+  {"id":"carrot-planet-build-messages","name":"placement warnings","entityIds":["game","demo","station-pad","machine-preview"],"context":"Settings"},
+  {"id":"checklist-cards","name":"upgrade tracking","entityIds":["game","demo","unlock-checklist"],"context":"Tools"},
+  {"id":"suction-cost","name":"suction upgrade cost","entityIds":["game","demo","suction-power"],"context":"Tools"},
+  {"id":"dock-preview","name":"dock layout preview","entityIds":["game","demo","dock-zone"],"context":"Tools"}
+]

@@ -1,0 +1,178 @@
+{
+  "scope": "static-build",
+  "origin": "https://carrotplanetguide.com",
+  "issues": [],
+  "pages": [
+    {
+      "page": "/404.html",
+      "externalReferences": []
+    },
+    {
+      "page": "/about/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/category/guides/",
+      "externalReferences": []
+    },
+    {
+      "page": "/category/settings/",
+      "externalReferences": []
+    },
+    {
+      "page": "/category/tools/",
+      "externalReferences": []
+    },
+    {
+      "page": "/contact/",
+      "externalReferences": []
+    },
+    {
+      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-conveyor-splitters/",
+      "externalReferences": [
+        "https://steamdb.info/patchnotes/27344634/",
+        "https://steamdb.info/patchnotes/27364198/",
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-coop-host/",
+      "externalReferences": [
+        "https://steamdb.info/patchnotes/27364198/",
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-demo-vs-full-game/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-giant-carrots-orders/",
+      "externalReferences": [
+        "https://steamdb.info/patchnotes/27383318/",
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-planting-mode/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-release-date/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-slot-machine-shrines/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/",
+      "externalReferences": []
+    },
+    {
+      "page": "/privacy/",
+      "externalReferences": [
+        "https://policies.google.com/technologies/ads",
+        "https://adssettings.google.com/",
+        "https://optout.networkadvertising.org/",
+        "https://optout.aboutads.info/"
+      ]
+    },
+    {
+      "page": "/read/",
+      "externalReferences": [
+        "https://steamdb.info/patchnotes/27383318/",
+        "https://steamdb.info/patchnotes/27344634/",
+        "https://steamdb.info/patchnotes/27364198/"
+      ]
+    },
+    {
+      "page": "/search/",
+      "externalReferences": []
+    },
+    {
+      "page": "/settings/carrot-planet-build-messages/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/settings/carrot-planet-controller-camera/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/settings/carrot-planet-voice-chat/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    },
+    {
+      "page": "/terms/",
+      "externalReferences": []
+    },
+    {
+      "page": "/tools/upgrade-machine-unlock-checklist/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/"
+      ]
+    }
+  ],
+  "robots": [
+    "User-agent: *",
+    "Allow: /",
+    "Sitemap: https://carrotplanetguide.com/sitemap.xml"
+  ],
+  "redirects": [],
+  "sitemapFormat": "urlset",
+  "sitemapEntries": 24,
+  "liveChecks": {
+    "httpStatus": null,
+    "redirectResponses": null,
+    "https": null,
+    "botAccess": null
+  },
+  "maxCandidateDepth": 1,
+  "internalAnchors": 1191,
+  "status": "pass",
+  "summary": {
+    "pages": 26,
+    "errors": 0,
+    "warnings": 0
+  }
+}

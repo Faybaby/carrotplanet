@@ -1,0 +1,204 @@
+{
+  "experiment": "LOCAL-01",
+  "scope": "Top-1 match against one editorial topic per probe. Other relevant topics may exist. Does not score answer accuracy or external citations.",
+  "results": {
+    "ai-queries": {
+      "n": 15,
+      "plain": 9,
+      "context": 10,
+      "wins": 2,
+      "losses": 1,
+      "trials": [
+        {
+          "query": "What do I do with my first harvest at the station?",
+          "target": "carrot-planet-beginner-bunny-terminal",
+          "plain": "checklist-cards",
+          "context": "carrot-planet-beginner-bunny-terminal"
+        },
+        {
+          "query": "Which upgrades and machines should I plan for after the terminal?",
+          "target": "upgrade-machine-unlock-checklist",
+          "plain": "checklist-cards",
+          "context": "carrot-planet-beginner-bunny-terminal"
+        },
+        {
+          "query": "Does replanting erase completion of mastered sectors?",
+          "target": "carrot-planet-planting-mode",
+          "plain": "carrot-planet-planting-mode",
+          "context": "checklist-cards"
+        },
+        {
+          "query": "Can a villager take an empty seat in my vehicle?",
+          "target": "carrot-planet-vehicles-villagers-coop",
+          "plain": "carrot-planet-vehicles-villagers-coop",
+          "context": "carrot-planet-vehicles-villagers-coop"
+        },
+        {
+          "query": "Can I harvest a giant carrot with a vacuum?",
+          "target": "carrot-planet-giant-carrots-orders",
+          "plain": "carrot-planet-giant-carrots-orders",
+          "context": "carrot-planet-giant-carrots-orders"
+        },
+        {
+          "query": "How do I route different items on the same belt?",
+          "target": "carrot-planet-conveyor-splitters",
+          "plain": "carrot-planet-conveyor-splitters",
+          "context": "carrot-planet-conveyor-splitters"
+        },
+        {
+          "query": "Do Bunnybots plant or only harvest?",
+          "target": "carrot-planet-bunnybots-dock-zone",
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
+        },
+        {
+          "query": "Where is the push to talk key?",
+          "target": "carrot-planet-voice-chat",
+          "plain": "carrot-planet-voice-chat",
+          "context": "carrot-planet-voice-chat"
+        },
+        {
+          "query": "Will my demo save work after purchase?",
+          "target": "carrot-planet-demo-vs-full-game",
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
+        },
+        {
+          "query": "Can I count the slot machine spins?",
+          "target": "carrot-planet-slot-machine-shrines",
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
+        },
+        {
+          "query": "Does turning off explosive carrots change the rest of the party?",
+          "target": "carrot-planet-explosive-carrots-safe-harvest",
+          "plain": "carrot-planet-explosive-carrots-safe-harvest",
+          "context": "carrot-planet-explosive-carrots-safe-harvest"
+        },
+        {
+          "query": "Which camera views does the game call TPS and FPS?",
+          "target": "carrot-planet-controller-camera",
+          "plain": "carrot-planet-controller-camera",
+          "context": "carrot-planet-controller-camera"
+        },
+        {
+          "query": "Is a small planet enough for six players?",
+          "target": "carrot-planet-coop-host",
+          "plain": "carrot-planet-coop-host",
+          "context": "carrot-planet-coop-host"
+        },
+        {
+          "query": "On which day did the full game release?",
+          "target": "carrot-planet-release-date",
+          "plain": "carrot-planet-demo-vs-full-game",
+          "context": "carrot-planet-release-date"
+        },
+        {
+          "query": "My machine preview turned red near the station, what should I move?",
+          "target": "carrot-planet-build-messages",
+          "plain": "carrot-planet-build-messages",
+          "context": "carrot-planet-build-messages"
+        }
+      ]
+    },
+    "holdout-queries": {
+      "n": 15,
+      "plain": 9,
+      "context": 10,
+      "wins": 1,
+      "losses": 0,
+      "trials": [
+        {
+          "query": "How do I go from picking carrots by hand to buying tools?",
+          "target": "carrot-planet-beginner-bunny-terminal",
+          "plain": "carrot-planet-beginner-bunny-terminal",
+          "context": "carrot-planet-beginner-bunny-terminal"
+        },
+        {
+          "query": "Which machine unlocks have published numbers in this upgrade guide?",
+          "target": "upgrade-machine-unlock-checklist",
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
+        },
+        {
+          "query": "How do I enter planting on an AZERTY keyboard?",
+          "target": "carrot-planet-planting-mode",
+          "plain": "carrot-planet-planting-mode",
+          "context": "carrot-planet-planting-mode"
+        },
+        {
+          "query": "Do free teleports use the paid teleport cooldown?",
+          "target": "carrot-planet-vehicles-villagers-coop",
+          "plain": "carrot-planet-vehicles-villagers-coop",
+          "context": "carrot-planet-vehicles-villagers-coop"
+        },
+        {
+          "query": "What do I use for a Push Raker mothership order?",
+          "target": "carrot-planet-giant-carrots-orders",
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
+        },
+        {
+          "query": "Do I choose more junctions to merge my conveyors?",
+          "target": "carrot-planet-conveyor-splitters",
+          "plain": "carrot-planet-conveyor-splitters",
+          "context": "carrot-planet-conveyor-splitters"
+        },
+        {
+          "query": "How do I expand the Bunnybot work area?",
+          "target": "carrot-planet-bunnybots-dock-zone",
+          "plain": "carrot-planet-bunnybots-dock-zone",
+          "context": "carrot-planet-bunnybots-dock-zone"
+        },
+        {
+          "query": "Can the Cute voice filter work with a headset?",
+          "target": "carrot-planet-voice-chat",
+          "plain": "carrot-planet-controller-camera",
+          "context": "carrot-planet-controller-camera"
+        },
+        {
+          "query": "Do I need to start a new save after leaving the demo?",
+          "target": "carrot-planet-demo-vs-full-game",
+          "plain": "carrot-planet-demo-vs-full-game",
+          "context": "carrot-planet-demo-vs-full-game"
+        },
+        {
+          "query": "What does the three carrot spin reward do?",
+          "target": "carrot-planet-slot-machine-shrines",
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
+        },
+        {
+          "query": "How does Safe Harvest affect the carrots that explode?",
+          "target": "carrot-planet-explosive-carrots-safe-harvest",
+          "plain": "checklist-cards",
+          "context": "carrot-planet-vehicles-villagers-coop"
+        },
+        {
+          "query": "What is the difference between TPS View and voice controls?",
+          "target": "carrot-planet-controller-camera",
+          "plain": "carrot-planet-controller-camera",
+          "context": "carrot-planet-controller-camera"
+        },
+        {
+          "query": "Which world size supports eight people?",
+          "target": "carrot-planet-coop-host",
+          "plain": "carrot-planet-coop-host",
+          "context": "carrot-planet-coop-host"
+        },
+        {
+          "query": "On what date did Carrot Planet launch on Steam?",
+          "target": "carrot-planet-release-date",
+          "plain": "carrot-planet-demo-vs-full-game",
+          "context": "carrot-planet-release-date"
+        },
+        {
+          "query": "The game says too close to the base, why will my building not fit?",
+          "target": "carrot-planet-build-messages",
+          "plain": "carrot-planet-build-messages",
+          "context": "carrot-planet-build-messages"
+        }
+      ]
+    }
+  }
+}

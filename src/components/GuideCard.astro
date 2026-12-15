@@ -6,9 +6,10 @@ import { guideCardDescription } from "../lib/release";
 
 interface Props {
   guide: Guide;
+  headingLevel?: "h2" | "h3";
 }
 
-const { guide } = Astro.props;
+const { guide, headingLevel: Heading = "h3" } = Astro.props;
 const eyebrow = cardEyebrow(guide);
 const ordered = await guidesInContentOrder();
 const primaryHref = guidePath(guide);
@@ -47,11 +48,11 @@ const icon = icons[eyebrow.topic] || icons.beginner;
     <svg class="guide-card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" set:html={icon} />
     <span>{eyebrow.label}</span>
   </p>
-  <h2 class="mt-2 text-xl font-semibold leading-snug tracking-tight">
+  <Heading class="mt-2 text-xl font-semibold leading-snug tracking-tight">
     <a class="guide-card-link text-[var(--text-main)] no-underline hover:text-[var(--accent-primary)]" href={primaryHref}>
       {cardTitle(guide)}
     </a>
-  </h2>
+  </Heading>
   <p class="mt-3 text-[0.98rem] leading-7 text-[var(--text-muted)]">{description}</p>
   <p class="guide-card-meta mt-4 text-sm text-[var(--text-muted)]">
     <span>{cardStamp(guide)}</span>

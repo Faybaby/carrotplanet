@@ -1,0 +1,310 @@
+{
+  "scope": "static-build",
+  "origin": "https://carrotplanetguide.com",
+  "issues": [],
+  "pages": [
+    {
+      "page": "/404.html",
+      "types": [],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/about/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/category/guides/",
+      "types": [
+        "CollectionPage",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/category/settings/",
+      "types": [
+        "CollectionPage",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/category/tools/",
+      "types": [
+        "CollectionPage",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/contact/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 6
+    },
+    {
+      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 4
+    },
+    {
+      "page": "/guides/carrot-planet-conveyor-splitters/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 5,
+      "stepCount": 5
+    },
+    {
+      "page": "/guides/carrot-planet-coop-host/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 4
+    },
+    {
+      "page": "/guides/carrot-planet-demo-vs-full-game/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 2,
+      "stepCount": 4
+    },
+    {
+      "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 3
+    },
+    {
+      "page": "/guides/carrot-planet-giant-carrots-orders/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 6,
+      "stepCount": 5
+    },
+    {
+      "page": "/guides/carrot-planet-planting-mode/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 6
+    },
+    {
+      "page": "/guides/carrot-planet-release-date/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "faqCount": 2,
+      "stepCount": 0
+    },
+    {
+      "page": "/guides/carrot-planet-slot-machine-shrines/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 3
+    },
+    {
+      "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 5
+    },
+    {
+      "page": "/",
+      "types": [
+        "WebSite",
+        "Organization",
+        "VideoGame",
+        "ItemList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/privacy/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/read/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/search/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/settings/carrot-planet-build-messages/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 3
+    },
+    {
+      "page": "/settings/carrot-planet-controller-camera/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 2
+    },
+    {
+      "page": "/settings/carrot-planet-voice-chat/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 4,
+      "stepCount": 4
+    },
+    {
+      "page": "/terms/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
+      "page": "/tools/upgrade-machine-unlock-checklist/",
+      "types": [
+        "WebPage",
+        "Article",
+        "Organization",
+        "BreadcrumbList",
+        "WebApplication",
+        "HowTo",
+        "FAQPage"
+      ],
+      "faqCount": 5,
+      "stepCount": 6
+    }
+  ],
+  "note": "Local JSON-LD structure, references and page alignment. Does not establish rich result eligibility.",
+  "status": "pass",
+  "summary": {
+    "pages": 26,
+    "errors": 0,
+    "warnings": 0
+  }
+}

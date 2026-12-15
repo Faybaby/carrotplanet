@@ -1,0 +1,170 @@
+{
+  "scope": "static-build",
+  "origin": "https://carrotplanetguide.com",
+  "issues": [],
+  "pages": [
+    {
+      "page": "/404.html",
+      "headings": "12333",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/about/",
+      "headings": "12222",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/category/guides/",
+      "headings": "122222222222",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/category/settings/",
+      "headings": "1222",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/category/tools/",
+      "headings": "12",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/contact/",
+      "headings": "12222",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+      "headings": "1223333332233332223333",
+      "images": 2,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+      "headings": "12233332233332223333",
+      "images": 2,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/guides/carrot-planet-conveyor-splitters/",
+      "headings": "1223333322333332223333",
+      "images": 1,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/guides/carrot-planet-coop-host/",
+      "headings": "12233332233332223333",
+      "images": 1,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/guides/carrot-planet-demo-vs-full-game/",
+      "headings": "122333322233223333",
+      "images": 1,
+      "ariaReferences": 2
+    },
+    {
+      "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "headings": "1223332233332223333",
+      "images": 1,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/guides/carrot-planet-giant-carrots-orders/",
+      "headings": "12233333223333332223333",
+      "images": 2,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/guides/carrot-planet-planting-mode/",
+      "headings": "1223333332233332223333",
+      "images": 2,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/guides/carrot-planet-release-date/",
+      "headings": "1222233223333",
+      "images": 1,
+      "ariaReferences": 2
+    },
+    {
+      "page": "/guides/carrot-planet-slot-machine-shrines/",
+      "headings": "1223332233332223333",
+      "images": 1,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+      "headings": "122333332233332223333",
+      "images": 1,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/",
+      "headings": "122333333333333333",
+      "images": 2,
+      "ariaReferences": 2
+    },
+    {
+      "page": "/privacy/",
+      "headings": "1222222222",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/read/",
+      "headings": "122333333223333212223333332233333212233333322333321223333322333321223333322333333212233333223333321223333223333212233332233332122333322122333223333212233322333321223322333321223333223333212221223332233332",
+      "images": 20,
+      "ariaReferences": 2
+    },
+    {
+      "page": "/search/",
+      "headings": "1",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/settings/carrot-planet-build-messages/",
+      "headings": "1223332233332223333",
+      "images": 1,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/settings/carrot-planet-controller-camera/",
+      "headings": "122332233332223333",
+      "images": 1,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/settings/carrot-planet-voice-chat/",
+      "headings": "12233332233332223333",
+      "images": 2,
+      "ariaReferences": 1
+    },
+    {
+      "page": "/terms/",
+      "headings": "1222222222",
+      "images": 0,
+      "ariaReferences": 0
+    },
+    {
+      "page": "/tools/upgrade-machine-unlock-checklist/",
+      "headings": "1223333332233333223333",
+      "images": 2,
+      "ariaReferences": 3
+    }
+  ],
+  "note": "Static checks only. Keyboard, screen reader and contrast testing remain separate.",
+  "status": "pass",
+  "summary": {
+    "pages": 26,
+    "errors": 0,
+    "warnings": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "revision": "084f99a6606cb48393a7d2874ef68d3c5b84edb1",
+    "bytes": {
+      "home": 37738,
+      "homeGzip": 7991,
+      "largestPage": 154961,
+      "totalHtml": 994548,
+      "css": 74566,
+      "hero": 252299,
+      "executableJs": 174279
+    }
+  },
+  "bytes": {
+    "home": 39802,
+    "homeGzip": 8256,
+    "largestPage": 154961,
+    "totalHtml": 996019,
+    "css": 74633,
+    "hero": 252299,
+    "executableJs": 174279
+  },
+  "scope": "Local bytes. homeGzip uses node:zlib, independent of CDN settings. JS counts repeated inline code across pages, excluding JSON-LD. Browser lab timings recorded separately.",
+  "field": {
+    "LCP": null,
+    "INP": null,
+    "CLS": null
+  },
+  "status": "within internal byte thresholds"
+}

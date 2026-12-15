@@ -1,0 +1,20 @@
+[
+  {"id":"carrot-planet-beginner-bunny-terminal","name":"first harvest","clusterId":"Guides","page":"/guides/carrot-planet-beginner-bunny-terminal/","entityIds":["game","demo","bunny-terminal","bunny-mothership"]},
+  {"id":"upgrade-machine-unlock-checklist","name":"machine unlocks","clusterId":"Tools","page":"/tools/upgrade-machine-unlock-checklist/","entityIds":["game","demo","bunny-terminal","suction-power"]},
+  {"id":"carrot-planet-planting-mode","name":"planting mode","clusterId":"Guides","page":"/guides/carrot-planet-planting-mode/","entityIds":["game","demo","planting-pylon","seedbots"]},
+  {"id":"carrot-planet-vehicles-villagers-coop","name":"multiplayer vehicles","clusterId":"Guides","page":"/guides/carrot-planet-vehicles-villagers-coop/","entityIds":["game","demo","villager","vehicle"]},
+  {"id":"carrot-planet-giant-carrots-orders","name":"giant carrots","clusterId":"Guides","page":"/guides/carrot-planet-giant-carrots-orders/","entityIds":["game","demo","giant-carrot","push-raker"]},
+  {"id":"carrot-planet-conveyor-splitters","name":"belt routing","clusterId":"Guides","page":"/guides/carrot-planet-conveyor-splitters/","entityIds":["game","demo","splitter","sorter","junction"]},
+  {"id":"carrot-planet-bunnybots-dock-zone","name":"dock coverage","clusterId":"Guides","page":"/guides/carrot-planet-bunnybots-dock-zone/","entityIds":["game","demo","bunnybots","dock-zone"]},
+  {"id":"carrot-planet-voice-chat","name":"voice chat","clusterId":"Settings","page":"/settings/carrot-planet-voice-chat/","entityIds":["game","demo","voice-tab","microphone"]},
+  {"id":"carrot-planet-demo-vs-full-game","name":"save transfer","clusterId":"Guides","page":"/guides/carrot-planet-demo-vs-full-game/","entityIds":["game","demo","demo-save","steam"]},
+  {"id":"carrot-planet-slot-machine-shrines","name":"shrine effects","clusterId":"Guides","page":"/guides/carrot-planet-slot-machine-shrines/","entityIds":["game","demo","slot-machine","safe-harvest"]},
+  {"id":"carrot-planet-explosive-carrots-safe-harvest","name":"gameplay toggle","clusterId":"Guides","page":"/guides/carrot-planet-explosive-carrots-safe-harvest/","entityIds":["game","demo","safe-harvest","boomer-carrot"]},
+  {"id":"carrot-planet-controller-camera","name":"camera settings","clusterId":"Settings","page":"/settings/carrot-planet-controller-camera/","entityIds":["game","demo","tps-view","fps-view"]},
+  {"id":"carrot-planet-coop-host","name":"co-op capacity","clusterId":"Guides","page":"/guides/carrot-planet-coop-host/","entityIds":["game","demo","planet-size","multiplayer-host"]},
+  {"id":"carrot-planet-release-date","name":"launch date","clusterId":"Guides","page":"/guides/carrot-planet-release-date/","entityIds":["game","demo","steam"]},
+  {"id":"carrot-planet-build-messages","name":"placement warnings","clusterId":"Settings","page":"/settings/carrot-planet-build-messages/","entityIds":["game","demo","station-pad","machine-preview"]},
+  {"id":"checklist-cards","name":"upgrade tracking","clusterId":"Tools","page":"/tools/upgrade-machine-unlock-checklist/","entityIds":["game","demo","unlock-checklist"]},
+  {"id":"suction-cost","name":"suction upgrade cost","clusterId":"Tools","page":"/tools/upgrade-machine-unlock-checklist/","entityIds":["game","demo","suction-power"]},
+  {"id":"dock-preview","name":"dock layout preview","clusterId":"Tools","page":"/tools/upgrade-machine-unlock-checklist/","entityIds":["game","demo","dock-zone"]}
+]

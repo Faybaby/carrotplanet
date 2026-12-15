@@ -12,7 +12,7 @@
     "prebuild": "node scripts/generate-assets.mjs",
     "dev": "astro dev",
     "build": "astro build && node scripts/prune-subdir.mjs && node scripts/ensure-img-dims.mjs && node scripts/insert-after-lead-ad.mjs",
-    "postbuild": "node scripts/verify-dist.mjs",
+    "postbuild": "node scripts/verify-dist.mjs && node seo/scripts/validation/check.mjs --build",
     "build:mode-a": "node scripts/use-profile.mjs mode-a-content && npm run build && node scripts/copy-audit.mjs BUILD_AUDIT.mode-a-pure.md",
     "build:mode-a-mixed": "node scripts/use-profile.mjs mode-a-mixed && npm run build && node scripts/copy-audit.mjs BUILD_AUDIT.mode-a-mixed.md",
     "build:mode-a-subdir": "node scripts/use-profile.mjs mode-a-subdir && npm run build && node scripts/copy-audit.mjs BUILD_AUDIT.mode-a-subdir.md",
@@ -31,6 +31,11 @@
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.19",
     "@tailwindcss/vite": "^4.1.18",
+    "js-yaml": "4.3.3",
+    "parse5": "8.1.1",
+    "playwright-core": "1.49.1",
+    "sax": "1.6.1",
+    "sharp": "0.34.5",
     "tailwindcss": "^4.1.18",
     "typescript": "^5.9.3"
   },

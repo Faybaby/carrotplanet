@@ -1,0 +1,30 @@
+[
+  {
+    "id":"LOCAL-01",
+    "question":"Does a passage label help a lexical retriever route Carrot Planet questions to the intended topic?",
+    "background":"An excerpt can omit its topic or share words with another guide. No website changes.",
+    "evidence":["Level D. Exploratory offline hypothesis."],
+    "null":"Labels do not improve topic selection.",
+    "alternative":"Labels improve topic selection.",
+    "independent":"Include the passage label.",
+    "dependent":"Fraction of questions with the editorial topic ranked first.",
+    "controls":["Same extracted passages","Same tokenizer, cosine score, and tie breaking","Same questions in both arms"],
+    "control":"Direct answer",
+    "treatment":"Passage title plus direct answer",
+    "baseline":"See the plain field in each split of the generated report.",
+    "dataset":"benchmarks/ai-queries/probes.json",
+    "holdout":"benchmarks/holdout-queries/probes.json",
+    "sampleSize":"15 development and 15 held-out phrasings, one per published article in each set. This small editorial sample tests extraction, not search traffic.",
+    "platforms":["Offline binary bag-of-words cosine"],
+    "duration":"One paired offline run on 2026-12-15",
+    "confounders":["Author-selected wording and targets","Multiple topics can be relevant","Held-out wording shares topics with development prompts","Some passage labels are editorial"],
+    "success":"Require an independently replicated held-out improvement and a two-sided exact paired p value below 0.05 before claiming an effect.",
+    "failure":"A significant held-out decrease would contradict the hypothesis. Otherwise treat weak evidence as inconclusive.",
+    "rollback":"Remove the offline treatment without changing the website.",
+    "rawData":"experiments/analysis/local-01.json",
+    "analysis":"Initial run: 9/15 to 10/15 on both splits. The holdout has one win and zero losses. Exact paired sign test p = 1. Criteria are exploratory and retrospective.",
+    "conclusion":"Insufficient evidence. This does not measure Google rankings, AI citations or accuracy.",
+    "status":"Inconclusive",
+    "reproduction":"Local rerun only. A fresh, independently labelled question set is needed."
+  }
+]

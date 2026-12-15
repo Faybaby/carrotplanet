@@ -7,14 +7,14 @@ import ToolHome from "../components/ToolHome.astro";
 import SearchBox from "../components/SearchBox.astro";
 import { siteConfig, sitePath } from "../lib/config";
 import { categoriesWithGuides, guidePath, publishedGuides } from "../lib/guides";
+import { cardTitle } from "../lib/card-topics";
 import { websiteSchema } from "../lib/schema";
 
 const statusLabel = homepageStatusLabel();
 const isTool = siteConfig.isTool;
 const guides = isTool ? [] : await publishedGuides();
 const categories = categoriesWithGuides(guides);
-const featured = guides.slice(0, 3);
-const beginnerGuide = guides.find((guide) => guide.data.category === "beginner") ?? featured[0];
+const beginnerGuide = guides.find((guide) => guide.data.category === "beginner") ?? guides[0];
 const description =
   siteConfig.isMixed
     ? `Complete Carrot Planet Steam guides, interactive progression checklist, Bunnybot automation layouts, and co-op hosting tips for groups of up to 16.`
@@ -34,7 +34,7 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
   path="/"
   image="/images/hero-keyart.jpg"
   preloadImage={true}
-  jsonLd={websiteSchema(featured.map((guide) => ({ name: guide.data.title, path: guidePath(guide) })))}
+  jsonLd={websiteSchema(guides.map((guide) => ({ name: cardTitle(guide), path: guidePath(guide) })))}
 >
   {siteConfig.isMixed ? (
     <>
@@ -137,7 +137,7 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
               <SearchBox large label={`Search ${siteConfig.gameName} guides`} />
             </div>
             <div class="mt-6 flex flex-wrap gap-3">
-              {featured[0] && (
+              {guides[0] && (
                 <a class="btn" href={guidePath(beginnerGuide)}>Start with beginner</a>
               )}
               <a class="btn btn-secondary" href={siteConfig.steamUrl} rel="noopener noreferrer">Steam page</a>

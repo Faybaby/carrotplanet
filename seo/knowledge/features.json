@@ -1,0 +1,5 @@
+[
+  {"id":"checklist-cards","name":"Progress checklist","page":"/tools/upgrade-machine-unlock-checklist/","selector":"#tool [data-mixed-checklist]","sourceId":"planner"},
+  {"id":"suction-cost","name":"Suction Power Cost","page":"/tools/upgrade-machine-unlock-checklist/","selector":"#tool .hub-kpi-grid","sourceId":"planner"},
+  {"id":"dock-preview","name":"Dock Zone Footprint","page":"/tools/upgrade-machine-unlock-checklist/","selector":"#tool .hub-dock-note","sourceId":"planner"}
+]

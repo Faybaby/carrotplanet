@@ -1,0 +1,836 @@
+[
+  {
+    "page": "/404.html",
+    "nodes": []
+  },
+  {
+    "page": "/about/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/about/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/about/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/category/guides/#collection",
+        "type": "CollectionPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/category/guides/#itemlist",
+        "type": "ItemList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/category/guides/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/category/settings/#collection",
+        "type": "CollectionPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/category/settings/#itemlist",
+        "type": "ItemList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/category/settings/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/category/tools/#collection",
+        "type": "CollectionPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/category/tools/#itemlist",
+        "type": "ItemList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/category/tools/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/contact/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/contact/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/contact/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-release-date/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-release-date/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-release-date/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-release-date/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-release-date/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/#website",
+        "type": "WebSite",
+        "links": {
+          "publisher": "https://carrotplanetguide.com/#organization",
+          "about": "https://carrotplanetguide.com/#game"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/#game",
+        "type": "VideoGame",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/#featured-guides",
+        "type": "ItemList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/privacy/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/privacy/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/read/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/read/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/read/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/search/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/search/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/search/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/terms/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/terms/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/terms/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#article",
+        "type": "Article",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "mainEntityOfPage": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#webpage",
+          "author": "https://carrotplanetguide.com/#organization",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/#organization",
+        "type": "Organization",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#tool",
+        "type": "WebApplication",
+        "links": {
+          "about": "https://carrotplanetguide.com/#game",
+          "isPartOf": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#webpage",
+          "publisher": "https://carrotplanetguide.com/#organization"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#howto",
+        "type": "HowTo",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/#faq",
+        "type": "FAQPage",
+        "links": {}
+      }
+    ]
+  }
+]

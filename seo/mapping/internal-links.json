@@ -1,0 +1,4420 @@
+[
+  {
+    "page": "/404.html",
+    "target": "/404.html",
+    "count": 1,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/",
+    "count": 2,
+    "anchors": [
+      "CP Carrot Planet Guide"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 2,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/read/",
+    "count": 4,
+    "fragments": [
+      "article-13",
+      "article-06",
+      "article-05"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 2,
+    "anchors": [
+      "16-Player Co-op Host Duties & Fixes",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 1,
+    "anchors": [
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 1,
+    "anchors": [
+      "Giant Carrots and Mothership Orders"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/404.html",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/about/",
+    "count": 2,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content",
+      "About"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/",
+    "count": 2,
+    "anchors": [
+      "CP Carrot Planet Guide"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 2,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/read/",
+    "count": 1,
+    "anchors": [
+      "Reading mode"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/contact/",
+    "count": 2,
+    "anchors": [
+      "contact page",
+      "Contact"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/about/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/category/guides/",
+    "count": 2,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Guides"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 2,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/read/",
+    "count": 12,
+    "fragments": [
+      "article-13",
+      "article-06",
+      "article-05",
+      "article-09",
+      "article-14",
+      "article-01",
+      "article-07",
+      "article-04",
+      "article-11",
+      "article-03",
+      "article-10"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 2,
+    "anchors": [
+      "16-Player Co-op Host Duties & Fixes",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 1,
+    "anchors": [
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 1,
+    "anchors": [
+      "Giant Carrots and Mothership Orders"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-demo-vs-full-game/",
+    "count": 1,
+    "anchors": [
+      "Demo Save Transfer to Full Game"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-release-date/",
+    "count": 1,
+    "anchors": [
+      "Release Date & Launch Guide"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 2,
+    "anchors": [
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "count": 1,
+    "anchors": [
+      "Co-op, Vehicles, and Villagers"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "count": 1,
+    "anchors": [
+      "Explosive Carrots and Safe Harvest"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 1,
+    "anchors": [
+      "Planting Mode Guide"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/guides/carrot-planet-slot-machine-shrines/",
+    "count": 1,
+    "anchors": [
+      "Slot Machine and Shrine Effects"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/category/guides/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/category/settings/",
+    "count": 2,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Settings"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 2,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/read/",
+    "count": 4,
+    "fragments": [
+      "article-15",
+      "article-12",
+      "article-08"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/settings/carrot-planet-build-messages/",
+    "count": 1,
+    "anchors": [
+      "Common Build Messages"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/settings/carrot-planet-controller-camera/",
+    "count": 1,
+    "anchors": [
+      "Controller, TPS View, and FPS View"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/settings/carrot-planet-voice-chat/",
+    "count": 1,
+    "anchors": [
+      "Voice Chat and Accessibility"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/category/settings/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/category/tools/",
+    "count": 2,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Tools"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "All Bunny Terminal Upgrades & Unlock Order",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/read/",
+    "count": 2,
+    "fragments": [
+      "article-02"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/category/tools/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/contact/",
+    "count": 2,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Contact"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/",
+    "count": 2,
+    "anchors": [
+      "CP Carrot Planet Guide"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 2,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/read/",
+    "count": 1,
+    "anchors": [
+      "Reading mode"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/terms/",
+    "count": 2,
+    "anchors": [
+      "Terms and DMCA page",
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/contact/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 32,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-harvest-carrots-near-the-station",
+      "step-2-convert-harvest-into-spendable-earnings",
+      "step-3-open-the-bunny-terminal-and-read-the-upgrade-cards",
+      "step-4-double-click-cards-to-buy-upgrades",
+      "step-5-place-machines-and-conveyor-belts",
+      "step-6-aim-the-loop-at-the-bunny-mothership",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "does-carrot-planet-demo-progress-carry-into-the-full-game",
+      "where-do-i-buy-early-upgrades-in-carrot-planet",
+      "what-should-i-unlock-after-hand-picking-carrots",
+      "why-does-joining-a-friends-planet-fail-with-a-version-prompt",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Harvest carrots near the station",
+      "Step 2: Convert harvest into spendable earnings",
+      "Step 3: Open the Bunny terminal and read the upgrade cards",
+      "Step 4: Double-click cards to buy upgrades",
+      "Step 5: Place machines and conveyor belts",
+      "Step 6: Aim the loop at the Bunny Mothership",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "Does Carrot Planet Demo progress carry into the full game?",
+      "Where do I buy early upgrades in Carrot Planet?",
+      "What should I unlock after hand picking carrots?",
+      "Why does joining a friend’s planet fail with a version prompt?",
+      "Related Guides",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 5,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Try our interactive tool",
+      "Carrot Planet Upgrades and Machine Unlock Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-01",
+      "article-06",
+      "article-05",
+      "article-03",
+      "article-07"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/guides/carrot-planet-demo-vs-full-game/",
+    "count": 3,
+    "anchors": [
+      "Demo save compatibility",
+      "how Demo saves work",
+      "Carrot Planet Demo vs Full Game"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 2,
+    "anchors": [
+      "conveyor belt and splitter setup",
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/settings/carrot-planet-build-messages/",
+    "count": 1,
+    "anchors": [
+      "common build warnings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Planting Mode Guide",
+      "Planting Mode Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 1,
+    "anchors": [
+      "Giant Carrots and Mothership Orders"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 28,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-place-a-bunnybot-dock",
+      "step-2-expand-the-dock-with-dock-zone",
+      "step-3-wait-for-5-sectors-mastered-before-carrot-rockets",
+      "step-4-use-giant-grip-when-bunnybots-face-giant-carrots",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "how-does-dock-zone-expand-a-bunnybot-dock",
+      "when-do-carrot-rockets-unlock-for-bunnybots",
+      "can-bunnybots-pull-giant-carrots",
+      "are-bunnybots-the-same-as-seedbots",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Place a Bunnybot dock",
+      "Step 2: Expand the dock with Dock Zone",
+      "Step 3: Wait for 5% sectors mastered before Carrot rockets",
+      "Step 4: Use Giant Grip when Bunnybots face giant carrots",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "How does Dock Zone expand a Bunnybot dock?",
+      "When do Carrot rockets unlock for Bunnybots?",
+      "Can Bunnybots pull giant carrots?",
+      "Are Bunnybots the same as Seedbots?",
+      "Related Guides",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 5,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Try our interactive tool",
+      "Carrot Planet Upgrades and Machine Unlock Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-07",
+      "article-05",
+      "article-01",
+      "article-06",
+      "article-03"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Giant Carrots and Mothership Orders",
+      "Giant Carrots and Mothership Orders"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Planting Mode Guide",
+      "Planting Mode Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 2,
+    "anchors": [
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 1,
+    "anchors": [
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 31,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-place-conveyor-belts-outside-the-station-pad",
+      "step-2-connect-the-line-to-the-station-belt-sockets",
+      "step-3-add-splitters-where-one-belt-must-feed-two-directions",
+      "step-4-check-the-outputs-and-filters",
+      "step-5-read-placement-warnings-before-you-rebuild",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "where-should-conveyor-belts-connect-in-carrot-planet",
+      "do-splitters-stop-the-whole-line-when-one-side-jams",
+      "where-do-i-unlock-the-new-belt-pieces",
+      "why-cant-i-place-a-conveyor-belt-next-to-the-station",
+      "is-youre-standing-in-the-way-a-belt-bug",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Place conveyor belts outside the station pad",
+      "Step 2: Connect the line to the station belt sockets",
+      "Step 3: Add Splitters where one belt must feed two directions",
+      "Step 4: Check the outputs and filters",
+      "Step 5: Read placement warnings before you rebuild",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "Where should conveyor belts connect in Carrot Planet?",
+      "Do Splitters stop the whole line when one side jams?",
+      "Where do I unlock the new belt pieces?",
+      "Why can’t I place a conveyor belt next to the station?",
+      "Is “You’re standing in the way” a belt bug?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 5,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Try our interactive tool",
+      "Carrot Planet Upgrades and Machine Unlock Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-06",
+      "article-01",
+      "article-05",
+      "article-07",
+      "article-03"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/settings/carrot-planet-build-messages/",
+    "count": 1,
+    "anchors": [
+      "Carrot Planet Common Build Messages"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 1,
+    "anchors": [
+      "Giant Carrots and Mothership Orders"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 1,
+    "anchors": [
+      "Planting Mode Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-conveyor-splitters/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 28,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-mute-one-player-in-the-voice-tab",
+      "step-2-let-the-host-turn-voice-chat-off-for-everyone",
+      "step-3-update-both-clients-after-a-version-mismatch",
+      "step-4-keep-the-crew-within-the-16-player-cap",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "where-can-the-host-turn-voice-chat-off-for-everyone",
+      "can-i-mute-one-player-without-turning-off-all-voice-chat",
+      "what-happens-if-the-versions-do-not-match-when-i-join",
+      "how-many-players-can-join-one-planet",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Mute one player in the Voice tab",
+      "Step 2: Let the host turn Voice chat off for everyone",
+      "Step 3: Update both clients after a version mismatch",
+      "Step 4: Keep the crew within the 16-player cap",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "Where can the host turn Voice chat off for everyone?",
+      "Can I mute one player without turning off all Voice chat?",
+      "What happens if the versions do not match when I join?",
+      "How many players can join one planet?",
+      "Related Guides",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-13",
+      "article-04",
+      "article-01",
+      "article-07",
+      "article-06"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Co-op, Vehicles, and Villagers",
+      "Co-op, Vehicles, and Villagers"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/settings/carrot-planet-voice-chat/",
+    "count": 1,
+    "anchors": [
+      "Carrot Planet Voice Chat and Accessibility"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 2,
+    "anchors": [
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 1,
+    "anchors": [
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-coop-host/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/guides/carrot-planet-demo-vs-full-game/",
+    "count": 17,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-check-the-demo-save-rule",
+      "step-2-use-planting-mode-in-the-demo",
+      "step-3-practice-the-opening-route",
+      "step-4-check-the-release-date-page-for-launch-status",
+      "tips--common-mistakes",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Check the Demo save rule",
+      "Step 2: Use Planting mode in the Demo",
+      "Step 3: Practice the opening route",
+      "Step 4: Check the release-date page for launch status",
+      "Tips & Common Mistakes",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-09",
+      "article-14",
+      "article-01",
+      "article-03",
+      "article-07"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/guides/carrot-planet-release-date/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Release Date & Launch Guide",
+      "Release Date & Launch Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 1,
+    "anchors": [
+      "Planting Mode Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-demo-vs-full-game/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "count": 25,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-open-gameplay-settings-for-explosive-carrots",
+      "step-2-turn-explosive-carrots-on-for-a-boomer-request",
+      "step-3-use-safe-harvest-to-defuse-a-pulled-boomer-carrot",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "does-the-explosive-carrots-setting-affect-other-players",
+      "when-should-i-turn-explosive-carrots-on",
+      "what-does-safe-harvest-do-to-a-boomer-carrot",
+      "can-the-slot-machine-trigger-safe-harvest",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Open Gameplay settings for Explosive carrots",
+      "Step 2: Turn Explosive carrots on for a boomer request",
+      "Step 3: Use Safe Harvest to defuse a pulled boomer carrot",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "Does the Explosive carrots setting affect other players?",
+      "When should I turn Explosive carrots on?",
+      "What does Safe Harvest do to a boomer carrot?",
+      "Can the slot machine trigger Safe Harvest?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-11",
+      "article-10",
+      "article-01",
+      "article-07",
+      "article-13"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/guides/carrot-planet-slot-machine-shrines/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Slot Machine and Shrine Effects",
+      "Slot Machine and Shrine Effects"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "count": 1,
+    "anchors": [
+      "Carrot Planet Co-op, Vehicles, and Villagers"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 2,
+    "anchors": [
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 2,
+    "anchors": [
+      "16-Player Co-op Host Duties & Fixes",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 33,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-check-the-mothership-order",
+      "step-2-use-the-push-raker-when-the-order-names-it",
+      "step-3-pick-up-the-carrot-or-send-it-home",
+      "step-4-submit-the-order",
+      "step-5-review-progress-in-the-stat-menu",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "can-i-harvest-giant-carrots-without-a-vehicle",
+      "can-vehicles-and-robots-harvest-giant-carrots-in-carrot-planet",
+      "how-much-is-the-push-raker-mothership-order",
+      "do-mothership-order-rewards-grow-with-carrot-value",
+      "what-does-the-stat-menu-show",
+      "do-bunnybots-need-giant-grip-for-giant-carrots",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Check the mothership order",
+      "Step 2: Use the Push Raker when the order names it",
+      "Step 3: Pick up the carrot or send it home",
+      "Step 4: Submit the order",
+      "Step 5: Review progress in the Stat Menu",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "Can I harvest giant carrots without a vehicle?",
+      "Can vehicles and robots harvest giant carrots in Carrot Planet?",
+      "How much is the Push Raker mothership order?",
+      "Do mothership order rewards grow with Carrot Value?",
+      "What does the Stat Menu show?",
+      "Do Bunnybots need Giant Grip for giant carrots?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 5,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Try our interactive tool",
+      "Carrot Planet Upgrades and Machine Unlock Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-05",
+      "article-01",
+      "article-07",
+      "article-06",
+      "article-03"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Bunnybots and Dock Zone",
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "count": 1,
+    "anchors": [
+      "Carrot Planet Co-op, Vehicles, and Villagers"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 2,
+    "anchors": [
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 1,
+    "anchors": [
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 1,
+    "anchors": [
+      "Planting Mode Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-giant-carrots-orders/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 31,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-switch-into-planting-mode",
+      "step-2-plant-with-seeds-or-the-rake",
+      "step-3-build-a-planting-pylon-on-a-mastered-sector",
+      "step-4-place-sprinkler-satellites-to-speed-regrowth",
+      "step-5-build-a-seedbot-nest-for-automatic-replanting",
+      "step-6-switch-back-to-harvest-mode",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "does-replanting-lower-completion-in-carrot-planet",
+      "how-do-i-switch-to-planting-mode",
+      "what-does-a-planting-pylon-do",
+      "how-do-seedbots-help-with-planting",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Switch into Planting mode",
+      "Step 2: Plant with Seeds or the Rake",
+      "Step 3: Build a Planting Pylon on a mastered sector",
+      "Step 4: Place Sprinkler Satellites to speed regrowth",
+      "Step 5: Build a Seedbot Nest for automatic replanting",
+      "Step 6: Switch back to harvest mode",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "Does replanting lower completion in Carrot Planet?",
+      "How do I switch to Planting mode?",
+      "What does a Planting Pylon do?",
+      "How do Seedbots help with planting?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 5,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Try our interactive tool",
+      "Carrot Planet Upgrades and Machine Unlock Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-03",
+      "article-01",
+      "article-07",
+      "article-06",
+      "article-09"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Bunnybots and Dock Zone",
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 1,
+    "anchors": [
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/guides/carrot-planet-demo-vs-full-game/",
+    "count": 1,
+    "anchors": [
+      "Demo Save Transfer to Full Game"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-planting-mode/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/guides/carrot-planet-release-date/",
+    "count": 7,
+    "fragments": [
+      "main",
+      "steam-official-source",
+      "what-demo-players-should-do-next",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Steam official source",
+      "What Demo players should do next",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-14",
+      "article-09",
+      "article-01",
+      "article-07",
+      "article-13"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/guides/carrot-planet-demo-vs-full-game/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Demo vs Full Game",
+      "Demo Save Transfer to Full Game"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 2,
+    "anchors": [
+      "16-Player Co-op Host Duties & Fixes",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-release-date/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/guides/carrot-planet-slot-machine-shrines/",
+    "count": 25,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-look-for-a-three-carrot-slot-machine-win",
+      "step-2-check-safe-harvest-on-a-boomer-carrot",
+      "step-3-review-slot-machine-spins-in-the-stat-menu",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "what-can-a-three-carrot-slot-machine-win-trigger",
+      "what-does-safe-harvest-do-to-a-boomer-carrot",
+      "where-can-i-see-slot-machine-spins",
+      "is-safe-harvest-only-from-a-shrine",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Look for a three-carrot slot machine win",
+      "Step 2: Check Safe Harvest on a boomer carrot",
+      "Step 3: Review slot machine spins in the Stat Menu",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "What can a three-carrot slot machine win trigger?",
+      "What does Safe Harvest do to a boomer carrot?",
+      "Where can I see slot machine spins?",
+      "Is Safe Harvest only from a shrine?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-10",
+      "article-11",
+      "article-01",
+      "article-07",
+      "article-13"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Explosive Carrots and Safe Harvest",
+      "Explosive Carrots and Safe Harvest"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 2,
+    "anchors": [
+      "16-Player Co-op Host Duties & Fixes",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-slot-machine-shrines/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "count": 29,
+    "fragments": [
+      "main",
+      "getting-started",
+      "step-by-step-guide",
+      "step-1-check-what-the-villagers-want",
+      "step-2-let-a-following-villager-take-a-spare-seat",
+      "step-3-use-the-map-to-teleport",
+      "step-4-turn-on-voice-chat-for-your-crew",
+      "step-5-toggle-explosive-carrots-only-for-yourself",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "how-many-players-can-join-one-planet-in-carrot-planet",
+      "can-villagers-ride-in-a-vehicle",
+      "how-often-can-i-use-paid-teleports",
+      "does-the-explosive-carrots-setting-affect-other-players",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Getting Started",
+      "Step-by-Step Guide",
+      "Step 1: Check what the villagers want",
+      "Step 2: Let a following villager take a spare seat",
+      "Step 3: Use the map to teleport",
+      "Step 4: Turn on Voice chat for your crew",
+      "Step 5: Toggle Explosive carrots only for yourself",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "How many players can join one planet in Carrot Planet?",
+      "Can villagers ride in a vehicle?",
+      "How often can I use Paid teleports?",
+      "Does the Explosive carrots setting affect other players?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/category/guides/",
+    "count": 3,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-04",
+      "article-13",
+      "article-01",
+      "article-07",
+      "article-06"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Co-op Host Duties",
+      "16-Player Co-op Host Duties & Fixes",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/settings/carrot-planet-voice-chat/",
+    "count": 1,
+    "anchors": [
+      "Carrot Planet Voice Chat and Accessibility"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "count": 1,
+    "anchors": [
+      "Carrot Planet Explosive Carrots and Safe Harvest"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 2,
+    "anchors": [
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 1,
+    "anchors": [
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/",
+    "count": 4,
+    "fragments": [
+      "main",
+      "guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "CP Carrot Planet Guide",
+      "Browse guides"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 4,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "All Bunny Terminal Upgrades & Unlock Order",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/read/",
+    "count": 16,
+    "fragments": [
+      "article-13",
+      "article-06",
+      "article-05",
+      "article-09",
+      "article-14",
+      "article-01",
+      "article-07",
+      "article-04",
+      "article-15",
+      "article-12",
+      "article-11",
+      "article-03",
+      "article-10",
+      "article-02",
+      "article-08"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 2,
+    "anchors": [
+      "16-Player Co-op Host Duties & Fixes",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 1,
+    "anchors": [
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 1,
+    "anchors": [
+      "Giant Carrots and Mothership Orders"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-demo-vs-full-game/",
+    "count": 1,
+    "anchors": [
+      "Demo Save Transfer to Full Game"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-release-date/",
+    "count": 1,
+    "anchors": [
+      "Release Date & Launch Guide"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 2,
+    "anchors": [
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "count": 1,
+    "anchors": [
+      "Co-op, Vehicles, and Villagers"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/settings/carrot-planet-build-messages/",
+    "count": 1,
+    "anchors": [
+      "Common Build Messages"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/settings/carrot-planet-controller-camera/",
+    "count": 1,
+    "anchors": [
+      "Controller, TPS View, and FPS View"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "count": 1,
+    "anchors": [
+      "Explosive Carrots and Safe Harvest"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 1,
+    "anchors": [
+      "Planting Mode Guide"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/guides/carrot-planet-slot-machine-shrines/",
+    "count": 1,
+    "anchors": [
+      "Slot Machine and Shrine Effects"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/settings/carrot-planet-voice-chat/",
+    "count": 1,
+    "anchors": [
+      "Voice Chat and Accessibility"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/privacy/",
+    "count": 2,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/",
+    "count": 2,
+    "anchors": [
+      "CP Carrot Planet Guide"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 2,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/read/",
+    "count": 1,
+    "anchors": [
+      "Reading mode"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/privacy/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/",
+    "count": 1,
+    "anchors": [
+      "Exit reading"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/read/",
+    "count": 15,
+    "fragments": [
+      "article-01",
+      "article-02",
+      "article-03",
+      "article-04",
+      "article-05",
+      "article-06",
+      "article-07",
+      "article-08",
+      "article-09",
+      "article-10",
+      "article-11",
+      "article-12",
+      "article-13",
+      "article-14",
+      "article-15"
+    ],
+    "anchors": [
+      "01 Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+      "02 Carrot Planet Upgrades and Machine Unlock Checklist",
+      "03 Carrot Planet Planting Mode Guide",
+      "04 Carrot Planet Co-op, Vehicles, and Villagers",
+      "05 Carrot Planet Giant Carrots and Mothership Orders",
+      "06 Carrot Planet Conveyor Belts and Splitters",
+      "07 Carrot Planet Bunnybots and Dock Zone",
+      "08 Carrot Planet Voice Chat and Accessibility",
+      "09 Carrot Planet Demo vs Full Game",
+      "10 Carrot Planet Slot Machine and Shrine Effects",
+      "11 Carrot Planet Explosive Carrots and Safe Harvest",
+      "12 Carrot Planet Controller, TPS View, and FPS View",
+      "13 Carrot Planet Co-op Host Duties",
+      "14 Carrot Planet Release Date & Launch Guide",
+      "15 Carrot Planet Common Build Messages"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-demo-vs-full-game/",
+    "count": 6,
+    "anchors": [
+      "Demo save compatibility",
+      "how Demo saves work",
+      "Carrot Planet Demo vs Full Game"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 13,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Try our interactive tool",
+      "Carrot Planet Upgrades and Machine Unlock Checklist"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 4,
+    "anchors": [
+      "conveyor belt and splitter setup",
+      "Carrot Planet Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/settings/carrot-planet-build-messages/",
+    "count": 3,
+    "anchors": [
+      "common build warnings",
+      "Carrot Planet Common Build Messages"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-planting-mode/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Planting Mode Guide"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 8,
+    "anchors": [
+      "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 4,
+    "anchors": [
+      "five ways to harvest giant carrots in 1.4",
+      "Carrot Planet Giant Carrots and Mothership Orders"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 4,
+    "anchors": [
+      "Carrot Planet Bunnybots and Dock Zone"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Co-op Host Duties"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/settings/carrot-planet-voice-chat/",
+    "count": 5,
+    "anchors": [
+      "Carrot Planet Voice Chat and Accessibility"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Explosive Carrots and Safe Harvest"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "count": 5,
+    "anchors": [
+      "Carrot Planet Co-op, Vehicles, and Villagers"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/settings/carrot-planet-controller-camera/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Controller, TPS View, and FPS View"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-release-date/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Release Date & Launch Guide"
+    ]
+  },
+  {
+    "page": "/read/",
+    "target": "/guides/carrot-planet-slot-machine-shrines/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Slot Machine and Shrine Effects"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/search/",
+    "count": 2,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Search"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/",
+    "count": 2,
+    "anchors": [
+      "CP Carrot Planet Guide"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 2,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/read/",
+    "count": 1,
+    "anchors": [
+      "Reading mode"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/search/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/settings/carrot-planet-build-messages/",
+    "count": 25,
+    "fragments": [
+      "main",
+      "quick-recommended-settings-table",
+      "step-by-step-guide",
+      "step-1-step-aside-when-the-preview-says-youre-standing-in-the-way",
+      "step-2-move-away-from-the-station-pad-when-you-see-too-close-to-the-base",
+      "step-3-keep-the-footprint-off-rabbits-and-parked-vehicles",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "is-youre-standing-in-the-way-a-build-bug",
+      "what-does-too-close-to-the-base-mean",
+      "can-i-build-a-machine-on-a-rabbit",
+      "can-i-build-on-a-parked-vehicle",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Quick Recommended Settings Table",
+      "Step-by-Step Guide",
+      "Step 1: Step aside when the preview says You’re standing in the way",
+      "Step 2: Move away from the station pad when you see Too close to the base",
+      "Step 3: Keep the footprint off rabbits and parked vehicles",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "Is “You’re standing in the way” a build bug?",
+      "What does “Too close to the base” mean?",
+      "Can I build a machine on a rabbit?",
+      "Can I build on a parked vehicle?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 4,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Carrot Planet Upgrades and Machine Unlock Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/category/settings/",
+    "count": 3,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-15",
+      "article-12",
+      "article-08",
+      "article-06",
+      "article-01"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Conveyor Belts and Splitters",
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/settings/carrot-planet-controller-camera/",
+    "count": 1,
+    "anchors": [
+      "Controller, TPS View, and FPS View"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/settings/carrot-planet-voice-chat/",
+    "count": 1,
+    "anchors": [
+      "Voice Chat and Accessibility"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 2,
+    "anchors": [
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-build-messages/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/settings/carrot-planet-controller-camera/",
+    "count": 23,
+    "fragments": [
+      "main",
+      "quick-recommended-settings-table",
+      "step-by-step-guide",
+      "step-1-use-the-view-names-tps-view-and-fps-view",
+      "step-2-keep-voice-chat-on-the-voice-tab",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "what-are-the-named-views-in-carrot-planet",
+      "is-tps-view-the-same-as-fps-view",
+      "where-do-i-find-voice-chat-controls",
+      "how-do-the-view-names-differ-from-voice-chat",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Quick Recommended Settings Table",
+      "Step-by-Step Guide",
+      "Step 1: Use the view names TPS View and FPS View",
+      "Step 2: Keep Voice chat on the Voice tab",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "What are the named views in Carrot Planet?",
+      "Is TPS View the same as FPS View?",
+      "Where do I find Voice chat controls?",
+      "How do the view names differ from Voice chat?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/category/settings/",
+    "count": 3,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-12",
+      "article-15",
+      "article-08",
+      "article-01",
+      "article-07"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/settings/carrot-planet-voice-chat/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Voice Chat and Accessibility",
+      "Voice Chat and Accessibility"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/settings/carrot-planet-build-messages/",
+    "count": 1,
+    "anchors": [
+      "Common Build Messages"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 2,
+    "anchors": [
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-controller-camera/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/settings/carrot-planet-voice-chat/",
+    "count": 27,
+    "fragments": [
+      "main",
+      "quick-recommended-settings-table",
+      "step-by-step-guide",
+      "step-1-open-the-voice-tab",
+      "step-2-choose-voice-activation-or-push-to-talk",
+      "step-3-set-volume-per-player-mute-and-the-cute-voice-filter",
+      "step-4-let-the-host-turn-voice-chat-off-for-everyone",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "how-do-i-turn-on-voice-chat-in-carrot-planet",
+      "what-key-is-push-to-talk-in-carrot-planet",
+      "can-i-mute-one-player-without-turning-off-all-voice-chat",
+      "where-can-the-host-disable-voice-chat-for-everyone",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Quick Recommended Settings Table",
+      "Step-by-Step Guide",
+      "Step 1: Open the Voice tab",
+      "Step 2: Choose voice activation or push to talk",
+      "Step 3: Set volume, per-player mute, and the Cute voice filter",
+      "Step 4: Let the host turn Voice chat off for everyone",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "How do I turn on Voice chat in Carrot Planet?",
+      "What key is push to talk in Carrot Planet?",
+      "Can I mute one player without turning off all Voice chat?",
+      "Where can the host disable Voice chat for everyone?",
+      "Related Guides"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 3,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Open the checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/category/settings/",
+    "count": 3,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-08",
+      "article-15",
+      "article-12",
+      "article-13",
+      "article-04"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/guides/carrot-planet-vehicles-villagers-coop/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Co-op, Vehicles, and Villagers",
+      "Co-op, Vehicles, and Villagers"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Co-op Host Duties",
+      "16-Player Co-op Host Duties & Fixes",
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/settings/carrot-planet-controller-camera/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Controller, TPS View, and FPS View",
+      "Controller, TPS View, and FPS View"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/settings/carrot-planet-build-messages/",
+    "count": 1,
+    "anchors": [
+      "Common Build Messages"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/settings/carrot-planet-voice-chat/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/terms/",
+    "count": 2,
+    "fragments": [
+      "main"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Terms & DMCA"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/",
+    "count": 2,
+    "anchors": [
+      "CP Carrot Planet Guide"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 2,
+    "fragments": [
+      "tool"
+    ],
+    "anchors": [
+      "Checklist",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/category/tools/",
+    "count": 1,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/read/",
+    "count": 1,
+    "anchors": [
+      "Reading mode"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/privacy/",
+    "count": 2,
+    "anchors": [
+      "privacy policy",
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/contact/",
+    "count": 2,
+    "anchors": [
+      "contact page",
+      "Contact"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 1,
+    "anchors": [
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 1,
+    "anchors": [
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/terms/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/tools/upgrade-machine-unlock-checklist/",
+    "count": 36,
+    "fragments": [
+      "main",
+      "tool",
+      "getting-started",
+      "optimal-unlock-order",
+      "step-1-buy-tool-upgrades-at-the-bunny-terminal",
+      "step-2-place-machines-and-conveyor-belts-outside-the-pad",
+      "step-3-add-splitters-to-split-a-belt-line",
+      "step-4-deploy-bunnybots-and-expand-dock-zone",
+      "step-5-unlock-carrot-rockets-at-5-mastery",
+      "step-6-handle-giant-carrots-with-rabbitor-or-giant-grip",
+      "tips--common-mistakes",
+      "frequently-asked-questions",
+      "what-are-the-current-suction-power-upgrade-prices",
+      "when-do-carrot-rockets-unlock-for-bunnybots",
+      "why-cant-i-place-a-machine-next-to-the-station",
+      "do-splitters-stop-the-whole-line-when-one-side-jams",
+      "can-bunnybots-pull-giant-carrots-without-extra-upgrades",
+      "related-guides"
+    ],
+    "anchors": [
+      "Skip to content",
+      "Checklist",
+      "Getting Started",
+      "Optimal Unlock Order",
+      "Step 1: Buy tool upgrades at the Bunny terminal",
+      "Step 2: Place machines and conveyor belts outside the pad",
+      "Step 3: Add Splitters to split a belt line",
+      "Step 4: Deploy Bunnybots and expand Dock Zone",
+      "Step 5: Unlock Carrot rockets at 5% mastery",
+      "Step 6: Handle giant carrots with Rabbitor or Giant Grip",
+      "Tips & Common Mistakes",
+      "Frequently Asked Questions",
+      "What are the current Suction Power upgrade prices?",
+      "When do Carrot rockets unlock for Bunnybots?",
+      "Why can’t I place a machine next to the station?",
+      "Do Splitters stop the whole line when one side jams?",
+      "Can Bunnybots pull giant carrots without extra upgrades?",
+      "Related Guides",
+      "Try our interactive tool",
+      "Upgrades & Machine Unlock Hub"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/",
+    "count": 3,
+    "anchors": [
+      "CP Carrot Planet Guide",
+      "Home"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/category/guides/",
+    "count": 1,
+    "anchors": [
+      "Guides"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/category/tools/",
+    "count": 2,
+    "anchors": [
+      "Tools"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/category/settings/",
+    "count": 1,
+    "anchors": [
+      "Settings"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/read/",
+    "count": 5,
+    "fragments": [
+      "article-02",
+      "article-07",
+      "article-05",
+      "article-01",
+      "article-06"
+    ],
+    "anchors": [
+      "Reading mode",
+      "Continuous reading"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/guides/carrot-planet-giant-carrots-orders/",
+    "count": 3,
+    "anchors": [
+      "five ways to harvest giant carrots in 1.4",
+      "Carrot Planet Giant Carrots and Mothership Orders",
+      "Giant Carrots and Mothership Orders"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/guides/carrot-planet-beginner-bunny-terminal/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+      "Beginner Guide: First Harvest to Bunny Terminal",
+      "Beginner Guide"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/guides/carrot-planet-conveyor-splitters/",
+    "count": 2,
+    "anchors": [
+      "Carrot Planet Conveyor Belts and Splitters",
+      "Conveyor Belts and Splitters"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/guides/carrot-planet-bunnybots-dock-zone/",
+    "count": 3,
+    "anchors": [
+      "Carrot Planet Bunnybots and Dock Zone",
+      "Bunnybots & Dock Zone Automation Guide",
+      "Bunnybots & Dock Zone"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/guides/carrot-planet-coop-host/",
+    "count": 1,
+    "anchors": [
+      "16-Player Co-op Guide"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/search/",
+    "count": 1,
+    "anchors": [
+      "Search"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/about/",
+    "count": 1,
+    "anchors": [
+      "About"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/contact/",
+    "count": 1,
+    "anchors": [
+      "Contact"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/privacy/",
+    "count": 1,
+    "anchors": [
+      "Privacy"
+    ]
+  },
+  {
+    "page": "/tools/upgrade-machine-unlock-checklist/",
+    "target": "/terms/",
+    "count": 1,
+    "anchors": [
+      "Terms & DMCA"
+    ]
+  }
+]

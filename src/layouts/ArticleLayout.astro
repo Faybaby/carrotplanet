@@ -9,6 +9,7 @@ import {
   categoryOf,
   formatGuideDate,
   guideDate,
+  guidePublishedDate,
   guidePath,
   guideMarkdown,
   relatedGuides,
@@ -48,11 +49,7 @@ const { guide, guides } = Astro.props;
 const category = categoryOf(guide);
 const path = guidePath(guide);
 const markdown = guideMarkdown(guide);
-const published = guide.data.published_at
-  ? (guide.data.published_at instanceof Date
-      ? guide.data.published_at.toISOString().slice(0, 10)
-      : String(guide.data.published_at).slice(0, 10))
-  : guideDate(guide);
+const published = guidePublishedDate(guide);
 const derived = derivedArticleCopy(guide);
 const quickAnswer = derived?.quickAnswer?.trim() || guide.data.quickAnswer?.trim() || firstParagraph(markdown);
 const seoTitle = derived?.seoTitle || guide.data.seo_title;
@@ -84,6 +81,7 @@ const jsonLd = articleGraph({
   title: seoTitle,
   description: metaDescription,
   path,
+  isChecklistArticle,
   datePublished: published,
   dateModified: guideDate(guide),
   image,
