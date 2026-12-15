@@ -1,0 +1,202 @@
+{
+  "observedDate": "2026-12-15",
+  "sourceFile": "search-sample.json",
+  "subject": "carrotplanetguide.com",
+  "scope": "单次英语桌面抽样。只把确认属于同一游戏的攻略页作为直接内容对照。公告镜像用于版本核对。短视频、社区、园艺和其他游戏可能争夺结果位置，不自动认定为同类攻略站。",
+  "comparisonSet": [
+    {
+      "name": "Carrot Planet Wiki",
+      "domain": "carrotplanet.wiki",
+      "role": "同游戏的垂直攻略，参考存档、升级和作业区域。存档页来自 Google 样本，其他页面来自补充检索。"
+    },
+    {
+      "name": "Treyex Gaming",
+      "domain": "www.treyexgaming.com",
+      "role": "综合游戏攻略站。通过补充检索确认阶段式攻略，仅作为内容对照。"
+    },
+    {
+      "name": "SteamDB",
+      "domain": "steamdb.info",
+      "role": "开发者更新镜像，用来交叉核对补丁范围。"
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854049384",
+      "reason": "原页面属于 Quadrillion Carrots，剔出同游戏分析，保留在原始结果中。"
+    }
+  ],
+  "findings": [
+    {
+      "sampleId": "s1",
+      "queryId": "q-5a8e67c19e81",
+      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+      "componentId": "c-carrot-planet-beginner-bunny-terminal",
+      "answerId": "a-carrot-planet-beginner-bunny-terminal",
+      "need": "第一批胡萝卜卖掉后先买什么",
+      "siteResults": [
+        {
+          "url": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/",
+          "position": 7
+        }
+      ],
+      "observation": "新手攻略出现在本次样本。结果还混入 Petit Planet 和园艺页面。补充阅读的 Treyex Gaming 按发展阶段串起工具、自动化和种植。",
+      "nextCheck": "用同一新存档记录第一次出售、首笔可用金额和第一个终端前置条件。只在可复算时建议具体顺序。",
+      "acceptance": "核对新手页和升级清单的首个动作。记录 build、终端截图和余额变化。",
+      "evidence": [
+        {
+          "sampleId": "w2",
+          "url": "https://www.treyexgaming.com/carrot-planet-walkthrough-guide/"
+        },
+        {
+          "sampleId": "s1",
+          "url": "https://game8.co/games/Petit-Planet/archives/647318"
+        }
+      ]
+    },
+    {
+      "sampleId": "s2",
+      "queryId": "q-cc38e0975fa4",
+      "page": "/tools/upgrade-machine-unlock-checklist/",
+      "componentId": "c-upgrade-machine-unlock-checklist",
+      "answerId": "a-upgrade-machine-unlock-checklist",
+      "need": "按当前存档规划升级",
+      "siteResults": [
+        {
+          "url": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/",
+          "position": 7
+        }
+      ],
+      "observation": "Carrot Planet Wiki 按升级方向讲优先级。本站可以勾选进度、预览作业区域并估算已知费用。Google 样本中的一篇 Steam 攻略实属另一款游戏。",
+      "nextCheck": "保留清单入口。分开核对正式版的 Pitchfork Power、Planting Pylon 和 Giant Grip 价格，不用 Demo 金额填缺口。",
+      "acceptance": "记录三个价格对应的版本和截图。缺少证据的金额保持未知。刷新、重置和费用计算要分别通过。",
+      "evidence": [
+        {
+          "sampleId": "w3",
+          "url": "https://carrotplanet.wiki/en/farming/carrot-planet-upgrades"
+        },
+        {
+          "sampleId": "s2",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854049384"
+        }
+      ]
+    },
+    {
+      "sampleId": "s3",
+      "queryId": "q-9e5d463ee17c",
+      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+      "componentId": "c-carrot-planet-bunnybots-dock-zone-5945d43f58",
+      "answerId": "a-carrot-planet-bunnybots-dock-zone-5945d43f58",
+      "need": "判断 Bunnybot Dock Zone 的实际边界",
+      "siteResults": [
+        {
+          "url": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/",
+          "position": 2
+        }
+      ],
+      "observation": "Carrot Planet Wiki 已按区域形状、升级门槛和布局回答问题。本站有图形预览，可用同一组场景验证。",
+      "nextCheck": "先核对 Dock Zone 对应的真实格子，再决定是否修正文案或预览。",
+      "acceptance": "按相同任务在范围内、边界上、范围外各跑一遍，记录版本和移动轨迹，标明哪些属于 Demo。",
+      "evidence": [
+        {
+          "sampleId": "w1",
+          "url": "https://carrotplanet.wiki/en/automation/carrot-planet-bunnybot-docks"
+        }
+      ]
+    },
+    {
+      "sampleId": "s4",
+      "queryId": "q-367f808ed20b",
+      "page": "/guides/carrot-planet-coop-host/",
+      "componentId": "c-carrot-planet-coop-host",
+      "answerId": "a-carrot-planet-coop-host",
+      "need": "为六人联机选合适的星球",
+      "siteResults": [],
+      "observation": "开发者 1.3 公告列出星球尺寸和人数上限。Treyex Gaming 的概览给出总上限，玩家仍需根据建档条件判断。",
+      "nextCheck": "复核六人示例、现有存档和新建星球的区别。检查其他文章是否把最大值写成所有星球的容量。",
+      "acceptance": "三种尺寸的上限核对公告。另用不同主机和访客验证存档，不把公告当作实测。",
+      "evidence": [
+        {
+          "sampleId": "s4",
+          "url": "https://steamdb.info/patchnotes/27362767/"
+        },
+        {
+          "sampleId": "w2",
+          "url": "https://www.treyexgaming.com/carrot-planet-walkthrough-guide/"
+        }
+      ]
+    },
+    {
+      "sampleId": "s5",
+      "queryId": "q-af6b42dd059b",
+      "page": "/guides/carrot-planet-demo-vs-full-game/",
+      "componentId": "c-carrot-planet-demo-vs-full-game-dca3bd04a6",
+      "answerId": "a-carrot-planet-demo-vs-full-game-dca3bd04a6",
+      "need": "试玩存档能否转入正式版",
+      "siteResults": [
+        {
+          "url": "https://carrotplanetguide.com/guides/carrot-planet-release-date/",
+          "position": 1
+        }
+      ],
+      "observation": "同一批结果出现本站发售页和 Carrot Planet Wiki 的专门存档页。本站原计划优先回答存档的页面和实际命中的页面不同。",
+      "nextCheck": "保留发售页入口和存档攻略。分别检查这两条路径在 Search Console 的查询，核对共享配置、首段、FAQ 是否同时更新。",
+      "acceptance": "可继承、不可继承和未知三组构建保持一致。没有持续查询证据前不合并页面或变更规范网址。",
+      "evidence": [
+        {
+          "sampleId": "s5",
+          "url": "https://carrotplanetguide.com/guides/carrot-planet-release-date/"
+        },
+        {
+          "sampleId": "s5",
+          "url": "https://carrotplanet.wiki/en/platform/carrot-planet-demo-save-transfer"
+        }
+      ]
+    },
+    {
+      "sampleId": "s6",
+      "queryId": "q-038513f859a9",
+      "page": "/guides/carrot-planet-giant-carrots-orders/",
+      "componentId": "c-carrot-planet-giant-carrots-orders-11eff2f87b",
+      "answerId": "a-carrot-planet-giant-carrots-orders-11eff2f87b",
+      "need": "不使用载具时怎么收巨型胡萝卜",
+      "siteResults": [],
+      "observation": "该词也匹配真实蔬菜收获。补充搜索查到 1.4 说明，区分原地拾取和自动送回基地。",
+      "nextCheck": "核对五种工具、两种去向及指定工具订单。下轮保留原查询并另测带 Steam 和游戏版本的问法。",
+      "acceptance": "区分游戏和农业内容。实测订单时保存条件、是否计数和到账截图。",
+      "evidence": [
+        {
+          "sampleId": "s6",
+          "url": "https://www.reddit.com/r/vegetablegardening/comments/vcusah/my_massive_carrot_harvest/"
+        },
+        {
+          "sampleId": "w4",
+          "url": "https://steamdb.info/patchnotes/27383318/"
+        }
+      ]
+    },
+    {
+      "sampleId": "s7",
+      "queryId": "q-c4eb416f36af",
+      "page": "/guides/carrot-planet-conveyor-splitters/",
+      "componentId": "c-carrot-planet-conveyor-splitters",
+      "answerId": "a-carrot-planet-conveyor-splitters",
+      "need": "选用分流器、分拣器还是合流接头",
+      "siteResults": [],
+      "observation": "1.3 更新记录体现新增组件和终端升级。补充检索的 Carrot Planet Wiki 把自动化拆成建设顺序和输送瓶颈。",
+      "nextCheck": "优先实测 Y Splitter 和 Sorter 的终端解锁条件，核对升级前后的建造卡片。",
+      "acceptance": "按零件记录方向、前置、版本和截图。用同一路径复查表格、快速答案和 FAQ，缺证据则继续标待核实。",
+      "evidence": [
+        {
+          "sampleId": "s7",
+          "url": "https://steamdb.info/patchnotes/27364198/"
+        },
+        {
+          "sampleId": "w2",
+          "url": "https://carrotplanet.wiki/en/automation/carrot-planet-automation"
+        }
+      ]
+    }
+  ],
+  "limits": "siteResults 为空仅表示本次前十未见本站。候选问题按语义关联，不能据此推断真实查询次数。内容机会需另行验证。未采集竞品流量、搜索量和模型引用率。"
+}
