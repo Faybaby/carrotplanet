@@ -1,0 +1,31 @@
+#!/bin/sh
+# Optional local check. Run with sh seo/scripts/validation/pre-commit after staging.
+set -eu
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+conflicts=$(git ls-files --unmerged)
+if [ -n "$conflicts" ]; then
+  echo 'Resolve Git conflicts before validating the staged site.' >&2
+  exit 1
+fi
+
+# Use the active index (including partial commits). The build rewrites tracked
+# assets, so keep its files and caches outside the developer's checkout.
+snapshot=$(mktemp -d "${TMPDIR:-/tmp}/carrot-staged.XXXXXXXX")
+trap 'rm -rf -- "$snapshot"' 0
+trap 'exit 1' HUP INT TERM
+git checkout-index --all --ignore-skip-worktree-bits --prefix="$snapshot/"
+git_vars=$(git rev-parse --local-env-vars)
+# Git prints only environment variable names, one per line.
+unset $git_vars
+(
+  cd "$snapshot"
+  export TMPDIR="$PWD" ASTRO_TELEMETRY_DISABLED=1 npm_config_offline=true
+  # Reinstall the staged lockfile from cache. Never reuse stale node_modules
+  # or fall back to fetching missing packages during a commit.
+  npm ci --offline --include=dev --ignore-scripts --no-audit --no-fund || {
+    echo 'Offline install failed. Check the staged lockfile and populate the npm cache with npm ci before retrying.' >&2
+    exit 1
+  }
+  node seo/run.mjs ci
+)

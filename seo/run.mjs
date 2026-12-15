@@ -18,7 +18,15 @@ switch(mode){
     run('scripts/experiments/retrieval');
     break;
   case 'browser': run('tests/regression/browser',...args); break;
-  case 'live': run('scripts/monitoring/live'); break;
+  case 'parity': run('tests/regression/parity',...args); break;
+  case 'live':
+    try { run('scripts/monitoring/live',...args); }
+    catch (err) {
+      // A completed audit can find regressions. Preserve its exit status and stdout.
+      if (!Number.isInteger(err.status)) throw err;
+      process.exitCode = err.status;
+    }
+    break;
   case 'gsc': case 'geo': run('scripts/reporting/'+mode,...args); break;
-  default: throw Error('Use ci, check, refresh, browser, live, gsc or geo');
+  default: throw Error('Use ci, check, refresh, browser, parity, live, gsc or geo');
 }

@@ -1,0 +1,174 @@
+{
+  "observedDate": "2026-12-15",
+  "dateBasis": "UTC",
+  "source": "OpenSEO get_serp_results",
+  "engine": "Google",
+  "market": {
+    "locationCode": 2840,
+    "country": "US",
+    "language": "en",
+    "device": "desktop"
+  },
+  "depth": 10,
+  "method": "Seven analyst-written probes. Each queryId links to a related question in seo/knowledge/queries.json, not a literal user query. Keep organic positions and public destination URLs only. Remove tracking parameters snr and srsltid. Preserve unrelated results so the original denominator stays visible.",
+  "limitations": [
+    "One sample per term. No volume, clicks, average position, index totals, AI answer text, citations or inferred traffic. Results absent at this depth have unknown positions.",
+    "Supplementary discovery is separate from the Google sample. Only selected inspected URLs are retained there. No position is assigned."
+  ],
+  "samples": [
+    {
+      "id": "s1",
+      "query": "carrot planet beginner guide",
+      "queryId": "q-5a8e67c19e81",
+      "organic": [
+        {"position": 1, "domain": "www.tiktok.com", "url": "https://www.tiktok.com/@bonsaibroz/video/7716650483082874142"},
+        {"position": 2, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=AiiOZOkOXLQ"},
+        {"position": 3, "domain": "www.reddit.com", "url": "https://www.reddit.com/r/ZafrostVideoGameGuide/comments/1ydygrd/petit_planet_how_to_get_carrot/"},
+        {"position": 4, "domain": "game8.co", "url": "https://game8.co/games/Petit-Planet/archives/647318"},
+        {"position": 5, "domain": "seedtofork.com", "url": "https://seedtofork.com/carrot-grow-guide/"},
+        {"position": 6, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=A8OLhGpCH6I"},
+        {"position": 7, "domain": "carrotplanetguide.com", "url": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/"},
+        {"position": 8, "domain": "poc.solverlabs.com", "url": "https://poc.solverlabs.com/content/how-get-and-grow-carrot-and-potato"},
+        {"position": 9, "domain": "www.amazon.com", "url": "https://www.amazon.com/How-Grow-Carrots-Beginners-Comprehensive/dp/B0CS5HR2S4"},
+        {"position": 10, "domain": "journeywithjill.net", "url": "https://journeywithjill.net/carrot-guide"}
+      ]
+    },
+    {
+      "id": "s2",
+      "query": "carrot planet upgrade checklist",
+      "queryId": "q-cc38e0975fa4",
+      "organic": [
+        {"position": 1, "domain": "www.tiktok.com", "url": "https://www.tiktok.com/@bonsaibroz/video/7716650483082874142"},
+        {"position": 2, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=iKgAn0QB9g4"},
+        {"position": 3, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=A8OLhGpCH6I"},
+        {"position": 4, "domain": "steamcommunity.com", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854049384"},
+        {"position": 5, "domain": "steamdb.info", "url": "https://steamdb.info/patchnotes/27362767/"},
+        {"position": 6, "domain": "www.instagram.com", "url": "https://www.instagram.com/reel/DgqNiC8PoRb/"},
+        {"position": 7, "domain": "carrotplanetguide.com", "url": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/"},
+        {"position": 8, "domain": "game8.co", "url": "https://game8.co/games/Petit-Planet/archives/647318"},
+        {"position": 9, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=1K5Rccy7e5s"},
+        {"position": 10, "domain": "www.tiktok.com", "url": "https://www.tiktok.com/@hoodednightmares/video/7718140828744453415"}
+      ]
+    },
+    {
+      "id": "s3",
+      "query": "carrot planet bunnybots dock zone",
+      "queryId": "q-9e5d463ee17c",
+      "organic": [
+        {"position": 1, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=VL-jY12tVPQ"},
+        {"position": 2, "domain": "carrotplanetguide.com", "url": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/"},
+        {"position": 3, "domain": "www.instagram.com", "url": "https://www.instagram.com/reel/Dg0H0N0Awlv/"},
+        {"position": 4, "domain": "www.team1540.org", "url": "https://www.team1540.org/bunnybots"},
+        {"position": 5, "domain": "www.instagram.com", "url": "https://www.instagram.com/reel/DgoQKsQlaGY/"},
+        {"position": 6, "domain": "www.youtube.com", "url": "https://www.youtube.com/shorts/JBcxIBe2Ld0"},
+        {"position": 7, "domain": "www.instagram.com", "url": "https://www.instagram.com/reel/DgLIMmZqbgi/"},
+        {"position": 8, "domain": "www.youtube.com", "url": "https://www.youtube.com/playlist?list=PLOqmTxuRSOSc"},
+        {"position": 9, "domain": "www.chiefdelphi.com", "url": "https://www.chiefdelphi.com/t/bunnybots-2025/505718"},
+        {"position": 10, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=fA3a95-DnlM"}
+      ]
+    },
+    {
+      "id": "s4",
+      "query": "carrot planet co op player limit",
+      "queryId": "q-367f808ed20b",
+      "organic": [
+        {"position": 1, "domain": "www.tiktok.com", "url": "https://www.tiktok.com/@thecontrollerkingpin/video/7712290281684536609"},
+        {"position": 2, "domain": "store.steampowered.com", "url": "https://store.steampowered.com/news/app/5520870/view/680769372964259447"},
+        {"position": 3, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=1K5Rccy7e5s"},
+        {"position": 4, "domain": "www.rankone.global", "url": "https://www.rankone.global/game/carrot-planet/431420"},
+        {"position": 5, "domain": "forums.fatsharkgames.com", "url": "https://forums.fatsharkgames.com/t/expanding-coop-player-slot-from-4-to-8-10/91709"},
+        {"position": 6, "domain": "www.facebook.com", "url": "https://www.facebook.com/61595997414336/videos/start-a-carrot-harvesting-business-with-your-friends-carrot-planet-play-solo-or/1783115162774406/"},
+        {"position": 7, "domain": "steamdb.info", "url": "https://steamdb.info/patchnotes/27362767/"},
+        {"position": 8, "domain": "www.reddit.com", "url": "https://www.reddit.com/r/PetitPlanet/comments/1xgicr9/what_multiplayer_aspects_are_there/"},
+        {"position": 9, "domain": "www.tiktok.com", "url": "https://www.tiktok.com/@steamreviews44/video/7712148483683208470"},
+        {"position": 10, "domain": "steamhunters.com", "url": "https://steamhunters.com/apps/5520870"}
+      ]
+    },
+    {
+      "id": "s5",
+      "query": "carrot planet demo save transfer",
+      "queryId": "q-af6b42dd059b",
+      "organic": [
+        {"position": 1, "domain": "carrotplanetguide.com", "url": "https://carrotplanetguide.com/guides/carrot-planet-release-date/"},
+        {"position": 2, "domain": "steamcommunity.com", "url": "https://steamcommunity.com/app/1284190/discussions/0/4333105405779563028/"},
+        {"position": 3, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=A8OLhGpCH6I"},
+        {"position": 4, "domain": "www.reddit.com", "url": "https://www.reddit.com/r/theplanetcrafter/comments/1c9ac5c/my_save_isnt_transferring_from_the_demo_to_the/"},
+        {"position": 5, "domain": "store.steampowered.com", "url": "https://store.steampowered.com/news/app/5520870/view/688650038741566045?l=czech"},
+        {"position": 6, "domain": "steamcommunity.com", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3583937930"},
+        {"position": 7, "domain": "www.youtube.com", "url": "https://www.youtube.com/playlist?list=PLPFbwxTFzhMw"},
+        {"position": 8, "domain": "v0-1.net", "url": "https://v0-1.net/en/posts/planet-crafter-demo-savedata-transfer"},
+        {"position": 9, "domain": "www.instagram.com", "url": "https://www.instagram.com/p/DgiNqq9E3vB/"},
+        {"position": 10, "domain": "carrotplanet.wiki", "url": "https://carrotplanet.wiki/en/platform/carrot-planet-demo-save-transfer"}
+      ]
+    },
+    {
+      "id": "s6",
+      "query": "carrot planet giant carrot harvest",
+      "queryId": "q-038513f859a9",
+      "organic": [
+        {"position": 1, "domain": "www.reddit.com", "url": "https://www.reddit.com/r/vegetablegardening/comments/vcusah/my_massive_carrot_harvest/"},
+        {"position": 2, "domain": "www.tiktok.com", "url": "https://www.tiktok.com/@bonsaibroz/video/7716650483082874142"},
+        {"position": 3, "domain": "www.facebook.com", "url": "https://www.facebook.com/epicgardening/videos/carrot-harvest/25409686978702142/"},
+        {"position": 4, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=iKgAn0QB9g4"},
+        {"position": 5, "domain": "store.steampowered.com", "url": "https://store.steampowered.com/app/5520870/Carrot_Planet/"},
+        {"position": 6, "domain": "www.facebook.com", "url": "https://www.facebook.com/groups/960014244937532/posts/1756054258666856/"},
+        {"position": 7, "domain": "www.almanac.com", "url": "https://www.almanac.com/plant/carrots"},
+        {"position": 8, "domain": "migardener.com", "url": "https://migardener.com/blogs/blog/when-to-harvest-carrots"},
+        {"position": 9, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=Lsw_XnrkqIU"},
+        {"position": 10, "domain": "www.tiktok.com", "url": "https://www.tiktok.com/@texasgardenguy/video/7496089473025854766?lang=en"}
+      ]
+    },
+    {
+      "id": "s7",
+      "query": "carrot planet conveyor belt splitter",
+      "queryId": "q-c4eb416f36af",
+      "organic": [
+        {"position": 1, "domain": "store.steampowered.com", "url": "https://store.steampowered.com/news/app/5520870/view/680769372964259517"},
+        {"position": 2, "domain": "steamdb.info", "url": "https://steamdb.info/patchnotes/27364198/"},
+        {"position": 3, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=VL-jY12tVPQ"},
+        {"position": 4, "domain": "www.facebook.com", "url": "https://www.facebook.com/creepyhorseman/videos/yall-have-been-throwing-carrots-at-me-for-almost-eight-years-now-well-somebody-m/853414101200130/"},
+        {"position": 5, "domain": "store.steampowered.com", "url": "https://store.steampowered.com/news/app/5520870/view/680769372964259447"},
+        {"position": 6, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=A8OLhGpCH6I"},
+        {"position": 7, "domain": "steamcommunity.com", "url": "https://steamcommunity.com/app/5520870"},
+        {"position": 8, "domain": "www.instagram.com", "url": "https://www.instagram.com/reel/Dg0H0N0Awlv/"},
+        {"position": 9, "domain": "www.youtube.com", "url": "https://www.youtube.com/watch?v=Cz60W9Jqcs8"},
+        {"position": 10, "domain": "www.instagram.com", "url": "https://www.instagram.com/reel/DgK8cckoitD/"}
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "w1",
+      "source": "Public web search, region unspecified",
+      "query": "\"Carrot Planet\" bunnybots dock zone guide Steam automation",
+      "urls": [
+        "https://carrotplanet.wiki/en/automation/carrot-planet-bunnybot-docks"
+      ]
+    },
+    {
+      "id": "w2",
+      "source": "Public web search, region unspecified",
+      "query": "\"Carrot Planet\" \"Bunnybot\" guide automation tips -site:carrotplanetguide.com",
+      "urls": [
+        "https://www.treyexgaming.com/carrot-planet-walkthrough-guide/",
+        "https://carrotplanet.wiki/en/automation/carrot-planet-automation"
+      ]
+    },
+    {
+      "id": "w3",
+      "source": "Public web search, region unspecified",
+      "query": "\"Carrot Planet\" upgrade guide wiki -site:carrotplanetguide.com Steam game -site:steamdb.info",
+      "urls": [
+        "https://carrotplanet.wiki/en/farming/carrot-planet-upgrades"
+      ]
+    },
+    {
+      "id": "w4",
+      "source": "Public web search, region unspecified",
+      "query": "\"Carrot Planet\" how to harvest giant carrots 1.4 Pitchfork game",
+      "urls": [
+        "https://steamdb.info/patchnotes/27383318/"
+      ]
+    }
+  ]
+}
