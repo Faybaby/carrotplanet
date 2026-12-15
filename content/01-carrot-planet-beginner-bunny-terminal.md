@@ -10,8 +10,8 @@ keywords:
   - "Bunny Terminal"
 target_keyword: "Carrot Planet wiki"
 seo_title: "Carrot Planet Beginner Guide: Bunny Terminal & Early Tips"
-meta_description: "Pick carrots near the station, buy Bunny terminal upgrades, then build machines and conveyor belts. Demo saves stay in the demo only."
-description: "Pick carrots near the station, buy Bunny terminal upgrades, then build machines and conveyor belts. Demo saves stay in the demo only."
+meta_description: "Pick carrots near the station, buy Bunny terminal upgrades, then build machines and conveyor belts."
+description: "Pick carrots near the station, buy Bunny terminal upgrades, then build machines and conveyor belts."
 quickAnswer: "Start near the station by picking carrots by hand, turn that harvest into earnings, then buy tool upgrades at the **Bunny terminal**. Shift into **machines** and **conveyor belts** as soon as you can afford them. Your long-term goal is to harvest every carrot on the planet to feed the **Bunny Mothership**."
 game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
@@ -26,7 +26,7 @@ Open the Steam version of **Carrot Planet** (or the free Demo) and run the openi
 
 You play as a customizable **space rabbit** in a cozy Online Co-op incremental automation game. Early play is hand labor. Later play is factories that feed the **Bunny Mothership**.
 
-Install the Demo (App ID **5533940**) to practice the opening loop, or play the full Steam release. Demo progress stays in the Demo. Official news for “The Demo is OUT NOW” states the Demo has its own save and does not carry into the full release.
+Install the Demo (App ID **5533940**) to practice the opening loop, or play the full Steam release. Check [Demo save compatibility](/guides/carrot-planet-demo-vs-full-game/) before investing time in a base.
 
 Before you buy anything, learn one UI habit: press **Tab** to close an open menu the same way you would press **Escape**.
 
@@ -83,13 +83,13 @@ Online Co-op supports up to **16** players on one planet. If you join a host on 
 - Prefer current Demo Update 3.1 / 3.2 notes over pre-2.2 videos when checking **Suction Power** costs.
 - Press **Tab** whenever a menu sticks open.
 - Confirm you are on the Steam **Carrot Planet** by **Carrot Cult**, not an unrelated same-name prototype.
-- Treat Demo hours as practice. Demo saves do not transfer into the full game.
+- Practice the opening route in the Demo.
 - When red placement text says **You’re standing in the way**, step aside. That preview warning is expected, not a soft lock.
 
 ## Frequently Asked Questions
 
 ### Does Carrot Planet Demo progress carry into the full game?
-No. Official Demo news states the Demo uses its own save and does not transfer into the full release. Treat Demo hours as practice for the harvest-to-**Bunny terminal** loop, then expect a fresh start after launch. The full game is already out, so open the Steam full-game page when you are ready to start a fresh save. Read [how demo saves work](/guides/carrot-planet-demo-vs-full-game/).
+Read [how Demo saves work](/guides/carrot-planet-demo-vs-full-game/) for the current transfer rule. Check it before switching versions.
 
 ### Where do I buy early upgrades in Carrot Planet?
 Buy them at the **Bunny terminal**. Open the card wall, read each upgrade, then **double-click** a card to purchase right away. In Online Co-op, a teammate purchase flashes the same card and shows **+1**. Use that flash as a notice that someone in your crew already bought the card.

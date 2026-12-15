@@ -2,13 +2,14 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AdSlot from "../components/AdSlot.astro";
 import GuideCard from "../components/GuideCard.astro";
-import ReleaseStatus from "../components/ReleaseStatus.astro";
+import { homepageStatusLabel } from "../lib/release";
 import ToolHome from "../components/ToolHome.astro";
 import SearchBox from "../components/SearchBox.astro";
 import { siteConfig, sitePath } from "../lib/config";
 import { categoriesWithGuides, guidePath, publishedGuides } from "../lib/guides";
 import { websiteSchema } from "../lib/schema";
 
+const statusLabel = homepageStatusLabel();
 const isTool = siteConfig.isTool;
 const guides = isTool ? [] : await publishedGuides();
 const categories = categoriesWithGuides(guides);
@@ -16,7 +17,7 @@ const featured = guides.slice(0, 3);
 const beginnerGuide = guides.find((guide) => guide.data.category === "beginner") ?? featured[0];
 const description =
   siteConfig.isMixed
-    ? `Complete Carrot Planet Steam guides, interactive progression checklist, Bunnybot automation layouts, and 16-player co-op hosting tips for launch.`
+    ? `Complete Carrot Planet Steam guides, interactive progression checklist, Bunnybot automation layouts, and co-op hosting tips for groups of up to 16.`
     : `Unofficial ${siteConfig.primaryKeyword} covering beginner routes, settings, and progression for ${siteConfig.gameName}.`;
 const title = siteConfig.isMixed
   ? `${siteConfig.gameName} Wiki & Guides: Checklist, Co-op & Builds [2026]`
@@ -64,10 +65,12 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
         <div class="hero-keyart-scrim" aria-hidden="true"></div>
         <div class="hero-keyart-copy mx-auto flex max-w-6xl items-center px-4 py-12 sm:px-6 sm:py-16">
           <div class="max-w-xl">
-            <p class="version-capsule">
-              <span class="version-dot" aria-hidden="true"></span>
-              <span>Steam Demo · Updated Dec 2026</span>
-            </p>
+            {statusLabel && (
+              <p class="version-capsule">
+                <span class="version-dot" aria-hidden="true"></span>
+                <span>{statusLabel}</span>
+              </p>
+            )}
             <h1 class="hero-display mt-3">
               <span class="hero-display-line">Carrot Planet Guide</span>
               <span class="hero-display-line hero-display-accent">Checklist &amp; Guides</span>
@@ -95,7 +98,6 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
               <li>1–16 Online Co-op</li>
               <li>Incremental Automation</li>
               <li>Steam PC</li>
-              <ReleaseStatus variant="homepage" />
             </ul>
           </div>
         </div>

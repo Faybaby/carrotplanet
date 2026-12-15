@@ -116,7 +116,7 @@ export function homepageStatusLabel(facts = getReleaseFacts()): string | null {
       return expected ? "Announced · " + expected : "Announced";
     }
     default:
-      return "Release status unknown";
+      return null;
   }
 }
 
@@ -205,144 +205,33 @@ export interface DerivedArticleCopy {
 /** Derived SEO + quick answer for the two status-sensitive guides. */
 export function derivedArticleCopy(guide: Guide, facts = getReleaseFacts()): DerivedArticleCopy | null {
   if (!facts) return null;
-  const long = formatLongDate(facts.release.actualDate);
-  const short = formatShortDate(facts.release.actualDate);
-  const expectedShort = formatShortDate(facts.release.expectedDate);
-  const demo = demoSaveSentence(facts);
-  const dateSentence = releaseDateSentence(facts);
+  const releasePage = isReleaseDateGuide(guide);
+  if (!releasePage && !isDemoSaveGuide(guide)) return null;
 
-  if (isReleaseDateGuide(guide)) {
-    let seoTitle: string;
-    let metaDescription: string;
-    let quickAnswer: string;
-    let description: string;
-    let cardDescription: string;
-    let faqs: Array<{ heading: string; text: string }>;
-
-    if (facts.release.status === "released") {
-      seoTitle = assertLen("seoTitle", "Carrot Planet Release Date: Out Dec 11, 2026", 60);
-      metaDescription = assertLen(
-        "metaDescription",
-        "Carrot Planet released " + (short || "December 11, 2026") + ". " + demo + " See verified status and what Demo players should do next.",
-        160,
-      );
-      quickAnswer = "Carrot Planet released on **" + (long || "December 11, 2026") + "**. " + demo + " Start a fresh full-game save if you only played the Demo.";
-      description = "Carrot Planet released " + (short || "December 11, 2026") + ". " + demo;
-      cardDescription = description;
-      faqs = [
-        {
-          heading: "When did Carrot Planet release?",
-          text: "Carrot Planet released on " + (long || "December 11, 2026") + ". " + demo,
-        },
-        {
-          heading: "Does Demo progress carry into the full game?",
-          text: "No. " + demo + " Official Demo news states the Demo has its own save.",
-        },
-      ];
-    } else if (facts.release.status === "early_access") {
-      seoTitle = assertLen("seoTitle", "Carrot Planet Early Access Status & Demo Saves", 60);
-      metaDescription = assertLen(
-        "metaDescription",
-        "Carrot Planet is in Early Access" + (short ? " (listed " + short + ")" : "") + ". " + demo,
-        160,
-      );
-      quickAnswer = (dateSentence || "") + " " + demo;
-      description = quickAnswer;
-      cardDescription = description;
-      faqs = [
-        {
-          heading: "Is Carrot Planet in Early Access?",
-          text: "Yes. " + (dateSentence || "") + " " + demo,
-        },
-        {
-          heading: "Does Demo progress carry into the full game?",
-          text: "No. " + demo,
-        },
-      ];
-    } else if (facts.release.status === "announced") {
-      const title = expectedShort
-        ? "Carrot Planet Release Date Guide [" + expectedShort + "]"
-        : "Carrot Planet Release Date Guide";
-      seoTitle = assertLen("seoTitle", title, 60);
-      metaDescription = assertLen("metaDescription", (dateSentence || "") + " " + demo, 160);
-      quickAnswer = (dateSentence || "") + " " + demo + " Plan a fresh save when the full game launches.";
-      description = (dateSentence || "") + " " + demo;
-      cardDescription = description;
-      faqs = [
-        {
-          heading: "When is the Carrot Planet full game planned to release?",
-          text: (dateSentence || "") + " " + demo,
-        },
-        {
-          heading: "Does Demo progress carry into the full game?",
-          text: "No. " + demo,
-        },
-      ];
-    } else {
-      seoTitle = assertLen("seoTitle", "Carrot Planet Release Date Status [Guide]", 60);
-      metaDescription = assertLen("metaDescription", "Release status is not verified yet. " + demo, 160);
-      quickAnswer = "Release status is not verified yet. " + demo;
-      description = quickAnswer;
-      cardDescription = description;
-      faqs = [
-        {
-          heading: "Does Demo progress carry into the full game?",
-          text: demo,
-        },
-      ];
-    }
-
-    return { seoTitle, metaDescription, quickAnswer, description, cardDescription, faqs };
-  }
-
-  if (isDemoSaveGuide(guide)) {
-    const seoTitle = assertLen(
-      "seoTitle",
-      "Does Carrot Planet Demo Save Transfer to Full Game? [Answer]",
-      60,
-    );
-    let metaDescription: string;
-    let quickAnswer: string;
-    let description: string;
-
-    if (facts.release.status === "released") {
-      metaDescription = assertLen(
-        "metaDescription",
-        "Demo progress stays in the Demo. Carrot Planet released " + (short || "December 11, 2026") + "; demo saves do not transfer.",
-        160,
-      );
-      quickAnswer = "Demo progress does not carry into the full game. The Demo has its own save. Carrot Planet released on **" + (long || "December 11, 2026") + "**.";
-      description = "Demo progress stays in the Demo. Carrot Planet released " + (short || "December 11, 2026") + "; demo saves do not transfer.";
-    } else if (facts.release.status === "announced") {
-      metaDescription = assertLen(
-        "metaDescription",
-        "Demo progress stays in the Demo. " + demo + " " + (dateSentence || ""),
-        160,
-      );
-      quickAnswer = "Demo progress does not carry into the full game. The Demo has its own save. " + (dateSentence || "");
-      description = "Demo progress stays in the Demo. " + demo + " " + (dateSentence || "");
-    } else {
-      metaDescription = assertLen("metaDescription", "Demo progress stays in the Demo. " + demo, 160);
-      quickAnswer = ("Demo progress does not carry into the full game. The Demo has its own save. " + (dateSentence || "")).trim();
-      description = "Demo progress stays in the Demo. " + demo;
-    }
-
-    const cardDescription = description;
-    const faqs = [
-      {
-        heading: "Does Carrot Planet Demo progress carry into the full game?",
-        text: "No. " + demo + " Official news for \u201cThe Demo is OUT NOW\u201d states this save rule.",
-      },
-      {
-        heading: "When did the full game release, or when is it planned?",
-        text: (dateSentence || "Release status is not verified yet.") + " " + demo,
-      },
-    ];
-
-    return { seoTitle, metaDescription, quickAnswer, description, cardDescription, faqs };
-  }
-
-  return null;
+  const { status, actualDate, expectedDate } = facts.release;
+  const actual = formatShortDate(actualDate);
+  const planned = formatShortDate(expectedDate);
+  const titles = {
+    released: actual ? "Carrot Planet Release Date: Out " + actual : "Carrot Planet Release Guide: Out Now & Demo Saves",
+    announced: "Carrot Planet Release Date Guide" + (planned ? " (Planned " + planned + ")" : " Pending"),
+    early_access: "Carrot Planet Early Access Guide" + (actual ? " (Since " + actual + ")" : ""),
+    unknown: "Carrot Planet Release Guide: Status & Demo Saves",
+  };
+  const title = releasePage ? titles[status] : "Does Carrot Planet Demo Save Transfer to Full Game? [Answer]";
+  const date = releaseDateSentence(facts)!;
+  const save = demoSaveSentence(facts);
+  const advice = facts.demo.saveTransfer === "no" ? " Start a fresh save when you play the full game." : "";
+  const description = releasePage ? date + " " + save : save + " " + date;
+  const dateFaq = { heading: "What is the Carrot Planet release status?", text: date };
+  const saveFaq = { heading: "Does Carrot Planet Demo progress carry into the full game?", text: save + advice };
+  return {
+    seoTitle: assertLen("seoTitle", title, 60),
+    metaDescription: assertLen("metaDescription", description, 160),
+    quickAnswer: description + advice,
+    description,
+    cardDescription: description,
+    faqs: releasePage ? [dateFaq, saveFaq] : [saveFaq, dateFaq],
+  };
 }
 
 /** GuideCard description override for the two status-sensitive guides only. */
