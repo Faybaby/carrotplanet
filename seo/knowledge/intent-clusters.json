@@ -1,0 +1,12 @@
+[
+  {"id":"informational","queryIds":["q-e5d67e55b157","q-9224cc407516","q-a7f0bdc88d3a","q-392bdeff44cb","q-263151768a6d","q-0495ebe46cad","q-b90f07ba98e3","q-0f5f26fb98c5","q-a6edeff9f263","q-3841b09b2c90","q-fda6f7159ef4","q-3f0e8f9eb10a","q-b21392fbb19a","q-038513f859a9","q-28be21bf73a2","q-1d5d87fc255c","q-5895bcbf3dd3","q-d757030f5515","q-b7aa0068f2fe","q-78a42117bfd1","q-6153003cf678","q-7cf683d97368","q-9e5d463ee17c","q-4fe453c71120","q-22ddcb9b8812","q-954dc7df8213","q-0911753651cf","q-03c80e2fb372","q-05c47a4a02e5","q-01a0d1ec5986","q-160361583a95","q-ec0148302727","q-63718cc0f9a3","q-ef4cba48332d","q-1bcc5f7f8fda","q-516988814e39","q-f8765df02c70","q-bc93a4081dc0","q-6efd8f647dfd","q-3a76e73bc5ff","q-c818c1bcffc9","q-751645d0b67a","q-2fc6dbc98ed5"]},
+  {"id":"functional","queryIds":["q-cc38e0975fa4","q-251cdb145d26","q-e505decb7678","q-b3a81fe940dc","q-7cfe13f2be27","q-d4cd2c8d131d","q-ed412bd984db","q-dcd1d0fa9637","q-daff4ec55bf7","q-b167baa34444","q-3bf2720d2b67","q-d5056b390fce","q-e8b0ae7fe41b","q-9c804f4cf452","q-ef0b6871a67a","q-2f33f2c1c84b","q-d1d3d15e1056","q-450f4f2b3587","q-047bbea630e4","q-d472206520f0","q-9b7b318a2e2d","q-009617b567b8","q-8bfb4aa2129c","q-6532d9805851","q-eeee3e2f789d","q-3bbc9c3083bb","q-33f9fd49a75e","q-6ace8fd1e5cf"]},
+  {"id":"temporal","queryIds":["q-af6b42dd059b","q-b6f8736db905","q-5693b44eda37","q-6ffc90224bf1"]},
+  {"id":"situational","queryIds":["q-5a8e67c19e81","q-c6205e5612da","q-2d305ec206f6","q-6934b75d35b9","q-ba7791162bf2","q-094402f9ac7c","q-4bb185da4732","q-f40e16095971","q-367f808ed20b","q-0e14cd4b9e7b","q-116a521ea652"]},
+  {"id":"comparative","queryIds":["q-c4eb416f36af","q-043ce42ad9a3"]},
+  {"id":"navigational","queryIds":["q-e239e4644fec","q-36e412734e74","q-b0ab4d340ec7","q-f458b65cd76a","q-1d3d23bf497e","q-daa36bedb299","q-67f575e8b570","q-55477153fcc6"]},
+  {"id":"exploratory","queryIds":[]},
+  {"id":"commercial","queryIds":[]},
+  {"id":"transactional","queryIds":[]},
+  {"id":"local","queryIds":[]}
+]

@@ -1,0 +1,6 @@
+[
+  {"id":"multiplayer","terms":["co-op","coop","multiplayer"],"scope":"play with friends"},
+  {"id":"voice","terms":["voice chat","push to talk","PTT"],"scope":"related controls"},
+  {"id":"tracker","terms":["upgrade checklist","progression tracker"],"scope":"tool discovery"},
+  {"id":"demo","terms":["demo save","demo progress"],"scope":"transfer to full release"}
+]

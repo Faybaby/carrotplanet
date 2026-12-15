@@ -1,0 +1,200 @@
+{
+  "scope": "static-build",
+  "origin": "https://carrotplanetguide.com",
+  "issues": [],
+  "pages": [
+    {
+      "page": "/404.html",
+      "candidate": false,
+      "canonical": "https://carrotplanetguide.com/404/",
+      "robots": "noindex, follow",
+      "listed": false
+    },
+    {
+      "page": "/about/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/about/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/category/guides/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/category/guides/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/category/settings/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/category/settings/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/category/tools/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/category/tools/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/contact/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/contact/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-bunnybots-dock-zone/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-conveyor-splitters/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-conveyor-splitters/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-coop-host/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-coop-host/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-demo-vs-full-game/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-demo-vs-full-game/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-giant-carrots-orders/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-giant-carrots-orders/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-planting-mode/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-planting-mode/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-release-date/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-release-date/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-slot-machine-shrines/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-slot-machine-shrines/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/guides/carrot-planet-vehicles-villagers-coop/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/privacy/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/privacy/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/read/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/read/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/search/",
+      "candidate": false,
+      "canonical": "https://carrotplanetguide.com/search/",
+      "robots": "noindex, follow",
+      "listed": false
+    },
+    {
+      "page": "/settings/carrot-planet-build-messages/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/settings/carrot-planet-build-messages/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/settings/carrot-planet-controller-camera/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/settings/carrot-planet-controller-camera/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/settings/carrot-planet-voice-chat/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/settings/carrot-planet-voice-chat/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/terms/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/terms/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
+      "page": "/tools/upgrade-machine-unlock-checklist/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/tools/upgrade-machine-unlock-checklist/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    }
+  ],
+  "xRobotsTagConfig": [],
+  "liveXRobotsTag": null,
+  "indexedPages": null,
+  "note": "Candidates reflect the site policy and build only. Search engine index status requires external evidence.",
+  "candidates": 24,
+  "status": "pass",
+  "summary": {
+    "pages": 26,
+    "errors": 0,
+    "warnings": 0
+  }
+}

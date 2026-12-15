@@ -1,0 +1,59 @@
+{
+  "scope": "Offline Chromium on loopback, third-party traffic blocked. No production, CDN or field measurements.",
+  "compared": true,
+  "pagesPerViewport": 26,
+  "method": "Visible body text and first viewport PNGs after fonts, local visible images and paint. No baseline means no visual comparison.",
+  "tolerance": "At most 100 color channels per viewport with no channel differing by more than 2/255. Non-identical PNGs are logged separately.",
+  "lab": "Single unthrottled home navigation per viewport. FCP and latest observed LCP candidate at capture, not final Core Web Vitals.",
+  "checks": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "rendered": 26,
+      "sameTextAndMeta": 26,
+      "sameScreenshot": 25,
+      "pixelNoise": [
+        {
+          "path": "/search/",
+          "channels": 42,
+          "maxDelta": 2
+        }
+      ],
+      "interactions": [
+        "homepage to checklist, status filters, suction cost, dock preview and reload",
+        "reading contents, shared checklist persistence and reset",
+        "guide search and navigation"
+      ],
+      "homeLabMs": {
+        "ttfb": 6,
+        "fcp": 220,
+        "lcpCandidate": 224
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "rendered": 26,
+      "sameTextAndMeta": 26,
+      "sameScreenshot": 26,
+      "pixelNoise": [],
+      "interactions": [
+        "homepage to checklist, status filters, suction cost, dock preview and reload",
+        "reading contents, shared checklist persistence and reset",
+        "guide search and navigation"
+      ],
+      "homeLabMs": {
+        "ttfb": 13,
+        "fcp": 400,
+        "lcpCandidate": 420
+      }
+    }
+  ],
+  "failures": [],
+  "chromium": "158.0.8127.0",
+  "status": "passed"
+}

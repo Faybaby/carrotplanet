@@ -1,0 +1,287 @@
+{
+  "scope": "static-build",
+  "origin": "https://carrotplanetguide.com",
+  "issues": [],
+  "pages": [
+    {
+      "page": "/404.html",
+      "title": "Page not found | Carrot Planet Guide",
+      "description": "That page is not on Carrot Planet Guide. Search the guides or start from the latest articles.",
+      "h1": [
+        "Page not found"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/about/",
+      "title": "About | Carrot Planet Guide",
+      "description": "Carrot Planet Guide is an unofficial fan-made guide site for the Steam version of Carrot Planet. It is not affiliated with Carrot Cult.",
+      "h1": [
+        "About this guide site"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/category/guides/",
+      "title": "Guides | Carrot Planet Guide",
+      "description": "Guides guides for Carrot Planet, including 11 updated articles for 2026 players.",
+      "h1": [
+        "Guides"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/category/settings/",
+      "title": "Settings guides | Carrot Planet Guide",
+      "description": "Settings guides for Carrot Planet, including 3 updated articles for 2026 players.",
+      "h1": [
+        "Settings guides"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/category/tools/",
+      "title": "Tools guides | Carrot Planet Guide",
+      "description": "Tools guides for Carrot Planet, including 1 updated article for 2026 players.",
+      "h1": [
+        "Tools guides"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/contact/",
+      "title": "Contact | Carrot Planet Guide",
+      "description": "Contact Carrot Planet Guide for corrections, copyright notices, and advertising questions.",
+      "h1": [
+        "Contact"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+      "title": "Carrot Planet Beginner Guide: Bunny Terminal & Early Tips",
+      "description": "Pick carrots near the station, buy Bunny terminal upgrades, then build machines and conveyor belts.",
+      "h1": [
+        "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://carrotplanetguide.com/images/hero-keyart.jpg"
+    },
+    {
+      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+      "title": "Carrot Planet Bunnybots: Dock Zone Sizes & Upgrades",
+      "description": "Bunnybot docks expand with Dock Zone: 3×3 square, 5×5 round, 5×5 square, then 7×7 round. Carrot rockets need 5% sectors mastered.",
+      "h1": [
+        "Carrot Planet Bunnybots and Dock Zone"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/af07f66dac3c5dd1d1a99e0f50a099068334b4f9/ss_af07f66dac3c5dd1d1a99e0f50a099068334b4f9.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/guides/carrot-planet-conveyor-splitters/",
+      "title": "Carrot Planet Belt Guide: Splitters, Junctions and Sorters",
+      "description": "Choose a two-way or three-way split, filter items with a Sorter, and unlock More Junctions and More Splitters at the terminal.",
+      "h1": [
+        "Carrot Planet Conveyor Belts and Splitters"
+      ],
+      "modified": "2026-12-15",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3e21027fca404b2abfe87aaec3df23ef88156611/ss_3e21027fca404b2abfe87aaec3df23ef88156611.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/guides/carrot-planet-coop-host/",
+      "title": "Carrot Planet Co-op Guide: Player Limits by Planet Size",
+      "description": "Choose a planet for your group, check the 4, 8 and 16 player limits, manage voice chat and fix version mismatches.",
+      "h1": [
+        "Carrot Planet Co-op Host Duties"
+      ],
+      "modified": "2026-12-15",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/e5708a1a479e36dd68d6a5645319023a8da589f3/ss_e5708a1a479e36dd68d6a5645319023a8da589f3.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/guides/carrot-planet-demo-vs-full-game/",
+      "title": "Does Carrot Planet Demo Save Transfer to Full Game? [Answer]",
+      "description": "Demo saves do not transfer into the full game. Carrot Planet released on December 11, 2026.",
+      "h1": [
+        "Carrot Planet Demo vs Full Game"
+      ],
+      "modified": "2026-12-13",
+      "socialImage": "https://carrotplanetguide.com/images/hero-keyart.jpg"
+    },
+    {
+      "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "title": "Carrot Planet Explosive Carrots Guide: Safe Harvest [2026]",
+      "description": "Turn off Explosive carrots in Gameplay settings. That change affects only you. Safe Harvest defuses a pulled boomer carrot into a defused carrot.",
+      "h1": [
+        "Carrot Planet Explosive Carrots and Safe Harvest"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/871ad0c1d01a940f52562eb3266b39f1a3c085b1/ss_871ad0c1d01a940f52562eb3266b39f1a3c085b1.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/guides/carrot-planet-giant-carrots-orders/",
+      "title": "Carrot Planet Giant Carrot Guide: Harvesting and Orders",
+      "description": "Find five harvest options in 1.4, learn which send carrots home or leave them nearby, and check when an order requires the Push Raker.",
+      "h1": [
+        "Carrot Planet Giant Carrots and Mothership Orders"
+      ],
+      "modified": "2026-12-15",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/6c5924394ebff26343c708578c60f47ce78fd3e2/ss_6c5924394ebff26343c708578c60f47ce78fd3e2.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/guides/carrot-planet-planting-mode/",
+      "title": "Carrot Planet Planting Mode Guide [Demo 3.1]",
+      "description": "Replanting a mastered sector does not lower completion. Press Q to enter Planting mode, then use Seeds, Rake, and Seedbots.",
+      "h1": [
+        "Carrot Planet Planting Mode Guide"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/f719fc2f3129e1dc1abf43f08cd6e4ee62952cb8/ss_f719fc2f3129e1dc1abf43f08cd6e4ee62952cb8.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/guides/carrot-planet-release-date/",
+      "title": "Carrot Planet Release Date: Out Dec 11, 2026",
+      "description": "Carrot Planet released on December 11, 2026. Demo saves do not transfer into the full game.",
+      "h1": [
+        "Carrot Planet Release Date & Launch Guide"
+      ],
+      "modified": "2026-12-13",
+      "socialImage": "https://carrotplanetguide.com/images/hero-keyart.jpg"
+    },
+    {
+      "page": "/guides/carrot-planet-slot-machine-shrines/",
+      "title": "Carrot Planet Slot Machine Guide: Shrine Effects [2026]",
+      "description": "A three-carrot slot machine win can trigger Juicy Carrots and Safe Harvest. Safe Harvest defuses a pulled boomer carrot into a defused carrot.",
+      "h1": [
+        "Carrot Planet Slot Machine and Shrine Effects"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/5333f57735ea677ef1ed2d6be2f2df7f486d4bfa/ss_5333f57735ea677ef1ed2d6be2f2df7f486d4bfa.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+      "title": "Carrot Planet Co-op Guide: Vehicles & Villagers [2026]",
+      "description": "Online Co-op supports up to 16 players. Following villagers take a spare seat on a two-seat vehicle, and Paid teleports have a 5-minute cooldown.",
+      "h1": [
+        "Carrot Planet Co-op, Vehicles, and Villagers"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/e5708a1a479e36dd68d6a5645319023a8da589f3/ss_e5708a1a479e36dd68d6a5645319023a8da589f3.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/",
+      "title": "Carrot Planet Wiki & Guides: Checklist, Co-op & Builds [2026]",
+      "description": "Complete Carrot Planet Steam guides, interactive progression checklist, Bunnybot automation layouts, and co-op hosting tips for groups of up to 16.",
+      "h1": [
+        "Carrot Planet Guide Checklist & Guides"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero-keyart.jpg"
+    },
+    {
+      "page": "/privacy/",
+      "title": "Privacy Policy | Carrot Planet Guide",
+      "description": "Privacy policy for Carrot Planet Guide: cookies, server logs, client-side search, and third-party advertising.",
+      "h1": [
+        "Privacy Policy"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/read/",
+      "title": "Carrot Planet Guides — Continuous Reading Mode [2026]",
+      "description": "Scroll every Carrot Planet guide in order with a left catalog for one-tap jumps. Day and night themes stay available in this minimal reader.",
+      "h1": [
+        "Carrot Planet Beginner Guide: First Harvest to the Bunny Terminal",
+        "Carrot Planet Upgrades and Machine Unlock Checklist",
+        "Carrot Planet Planting Mode Guide",
+        "Carrot Planet Co-op, Vehicles, and Villagers",
+        "Carrot Planet Giant Carrots and Mothership Orders",
+        "Carrot Planet Conveyor Belts and Splitters",
+        "Carrot Planet Bunnybots and Dock Zone",
+        "Carrot Planet Voice Chat and Accessibility",
+        "Carrot Planet Demo vs Full Game",
+        "Carrot Planet Slot Machine and Shrine Effects",
+        "Carrot Planet Explosive Carrots and Safe Harvest",
+        "Carrot Planet Controller, TPS View, and FPS View",
+        "Carrot Planet Co-op Host Duties",
+        "Carrot Planet Release Date & Launch Guide",
+        "Carrot Planet Common Build Messages"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/search/",
+      "title": "Search guides | Carrot Planet Guide",
+      "description": "Search Carrot Planet Guide by title and keyword. This utility page is noindex.",
+      "h1": [
+        "Search guides"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/settings/carrot-planet-build-messages/",
+      "title": "Carrot Planet Build Messages: Too Close to the Base [2026]",
+      "description": "You’re standing in the way is red preview text, not a fault. Too close to the base means the placement is too close to the station pad.",
+      "h1": [
+        "Carrot Planet Common Build Messages"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3e21027fca404b2abfe87aaec3df23ef88156611/ss_3e21027fca404b2abfe87aaec3df23ef88156611.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/settings/carrot-planet-controller-camera/",
+      "title": "Carrot Planet Controller Guide: TPS & FPS View [2026]",
+      "description": "TPS View and FPS View are the named views in Carrot Planet. Keep those view names separate from Voice chat controls in the Voice tab.",
+      "h1": [
+        "Carrot Planet Controller, TPS View, and FPS View"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/d6dc569df984c8b7861e9681db168f32f480ee0f/ss_d6dc569df984c8b7861e9681db168f32f480ee0f.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/settings/carrot-planet-voice-chat/",
+      "title": "Carrot Planet Voice Chat Settings Guide [Demo 3.1]",
+      "description": "Demo Update 3.1 added Voice chat. Set the microphone, voice activation or push to talk (hold T), and per-player mute in the Voice tab.",
+      "h1": [
+        "Carrot Planet Voice Chat and Accessibility"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/7a3ed89dbba095aa302ab34908584443c2e772da/ss_7a3ed89dbba095aa302ab34908584443c2e772da.1920x1080.jpg?t=1796733392"
+    },
+    {
+      "page": "/terms/",
+      "title": "Terms of Use and DMCA | Carrot Planet Guide",
+      "description": "Terms of use, trademark notice, and DMCA procedure for Carrot Planet Guide.",
+      "h1": [
+        "Terms of Use and DMCA"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
+      "page": "/tools/upgrade-machine-unlock-checklist/",
+      "title": "Carrot Planet Bunny Terminal Upgrades: Full List & Priority",
+      "description": "Use this checklist for verified Suction Power costs, Dock Zone shapes, Carrot rockets timing, and safe machine placement rules.",
+      "h1": [
+        "Carrot Planet Upgrades & Machine Unlock Guide"
+      ],
+      "modified": "2026-12-10",
+      "socialImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/30d30952d0652d8b367fede3bd625882a235ec95/ss_30d30952d0652d8b367fede3bd625882a235ec95.1920x1080.jpg?t=1796733392"
+    }
+  ],
+  "status": "pass",
+  "summary": {
+    "pages": 26,
+    "errors": 0,
+    "warnings": 0
+  }
+}

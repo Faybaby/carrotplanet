@@ -19,7 +19,7 @@ function organizationNode() {
   };
 }
 
-export function websiteSchema(featured: Array<{ name: string; path: string }>): string {
+export function websiteSchema(guides: Array<{ name: string; path: string }>): string {
   return json({
     "@context": "https://schema.org",
     "@graph": [
@@ -31,6 +31,7 @@ export function websiteSchema(featured: Array<{ name: string; path: string }>): 
         description: `${siteConfig.primaryKeyword} for ${siteConfig.gameName}.`,
         inLanguage: "en",
         publisher: { "@id": `${siteUrl}/#organization` },
+        ...(siteConfig.isMixed && { about: { "@id": `${siteUrl}/#game` } }),
         potentialAction: {
           "@type": "SearchAction",
           target: {
@@ -41,11 +42,19 @@ export function websiteSchema(featured: Array<{ name: string; path: string }>): 
         },
       },
       organizationNode(),
+      ...(siteConfig.isMixed ? [
+        {
+          "@type": "VideoGame",
+          "@id": `${siteUrl}/#game`,
+          name: siteConfig.gameName,
+          identifier: { "@type": "PropertyValue", propertyID: "Steam App ID", value: siteConfig.steamAppId },
+        },
+      ] : []),
       {
         "@type": "ItemList",
         "@id": `${siteUrl}/#featured-guides`,
-        name: `Featured ${siteConfig.gameName} guides`,
-        itemListElement: featured.map((item, index) => ({
+        name: siteConfig.isMixed ? `${siteConfig.gameName} guides` : `Featured ${siteConfig.gameName} guides`,
+        itemListElement: guides.map((item, index) => ({
           "@type": "ListItem",
           position: index + 1,
           url: absoluteUrl(item.path),
@@ -174,7 +183,8 @@ export function articleGraph(options: {
   title: string;
   description: string;
   path: string;
-  datePublished: string;
+  isChecklistArticle: boolean;
+  datePublished?: string;
   dateModified: string;
   image: string;
   breadcrumbs: Array<{ name: string; path: string }>;
@@ -199,6 +209,7 @@ export function articleGraph(options: {
       "@type": "Article",
       "@id": `${pageUrl}#article`,
       headline: options.title,
+      ...(siteConfig.isMixed && { about: { "@id": `${siteUrl}/#game` } }),
       description: options.description,
       datePublished: options.datePublished,
       dateModified: options.dateModified,
@@ -211,6 +222,20 @@ export function articleGraph(options: {
     organizationNode(),
     breadcrumbSchema(options.breadcrumbs),
   ];
+
+  if (options.isChecklistArticle && siteConfig.isMixed) {
+    graph.push({
+      "@type": "WebApplication",
+      "@id": `${pageUrl}#tool`,
+      url: `${pageUrl}#tool`,
+      name: "Carrot Planet Upgrades & Machine Unlock Guide",
+      featureList: ["Suction Power Cost", "Dock Zone Footprint"],
+      inLanguage: "en",
+      about: { "@id": `${siteUrl}/#game` },
+      isPartOf: { "@id": `${pageUrl}#webpage` },
+      publisher: { "@id": `${siteUrl}/#organization` },
+    });
+  }
 
   if (options.steps.length) {
     graph.push({

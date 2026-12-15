@@ -1,0 +1,144 @@
+{
+  "scope": "static-build",
+  "origin": "https://carrotplanetguide.com",
+  "issues": [],
+  "pages": [
+    {
+      "page": "/404.html",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/about/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/category/guides/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/category/settings/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/category/tools/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/contact/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-conveyor-splitters/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-coop-host/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-demo-vs-full-game/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-giant-carrots-orders/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-planting-mode/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-release-date/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-slot-machine-shrines/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/privacy/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/read/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/search/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/settings/carrot-planet-build-messages/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/settings/carrot-planet-controller-camera/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/settings/carrot-planet-voice-chat/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/terms/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
+      "page": "/tools/upgrade-machine-unlock-checklist/",
+      "lang": "en",
+      "alternatives": []
+    }
+  ],
+  "note": "English only. Additional locales need reciprocal hreflang review.",
+  "status": "pass",
+  "summary": {
+    "pages": 26,
+    "errors": 0,
+    "warnings": 0
+  }
+}

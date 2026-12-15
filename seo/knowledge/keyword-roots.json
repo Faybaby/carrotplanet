@@ -1,0 +1,20 @@
+[
+  {"id":"carrot-planet-beginner-bunny-terminal","root":"first harvest","language":"en","origin":"editorial_hypothesis"},
+  {"id":"upgrade-machine-unlock-checklist","root":"machine unlocks","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-planting-mode","root":"planting mode","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-vehicles-villagers-coop","root":"multiplayer vehicles","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-giant-carrots-orders","root":"giant carrots","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-conveyor-splitters","root":"belt routing","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-bunnybots-dock-zone","root":"dock coverage","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-voice-chat","root":"voice chat","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-demo-vs-full-game","root":"save transfer","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-slot-machine-shrines","root":"shrine effects","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-explosive-carrots-safe-harvest","root":"gameplay toggle","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-controller-camera","root":"camera settings","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-coop-host","root":"co-op capacity","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-release-date","root":"launch date","language":"en","origin":"editorial_hypothesis"},
+  {"id":"carrot-planet-build-messages","root":"placement warnings","language":"en","origin":"editorial_hypothesis"},
+  {"id":"checklist-cards","root":"upgrade tracking","language":"en","origin":"editorial_hypothesis"},
+  {"id":"suction-cost","root":"suction upgrade cost","language":"en","origin":"editorial_hypothesis"},
+  {"id":"dock-preview","root":"dock layout preview","language":"en","origin":"editorial_hypothesis"}
+]
