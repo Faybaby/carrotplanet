@@ -9,7 +9,6 @@ interface Props {
 const { embed = false, idPrefix = "" } = Astro.props as Props;
 
 const checklist = mixedData.checklist;
-const formulas = mixedData.formulas;
 const byId = Object.fromEntries(checklist.map((item) => [item.id, item]));
 
 const categories = [
@@ -179,6 +178,7 @@ const cardItems = categories.flatMap((cat) =>
 
   <div class="hub-dashboard" data-mixed-checklist>
     <section class="hub-left card" aria-label="Unlock checklist">
+      <span class="sr-only" role="status" data-feedback></span>
       <div class="hub-toolbar">
         <div class="hub-progress-block">
           <div class="hub-progress-meta">
@@ -307,7 +307,7 @@ const cardItems = categories.flatMap((cat) =>
             </button>
           ))}
         </div>
-        <div class="hub-kpi-grid">
+        <div class="hub-kpi-grid" aria-live="polite" aria-atomic="true">
           <div class="hub-kpi">
             <p class="hub-kpi-label">Next Level Cost</p>
             <p class="hub-kpi-value" data-suction-next>18,200</p>
@@ -392,226 +392,175 @@ const cardItems = categories.flatMap((cat) =>
   )}
 </section>
 
-<script define:vars={{ formulas }}>
-  (() => {
-    const hub = document.querySelector("[data-mixed-hub]");
-    const root = hub?.querySelector("[data-mixed-checklist]");
-    if (!hub || !root) return;
+<script>
+  import { formulas } from "../../profiles/carrot-planet-mixed/data.json";
 
-    const cards = [...root.querySelectorAll("[data-item-card]")];
-    const tabs = [...root.querySelectorAll("[role='tab'][data-category]")];
-    const panel = root.querySelector('[role="tabpanel"]');
-    const defaultTab = tabs.find((tab) => tab.getAttribute("aria-selected") === "true");
-    const key = "carrot-planet-mixed-checklist-v1";
-    const costs = formulas.suction_power_costs || [18200, 47320, 104000, 184000];
-    const shapes = formulas.dock_zone_shapes || ["3x3 square", "5x5 round", "5x5 square", "7x7 round"];
-    const shapeLabels = ["3×3 Square", "5×5 Round", "5×5 Square", "7×7 Round"];
-    const progressLabel = root.querySelector("[data-progress-label]");
-    const progressTrack = root.querySelector("[data-progress-track]");
-    const progressFill = root.querySelector("[data-progress-fill]");
-    const emptyState = root.querySelector("[data-empty-state]");
-    const suctionNext = hub.querySelector("[data-suction-next]");
-    const suctionRemaining = hub.querySelector("[data-suction-remaining]");
-    const suctionFill = hub.querySelector("[data-suction-fill]");
-    const dockTiles = hub.querySelector("[data-dock-tiles]");
+  const { suction_power_costs: costs, dock_zone_shapes: shapes } = formulas;
+  const key = "carrot-planet-mixed-checklist-v1";
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  document.querySelectorAll<HTMLElement>("[data-mixed-checklist]").forEach((root) => {
+    const cards = [...root.querySelectorAll<HTMLButtonElement>("[data-item-card]")];
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>("[role=tab]")];
+    const filters = root.querySelectorAll<HTMLButtonElement>("[data-filter]");
+    const panel = root.querySelector<HTMLElement>('[role="tabpanel"]')!;
+    const defaultTab = tabs.find(tab => tab.getAttribute("aria-selected") === "true")!;
+    const empty = root.querySelector<HTMLElement>("[data-empty-state]")!;
+    const clear = root.querySelector<HTMLButtonElement>("[data-clear-filters]")!;
+    const reset = root.querySelector<HTMLButtonElement>("[data-reset]")!;
+    const status = root.querySelector<HTMLElement>("[data-feedback]")!;
+    const progressLabel = root.querySelector<HTMLElement>("[data-progress-label]")!;
+    const progressTrack = root.querySelector<HTMLElement>("[data-progress-track]")!;
+    const progressFill = root.querySelector<HTMLElement>("[data-progress-fill]")!;
+    const marker = root.querySelector<HTMLElement>("[data-carrot-marker]")!;
+    const suctionNext = root.querySelector<HTMLElement>("[data-suction-next]")!;
+    const suctionRemaining = root.querySelector<HTMLElement>("[data-suction-remaining]")!;
+    const suctionFill = root.querySelector<HTMLElement>("[data-suction-fill]")!;
+    const dockTiles = root.querySelector<HTMLElement>("[data-dock-tiles]")!;
+    const dockResult = root.querySelector<HTMLElement>("[data-dock-result]")!;
+    const grid = root.querySelector<HTMLElement>("[data-dock-grid]")!;
     let filter = "all";
-    let category = defaultTab.dataset.category;
+    let selectedTab = defaultTab;
     let suctionLevel = 0;
     let dockLevel = 0;
+    let beforeReset: { ids: string[]; tab: HTMLButtonElement; filter: string } | undefined;
 
-    function formatNum(n) {
-      return Number(n).toLocaleString("en-US");
+    function animate(el: Element, frames: Keyframe[], delay = 0) {
+      if (reduced.matches || !el.animate) return;
+      el.animate(frames, { duration: 235, easing: "cubic-bezier(.2,.8,.3,1)", delay, fill: "backwards" });
     }
 
-    function checkedIds() {
-      return cards
-        .filter((card) => card.getAttribute("aria-checked") === "true")
-        .map((card) => card.getAttribute("data-item-card"))
-        .filter(Boolean);
+    function reveal(el: Element, delay = 0) {
+      animate(el, [{ opacity: .5, translate: "0 5px" }, { opacity: 1, translate: "0" }], delay);
     }
 
-    function setChecked(ids) {
-      const set = new Set(ids || []);
-      cards.forEach((card) => {
-        const id = card.getAttribute("data-item-card");
-        const unlocked = set.has(id);
-        card.setAttribute("aria-checked", unlocked ? "true" : "false");
-        card.classList.toggle("is-unlocked", unlocked);
+    const checkedIds = () => cards.filter(card => card.getAttribute("aria-checked") === "true")
+      .map(card => card.dataset.itemCard!);
+
+    function setChecked(ids: string[]) {
+      cards.forEach(card => {
+        const checked = ids.includes(card.dataset.itemCard!);
+        card.setAttribute("aria-checked", String(checked));
+        card.classList.toggle("is-unlocked", checked);
       });
     }
 
-    function syncCards() {
-      cards.forEach((card) => {
-        const unlocked = card.getAttribute("aria-checked") === "true";
-        card.classList.toggle("is-unlocked", unlocked);
-      });
+    function updateProgress() {
+      const done = checkedIds().length;
+      const pct = Math.round(done / cards.length * 100);
+      const complete = done === cards.length;
+      progressLabel.textContent = complete
+        ? "All Milestones Done"
+        : `${done} / ${cards.length} Unlocked · ${pct}%`;
+      progressFill.style.width = `${pct}%`;
+      marker.style.left = `${Math.max(3, Math.min(97, pct))}%`;
+      marker.classList.toggle("is-complete", complete);
+      progressTrack.setAttribute("aria-valuenow", String(done));
+      progressTrack.classList.toggle("is-complete", complete);
+      reset.disabled = !done && !beforeReset;
+      reset.textContent = beforeReset ? "Undo reset" : "Reset Progress";
+      reset.classList.toggle("btn-secondary", !beforeReset);
     }
 
-    function updateProgressBar(done, total) {
-      const pct = total ? Math.round((done / total) * 100) : 0;
-      const complete = total > 0 && done === total;
-      if (progressLabel) {
-        progressLabel.textContent = complete
-          ? "All Milestones Done"
-          : `${done} / ${total} Unlocked · ${pct}%`;
-      }
-      if (progressFill) {
-        progressFill.style.width = `${pct}%`;
-        progressFill.classList.toggle("is-complete", complete);
-      }
-      const marker = root.querySelector("[data-carrot-marker]");
-      if (marker) {
-        const clampedPct = Math.max(3, Math.min(97, pct));
-        marker.style.left = `${clampedPct}%`;
-        marker.classList.toggle("is-complete", complete);
-      }
-      if (progressTrack) {
-        progressTrack.setAttribute("aria-valuenow", String(done));
-        progressTrack.classList.toggle("is-complete", complete);
-      }
-    }
-
-    function applyFilter() {
-      let visible = 0;
-      cards.forEach((card) => {
+    function applyFilter(announce = false) {
+      const counts = new Map<string, number>();
+      const visible: HTMLButtonElement[] = [];
+      const category = selectedTab.dataset.category!;
+      panel.setAttribute("aria-labelledby", selectedTab.id);
+      filters.forEach(btn => btn.setAttribute("aria-pressed", String(btn.dataset.filter === filter)));
+      cards.forEach(card => {
         const checked = card.getAttribute("aria-checked") === "true";
-        const cat = card.getAttribute("data-card-category");
-        const catOk = category === "all" || cat === category;
-        const statusOk =
-          filter === "all" ||
-          (filter === "remaining" && !checked) ||
-          (filter === "unlocked" && checked);
-        const show = catOk && statusOk;
-        card.hidden = !show;
-        if (show) visible += 1;
+        const cat = card.dataset.cardCategory!;
+        const match = filter === "all" || checked === (filter === "unlocked");
+        if (match) counts.set(cat, (counts.get(cat) || 0) + 1);
+        card.hidden = !match || (category !== "all" && cat !== category);
+        if (!card.hidden) visible.push(card);
       });
-      if (emptyState) emptyState.hidden = visible > 0;
+      tabs.forEach(tab => {
+        tab.setAttribute("aria-selected", String(tab === selectedTab));
+        tab.tabIndex = tab === selectedTab ? 0 : -1;
+        const cat = tab.dataset.category!;
+        const count = cat === "all" ? [...counts.values()].reduce((a, b) => a + b, 0) : counts.get(cat) || 0;
+        tab.querySelector(".hub-tab-count")!.textContent = String(count);
+      });
+      empty.hidden = visible.length > 0;
+      if (announce) {
+        status.textContent = `${visible.length} ${visible.length === 1 ? "upgrade" : "upgrades"} shown.`;
+        if (!visible.length) reveal(empty);
+        visible.forEach((card, i) => reveal(card, Math.min(i, 5) * 18));
+      }
+      return visible;
     }
 
     function save() {
       try {
         const prev = JSON.parse(localStorage.getItem(key) || "null") || {};
-        localStorage.setItem(
-          key,
-          JSON.stringify({
-            ...prev,
-            checked: checkedIds(),
-            suctionLevel,
-            dockLevel,
-          }),
-        );
+        localStorage.setItem(key, JSON.stringify({ ...prev, checked: checkedIds(), suctionLevel, dockLevel }));
       } catch (_) {}
     }
 
     function renderSuction() {
-      hub.querySelectorAll("[data-suction-level]").forEach((btn) => {
-        const level = Number(btn.getAttribute("data-suction-level"));
-        btn.setAttribute("aria-pressed", level === suctionLevel ? "true" : "false");
-      });
-      if (suctionLevel >= costs.length) {
-        if (suctionNext) suctionNext.textContent = "Maxed";
-        if (suctionRemaining) suctionRemaining.textContent = "0";
-        if (suctionFill) suctionFill.style.width = "100%";
-        return;
-      }
-      const next = costs[suctionLevel];
+      root.querySelectorAll<HTMLElement>("[data-suction-level]").forEach(btn =>
+        btn.setAttribute("aria-pressed", String(Number(btn.dataset.suctionLevel) === suctionLevel))
+      );
       const remaining = costs.slice(suctionLevel).reduce((sum, n) => sum + n, 0);
-      if (suctionNext) suctionNext.textContent = formatNum(next);
-      if (suctionRemaining) suctionRemaining.textContent = formatNum(remaining);
-      if (suctionFill) {
-        const pct = (suctionLevel / costs.length) * 100;
-        suctionFill.style.width = `${pct}%`;
-      }
+      suctionNext.textContent = costs[suctionLevel]?.toLocaleString("en-US") ?? "Maxed";
+      suctionRemaining.textContent = remaining.toLocaleString("en-US");
+      suctionFill.style.width = `${suctionLevel / costs.length * 100}%`;
     }
 
-    function renderDock() {
-      const result = hub.querySelector("[data-dock-result]");
-      const grid = hub.querySelector("[data-dock-grid]");
-      hub.querySelectorAll("[data-dock-level]").forEach((btn) => {
-        const level = Number(btn.getAttribute("data-dock-level"));
-        btn.setAttribute("aria-pressed", level === dockLevel ? "true" : "false");
-      });
-      const shape = shapes[Math.min(dockLevel, shapes.length - 1)] || "";
-      const label = shapeLabels[Math.min(dockLevel, shapeLabels.length - 1)] || shape;
-      const match = String(shape).match(/(\d+)\s*x\s*(\d+)/i);
-      const n = match ? Number(match[1]) : 3;
-      const round = /round/i.test(shape);
-      if (result) result.textContent = label;
-      if (dockTiles) {
-        const tileCounts = [9, 21, 25, 37];
-        dockTiles.textContent = `${tileCounts[Math.min(dockLevel, tileCounts.length - 1)] || n * n} tiles`;
-      }
-      if (!grid) return;
-      // Use a fixed 7×7 blueprint with active cells for round/square fidelity.
-      const size = 7;
-      const center = 3;
-      grid.style.setProperty("--n", String(size));
-      grid.classList.toggle("is-round", false);
-      grid.innerHTML = "";
-      const isActive = (r, c) => {
-        const dr = Math.abs(r - center);
-        const dc = Math.abs(c - center);
-        if (dockLevel === 0) return dr <= 1 && dc <= 1;
-        if (dockLevel === 1) return dr <= 2 && dc <= 2 && !(dr === 2 && dc === 2);
-        if (dockLevel === 2) return dr <= 2 && dc <= 2;
-        return dr * dr + dc * dc <= 10;
-      };
-      for (let r = 0; r < size; r += 1) {
-        for (let c = 0; c < size; c += 1) {
-          const cell = document.createElement("span");
-          if (isActive(r, c)) cell.classList.add("is-active");
-          if (r === center && c === center) cell.classList.add("is-center");
-          grid.appendChild(cell);
+    // Keep the same 7×7 blueprint. Reveal only newly covered tiles, from the center out.
+    const tiles = Array.from({ length: 49 }, (_, i) => {
+      const cell = document.createElement("span");
+      const x = i % 7 - 3;
+      const y = Math.floor(i / 7) - 3;
+      if (!x && !y) cell.classList.add("is-center");
+      grid.append(cell);
+      return { cell, distance: Math.hypot(x, y), edge: Math.max(Math.abs(x), Math.abs(y)) };
+    });
+
+    function renderDock(animateChanges = false) {
+      root.querySelectorAll<HTMLElement>("[data-dock-level]").forEach(btn =>
+        btn.setAttribute("aria-pressed", String(Number(btn.dataset.dockLevel) === dockLevel))
+      );
+      const shape = shapes[dockLevel];
+      const radius = (parseInt(shape, 10) - 1) / 2;
+      const round = shape.includes("round");
+      let count = 0;
+      tiles.forEach(({ cell, edge, distance }) => {
+        const active = round ? distance < radius + .5 : edge <= radius;
+        if (active) count++;
+        if (active && animateChanges && !cell.classList.contains("is-active")) {
+          animate(cell, [{ scale: .45 }, { scale: 1.15 }, { scale: 1 }], distance * 25);
         }
-      }
-    }
-
-    function render() {
-      syncCards();
-      const checked = checkedIds();
-      updateProgressBar(checked.length, cards.length);
-      applyFilter();
-      renderSuction();
-      renderDock();
-      save();
+        cell.classList.toggle("is-active", active);
+      });
+      dockTiles.textContent = `${count} tiles`;
+      dockResult.textContent = shape.replace("x", "×").replace(/ [a-z]/, s => s.toUpperCase());
     }
 
     try {
       const saved = JSON.parse(localStorage.getItem(key) || "null");
-      if (saved && Array.isArray(saved.checked)) setChecked(saved.checked);
-      if (saved && Number.isInteger(saved.suctionLevel)) {
-        suctionLevel = Math.max(0, Math.min(4, saved.suctionLevel));
-      }
-      if (saved && Number.isInteger(saved.dockLevel)) {
-        dockLevel = Math.max(0, Math.min(3, saved.dockLevel));
-      }
+      if (Array.isArray(saved?.checked)) setChecked(saved.checked);
+      if (Number.isInteger(saved?.suctionLevel)) suctionLevel = Math.max(0, Math.min(costs.length, saved.suctionLevel));
+      if (Number.isInteger(saved?.dockLevel)) dockLevel = Math.max(0, Math.min(shapes.length - 1, saved.dockLevel));
     } catch (_) {}
 
-    root.querySelectorAll("[data-filter]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        filter = btn.getAttribute("data-filter") || "all";
-        root.querySelectorAll("[data-filter]").forEach((other) => {
-          other.setAttribute("aria-pressed", other === btn ? "true" : "false");
-        });
-        applyFilter();
-      });
-    });
+    filters.forEach(btn => btn.addEventListener("click", () => {
+      if (filter === btn.dataset.filter) return;
+      filter = btn.dataset.filter!;
+      applyFilter(true);
+    }));
 
-    function selectCategory(selected) {
-      category = selected.dataset.category;
-      panel.setAttribute("aria-labelledby", selected.id);
-      tabs.forEach((tab) => {
-        tab.setAttribute("aria-selected", String(tab === selected));
-        tab.tabIndex = tab === selected ? 0 : -1;
-      });
+    function selectCategory(tab: HTMLButtonElement) {
+      if (selectedTab === tab) return;
+      selectedTab = tab;
+      applyFilter(true);
     }
 
     tabs.forEach((tab, index) => {
-      tab.addEventListener("click", () => {
-        selectCategory(tab);
-        applyFilter();
-      });
-      tab.addEventListener("keydown", (event) => {
+      tab.addEventListener("click", () => selectCategory(tab));
+      tab.addEventListener("keydown", event => {
         if (event.altKey || event.ctrlKey || event.metaKey || event.isComposing) return;
         let next;
         switch (event.key) {
@@ -623,50 +572,132 @@ const cardItems = categories.flatMap((cat) =>
         }
         event.preventDefault();
         selectCategory(tabs[next]);
-        applyFilter();
         tabs[next].focus();
       });
     });
 
-    root.querySelector("[data-clear-filters]")?.addEventListener("click", () => {
+    clear.addEventListener("click", () => {
       filter = "all";
-      root.querySelectorAll("[data-filter]").forEach((btn) => {
-        btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === "all" ? "true" : "false");
+      applyFilter(true)[0]?.focus();
+    });
+
+    root.querySelectorAll<HTMLElement>("[data-suction-level]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (suctionLevel === Number(btn.dataset.suctionLevel)) return;
+        suctionLevel = Number(btn.dataset.suctionLevel);
+        renderSuction();
+        reveal(suctionNext);
+        reveal(suctionRemaining, 35);
+        save();
       });
+    });
+    root.querySelectorAll<HTMLElement>("[data-dock-level]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (dockLevel === Number(btn.dataset.dockLevel)) return;
+        dockLevel = Number(btn.dataset.dockLevel);
+        renderDock(true);
+        reveal(dockResult);
+        status.textContent = `${dockResult.textContent}, ${dockTiles.textContent}.`;
+        save();
+      });
+    });
+
+    reset.addEventListener("click", () => {
+      if (beforeReset) {
+        setChecked(beforeReset.ids);
+        selectedTab = beforeReset.tab;
+        filter = beforeReset.filter;
+        beforeReset = undefined;
+        status.textContent = "Checklist restored.";
+      } else {
+        beforeReset = { ids: checkedIds(), tab: selectedTab, filter };
+        setChecked([]);
+        selectedTab = defaultTab;
+        filter = "all";
+        status.textContent = "Checklist cleared. Choose Undo reset to restore.";
+      }
+      updateProgress();
       applyFilter();
+      save();
     });
 
-    hub.querySelectorAll("[data-suction-level]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        suctionLevel = Math.max(0, Math.min(4, Number(btn.getAttribute("data-suction-level")) || 0));
-        render();
-      });
-    });
-    hub.querySelectorAll("[data-dock-level]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        dockLevel = Math.max(0, Math.min(3, Number(btn.getAttribute("data-dock-level")) || 0));
-        render();
-      });
-    });
-
-    root.querySelector("[data-reset]")?.addEventListener("click", () => {
-      setChecked([]);
-      filter = "all";
-      selectCategory(defaultTab);
-      root.querySelectorAll("[data-filter]").forEach((btn) => {
-        btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === "all" ? "true" : "false");
-      });
-      render();
-    });
-
-    cards.forEach((card) => {
-      card.addEventListener("click", () => {
-        const unlocked = card.getAttribute("aria-checked") === "true";
-        card.setAttribute("aria-checked", unlocked ? "false" : "true");
-        render();
+    cards.forEach(card => {
+      card.addEventListener("click", event => {
+        const checked = card.getAttribute("aria-checked") !== "true";
+        card.setAttribute("aria-checked", String(checked));
+        card.classList.toggle("is-unlocked", checked);
+        beforeReset = undefined;
+        updateProgress();
+        const visible = applyFilter();
+        if (card.hidden && event.detail === 0) {
+          // The selected item left the filtered list. Keep keyboard focus at the same position.
+          const next = visible.find(el => cards.indexOf(el) > cards.indexOf(card));
+          (next || visible.at(-1) || clear).focus();
+        }
+        if (checked && !card.hidden) {
+          animate(card.querySelector(".unlock-check")!, [{ scale: .6 }, { scale: 1.28 }, { scale: 1 }]);
+        }
+        animate(marker.firstElementChild!, [{ rotate: "0" }, { rotate: "-18deg", translate: "0 -4px" }, { rotate: "0" }]);
+        status.textContent = progressLabel.textContent;
+        save();
       });
     });
 
-    render();
-  })();
+    updateProgress();
+    applyFilter();
+    renderSuction();
+    renderDock();
+  });
 </script>
+
+<style is:global>
+  .hub-tool button { cursor: pointer; touch-action: manipulation; }
+  .hub-tool button:disabled { cursor: default; color: var(--text-muted); }
+  .hub-tool :is(button,summary) { scroll-margin-top: var(--anchor-gap); }
+  .hub-tool .unlock-card { align-content: start; }
+  .hub-tool .hub-tabs { flex-wrap: wrap; overflow: visible; }
+  .hub-tool .hub-tab { justify-content: center; flex: 1 0 auto; padding-inline: .52rem; }
+  .hub-tool .hub-tab-count { min-width: 1.1rem; background: #0002; border-radius: var(--radius-pill); }
+  .hub-tool .lookup-pill { flex: 1; padding-inline: .25rem; }
+  .hub-tool .checklist-reset { min-width: 7.5rem; }
+  .hub-sources > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+  .hub-sources > summary::after {
+    content: "";
+    width: .55rem;
+    height: .55rem;
+    border: solid var(--accent-primary);
+    border-width: 0 2px 2px 0;
+    rotate: 45deg;
+    flex: none;
+    transition: rotate .2s;
+  }
+  .hub-sources[open] > summary::after { rotate: 225deg; }
+  .hub-sources > summary:focus-visible { outline-offset: -4px; }
+
+  .hub-left { container-type: inline-size; }
+  .hub-level-pills { gap: .2rem; }
+  @container (max-width: 26rem) {
+    .hub-tool .hub-cards { grid-template-columns: 1fr; }
+    .hub-tool .hub-toolbar { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .5rem; }
+    .hub-toolbar-actions { display: contents; }
+    .hub-status-pills { grid-area: 2 / 1 / auto / -1; }
+    .hub-tool .checklist-reset { min-width: 0; padding-inline: .38rem; }
+    .hub-tool .hub-tab { padding-inline: .25rem; }
+    .hub-tool .hub-progress-label { white-space: normal; }
+  }
+  @media (hover: hover) {
+    .hub-tool :is(.lookup-pill,.checklist-reset,.unlock-card):enabled:hover {
+      border-color: var(--accent-primary);
+    }
+    .hub-status-pill[aria-pressed="false"]:hover, .hub-sources > summary:hover { color: var(--accent-primary); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .hub-tool button { transition: scale .16s, color .16s, border-color .16s, background-color .16s, transform .16s; }
+    .hub-tool button:enabled:active { scale: .97; }
+    .hub-sources[open] .ledger-frame { animation: ledger-open .2s ease-out; }
+    @keyframes ledger-open { from { opacity: .4; translate: 0 -5px; } }
+  }
+  @media (prefers-reduced-motion: reduce), (hover: none) {
+    .hub-tool .unlock-card:hover { transform: none; }
+  }
+</style>

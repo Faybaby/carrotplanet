@@ -87,6 +87,13 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
               <button type="button" data-guide-filter={id} aria-pressed="false">{label}</button>
             ))}
           </div>
+          {hasPortal && (
+            <div data-shelf-controls hidden>
+              <span data-range aria-hidden="true"></span>
+              <button type="button" aria-label="Previous guides" aria-controls="guide-rail"><Icon name="arrow" /></button>
+              <button type="button" aria-label="Next guides" aria-controls="guide-rail"><Icon name="arrow" /></button>
+            </div>
+          )}
           <span class="sr-only" role="status" data-guide-count></span>
         </div>
         <div class:list={["guide-grid", hasPortal && "guide-shelf"]} id="guide-rail">
@@ -95,10 +102,6 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
         {hasPortal && (
           <div class="shelf-footer">
             <a class="p-link" href="/library/">Open full library →</a>
-            <div data-shelf-controls hidden>
-              <button type="button" aria-label="Previous guides" aria-controls="guide-rail"><Icon name="arrow" /></button>
-              <button type="button" aria-label="Next guides" aria-controls="guide-rail"><Icon name="arrow" /></button>
-            </div>
           </div>
         )}
         <AdSlot variant="homepage" label="home-after-row1" />
@@ -191,6 +194,8 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
   )}
 
 <script>
+  import { reveal } from "../scripts/motion";
+
   const filters = document.querySelector<HTMLElement>(".guide-filters");
   if (filters) {
     const cards = document.querySelectorAll<HTMLElement>("#guides .guide-card");
@@ -198,34 +203,49 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
     const count = document.querySelector<HTMLElement>("[data-guide-count]");
     const rail = document.querySelector<HTMLElement>(".guide-shelf");
     const controls = document.querySelector<HTMLElement>("[data-shelf-controls]");
+    const range = controls?.querySelector<HTMLElement>("[data-range]");
+    let visible = Array.from(cards);
+    function paging(rail: HTMLElement) {
+      const gap = parseFloat(getComputedStyle(rail).columnGap);
+      const step = visible[0].offsetWidth + gap;
+      const size = Math.max(1, Math.round((rail.clientWidth + gap) / step));
+      return { step, size };
+    }
     function refreshControls() {
-      if (!rail || !controls) return;
-      const end = rail.scrollWidth - rail.clientWidth;
-      controls.hidden = end < 2;
+      if (!rail || !controls || !range || !visible.length) return;
+      const { step, size } = paging(rail);
+      const first = Math.round(rail.scrollLeft / step) + 1;
+      const last = Math.min(visible.length, first + size - 1);
+      const text = (last === first ? first : first + "–" + last) + " / " + visible.length;
+      if (range.textContent !== text) range.textContent = text;
       const [prev, next] = controls.querySelectorAll("button");
       prev.disabled = rail.scrollLeft < 2;
-      next.disabled = rail.scrollLeft >= end - 2;
+      next.disabled = rail.scrollLeft >= rail.scrollWidth - rail.clientWidth - 2;
     }
     if (rail && controls) {
+      controls.hidden = false;
       controls.querySelectorAll("button").forEach((button, i) => {
         button.addEventListener("click", () => {
-          rail.scrollBy({left: (i ? 1 : -1) * rail.clientWidth});
+          const { step, size } = paging(rail);
+          rail.scrollBy({ left: (i ? 1 : -1) * step * size });
         });
       });
-      rail.addEventListener("scroll", refreshControls, {passive: true});
-      window.addEventListener("resize", refreshControls);
+      rail.addEventListener("scroll", refreshControls, { passive: true });
+      new ResizeObserver(refreshControls).observe(rail);
       refreshControls();
     }
     for (const button of buttons) {
       button.addEventListener("click", () => {
         const topic = button.dataset.guideFilter;
         for (const choice of buttons) choice.setAttribute("aria-pressed", String(choice === button));
-        let shown = 0;
+        visible = [];
         for (const card of cards) {
           card.hidden = topic !== "all" && card.dataset.topic !== topic;
-          if (!card.hidden) shown++;
+          if (!card.hidden) visible.push(card);
         }
-        if (rail) rail.scrollLeft = 0;
+        if (rail) rail.scrollTo({ left: 0, behavior: "instant" });
+        const shown = visible.length;
+        reveal(visible.slice(0, rail && shown ? paging(rail).size : 3));
         refreshControls();
         if (count) count.textContent = shown === 1 ? "1 guide" : shown + " guides";
       });

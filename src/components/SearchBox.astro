@@ -29,6 +29,7 @@ const panelId = `${inputId}-results`;
     enterkeyhint="search"
   />
   <kbd class="search-keycap" aria-hidden="true">/</kbd>
+  {!large && <button type="button" class="search-dismiss" aria-label="Close search">×</button>}
   <ul class="search-panel" id={panelId} role="listbox" aria-label={label} data-search-panel hidden></ul>
   <span class="sr-only" role="status"></span>
 </div>
@@ -64,6 +65,28 @@ const panelId = `${inputId}-results`;
       indexPromise = undefined; // Allow a retry after a temporary network failure.
       throw error;
     });
+  }
+
+  // Rank before limiting the list. Many guides share the same keywords.
+  function results(index: Hit[], query: string) {
+    const phrase = query.toLowerCase().replace(/co[ -]op/g, "coop");
+    const terms = phrase.split(/\s+/);
+    const scored = index.flatMap(hit => {
+      const title = hit.title.toLowerCase().replace(/co[ -]op/g, "coop");
+      const text = [title, ...hit.keywords].join(" ").toLowerCase().replace(/co[ -]op/g, "coop");
+      if (!terms.every(word => text.includes(word))) return [];
+      const score = title.includes(phrase) ? terms.length + 1 : terms.filter(word => title.includes(word)).length;
+      return [{ hit, score }];
+    });
+    return scored.sort((a, b) => b.score - a.score).slice(0, 8).map(row => row.hit);
+  }
+
+  function highlight(title: HTMLElement, text: string, query: string) {
+    const start = text.toLowerCase().indexOf(query.toLowerCase());
+    if (start < 0) return title.append(text);
+    const match = document.createElement("mark");
+    match.textContent = text.slice(start, start + query.length);
+    title.append(text.slice(0, start), match, text.slice(start + query.length));
   }
 
   function mount(root: HTMLElement) {
@@ -110,17 +133,13 @@ const panelId = `${inputId}-results`;
       try {
         index = await loadIndex();
       } catch {
-        if (current === revision) message("Search unavailable. Try again.");
+        if (current === revision) message("Search unavailable. Press Enter to retry.");
         return;
       }
       if (current !== revision) return;
 
-      const terms = query.split(/\s+/);
-      const hits = index.filter(hit => {
-        const text = [hit.title, ...hit.keywords].join(" ").toLowerCase();
-        return terms.every(term => text.includes(term));
-      }).slice(0, 8);
-      if (!hits.length) return message("No matching guides.");
+      const hits = results(index, query);
+      if (!hits.length) return message("No matching guides. Try a shorter keyword.");
 
       panel.replaceChildren();
       options = hits.map((hit, i) => {
@@ -130,9 +149,12 @@ const panelId = `${inputId}-results`;
         link.href = hit.url;
         link.id = panel.id + "-" + i;
         link.tabIndex = -1;
+        link.addEventListener("pointermove", event => {
+          if (event.pointerType === "mouse" && active !== i) select(i);
+        });
         link.setAttribute("role", "option");
         const title = document.createElement("strong");
-        title.textContent = hit.title;
+        highlight(title, hit.title, input.value.trim());
         title.style.display = "block";
         const meta = document.createElement("span");
         meta.textContent = hit.category;
@@ -151,6 +173,9 @@ const panelId = `${inputId}-results`;
     }
 
     input.addEventListener("input", run);
+    input.addEventListener("click", () => {
+      if (panel.hidden && input.value) void run();
+    });
     input.addEventListener("focus", () => {
       if (panel.hidden) void run();
     });
@@ -174,10 +199,18 @@ const panelId = `${inputId}-results`;
         const step = event.key === "ArrowDown" ? 1 : -1;
         select((active + step + options.length) % options.length);
         options[active].scrollIntoView({ block: "nearest", behavior: "instant" });
-      } else if (event.key === "Enter" && options[active]) {
+      } else if (event.key === "Enter") {
         event.preventDefault();
-        options[active].click();
+        if (options[active]) options[active].click();
+        else void run();
       }
+    });
+    const dismissButton = root.querySelector<HTMLButtonElement>(".search-dismiss");
+    // Keep the compact field open until click, including browsers that don't focus buttons.
+    dismissButton?.addEventListener("pointerdown", event => event.preventDefault());
+    dismissButton?.addEventListener("click", () => {
+      close();
+      if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
     });
     const dismiss = (event: Event) => {
       if (event.target instanceof Node && !root.contains(event.target)) close();

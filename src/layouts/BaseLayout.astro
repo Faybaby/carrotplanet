@@ -137,7 +137,7 @@ const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && ad
       <slot />
     </main>
     {!isReading && <Footer />}
-    <script is:inline>
+    <script>
       (function () {
         function currentTheme() {
           return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
@@ -163,7 +163,12 @@ const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && ad
           if (!(target instanceof Element)) return;
           var btn = target.closest("[data-theme-toggle]");
           if (!btn) return;
-          applyTheme(currentTheme() === "light" ? "dark" : "light");
+          const toggle = () => applyTheme(currentTheme() === "light" ? "dark" : "light");
+          if (document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            document.startViewTransition(toggle);
+          } else {
+            toggle();
+          }
         });
       })();
     </script>

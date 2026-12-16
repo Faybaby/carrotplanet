@@ -122,6 +122,9 @@ const readingHref = currentGuide
 </header>
 
 <script>
+  import { initMotion } from "../scripts/motion";
+  initMotion();
+
   const menu = document.querySelector<HTMLDetailsElement>(".section-menu");
   if (menu) {
     const dismissOutside = (event: Event) => {

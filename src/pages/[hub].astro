@@ -125,7 +125,18 @@ const unit = library ? "guides" : "questions";
     target.scrollIntoView({ block: "start", behavior: "instant" });
   }
   input.addEventListener("input", filter);
-  reset.addEventListener("click", () => { input.value = ""; filter(); input.focus(); });
+  function resetFilter() {
+    input.value = "";
+    filter();
+    input.focus({ preventScroll: true });
+  }
+  input.addEventListener("keydown", event => {
+    if (event.key === "Escape" && input.value && !event.isComposing) {
+      event.preventDefault();
+      resetFilter();
+    }
+  });
+  reset.addEventListener("click", resetFilter);
   document.querySelector<HTMLElement>("[data-hub-tools]")!.hidden = false;
   window.addEventListener("hashchange", followHash);
   filter();

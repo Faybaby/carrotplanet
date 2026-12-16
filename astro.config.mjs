@@ -20,6 +20,8 @@ export default defineConfig({
   trailingSlash: "always",
   compressHTML: false,
   vite: {
+    // Share navigation and search scripts across pages.
+    build: { assetsInlineLimit: file => file.endsWith(".js") ? false : undefined },
     plugins: [tailwindcss()],
   },
   integrations: [
