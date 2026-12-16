@@ -1604,11 +1604,24 @@ html[data-theme="light"] .icon-sun { display: none; }
   overflow: hidden;
   isolation: isolate;
   background: #0b1432;
-  border-bottom: 1px solid var(--border-subtle);
   --key-bg: #0b1432;
   --key-accent: #ffac41;
   --key-text: #fff9ec;
   --key-muted: #dbe5ff;
+}
+/* Original 14px scallops, now rising from the Guides canvas. */
+.hero-keyart::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 14px;
+  pointer-events: none;
+  background: radial-gradient(circle 14px at 50% 100%, var(--bg-canvas) 0 13.4px, transparent 14px)
+    left bottom / 28px 14px repeat-x;
+}
+/* Keep the curve visible where the dark artwork fades to navy on phones. */
+[data-theme="dark"] .hero-keyart::after {
+  filter: drop-shadow(0 -1px 0 rgb(166 190 243 / .24));
 }
 .hero-keyart-bg, .hero-keyart-scrim {
   position: absolute;
