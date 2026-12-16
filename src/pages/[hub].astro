@@ -1,0 +1,133 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import AnswerRow from "../components/AnswerRow.astro";
+import { siteConfig } from "../lib/config";
+import { guideDate, guidePath, guidesInContentOrder } from "../lib/guides";
+import { cardTitle, cardEyebrow, cardPreview } from "../lib/card-topics";
+import { guideCardDescription } from "../lib/release";
+import { publishedAnswers, sections, shortDate } from "../lib/portal";
+import { pageSchema, collectionPageSchema } from "../lib/schema";
+import "../styles/portal.css";
+
+export function getStaticPaths() {
+  return siteConfig.domain === "carrotplanetguide.com" && siteConfig.isMixed
+    ? ["library", "faq"].map(hub => ({ params: { hub } })) : [];
+}
+const library = Astro.params.hub === "library";
+const path = library ? "/library/" : "/faq/";
+const guides = await guidesInContentOrder();
+const answers = publishedAnswers(guides);
+const groups = sections.map(([key, name]) => ({
+  key, name, articles: guides.filter(g => cardEyebrow(g).topic === key),
+  questions: answers.filter(a => a.topic === key),
+})).filter(group => (library ? group.articles : group.questions).length);
+const title = library ? "Carrot Planet Guide Library" : "Carrot Planet FAQ";
+const description = library
+  ? "Find Carrot Planet routes for your next task, from the first Bunny Terminal upgrade to belts, giant carrots, planting, co-op hosting and troubleshooting."
+  : "Search Carrot Planet questions about saves, multiplayer limits, upgrades, farming, controls and automation. Check the version and open each source guide.";
+// Article pages own their Question markup. Here the user can search and compare the same answers.
+const jsonLd = library ? collectionPageSchema({
+  title, description, path,
+  items: groups.flatMap(g => g.articles.map(a => ({ name: cardTitle(a), path: guidePath(a) }))),
+}) : pageSchema({ title, description, path });
+const total = library ? guides.length : answers.length;
+const unit = library ? "guides" : "questions";
+---
+<BaseLayout title={title + (library ? " | All Guides & Tools" : " | Answers by Topic")} description={description} path={path} jsonLd={jsonLd}>
+  <div class="portal hub-directory mx-auto max-w-6xl px-4 sm:px-6">
+    <nav class="portal-crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">/</span>
+      <span aria-current="page">{library ? "Guide library" : "FAQ"}</span>
+    </nav>
+    <header class="directory-hero">
+      <div>
+        <p class="p-kicker">{total} {unit} · {groups.length} topics</p>
+        <h1>{title}</h1>
+        <p>{library ? "Choose a task or look up a game mechanic. Each guide lists the version it covers." : "Find a direct answer, then open the relevant guide. Demo details may differ from the full game."}</p>
+        <a class="p-link" href={library ? "/faq/" : "/library/"}>{library ? "Browse all questions" : "Explore the guide library"} →</a>
+      </div>
+      <img src={library ? "/images/guides/sunset.webp" : "/images/guides/builder.webp"} alt="" loading="lazy" decoding="async" width="512" height="288" />
+    </header>
+    <div class="directory-tools" hidden data-hub-tools>
+      <label><Icon name="search" />
+        <input type="search" aria-label={library ? "Filter guides" : "Search questions and answers"} data-hub-search placeholder={library ? "Find a guide or mechanic" : "Search questions and answers"} autocomplete="off" />
+      </label>
+      <span data-hub-count role="status">{total} {unit}</span>
+      <button data-hub-reset type="button">Clear</button>
+    </div>
+    <div class="directory-layout">
+      <nav aria-label="Jump to topic" class="directory-topics">
+        {groups.map(({key,name,articles,questions}) => (
+          <a href={"#topic-" + key}><Icon name={key} />{name}<span>{library ? articles.length : questions.length}</span></a>
+        ))}
+      </nav>
+      <div class="directory-list">
+        <p hidden data-hub-empty>No matches. Try a shorter phrase or clear the search.</p>
+        {groups.map(({key,name,articles,questions}) => (
+          <section id={"topic-" + key} data-hub-group>
+            <h2>{name}</h2>
+            {library ? articles.map(g => (
+              <article data-hub-item class="directory-entry">
+                {cardPreview(g) && <img src={cardPreview(g)} width="512" height="288" alt="" loading="lazy" decoding="async" />}
+                <div>
+                  <h3><a href={guidePath(g)} class="guide-card-link">{cardTitle(g)}</a></h3>
+                  <p>{guideCardDescription(g) ?? g.data.description}</p>
+                  <small><time datetime={guideDate(g)}>{shortDate(guideDate(g))}</time> · {g.data.game_version}</small>
+                </div>
+                <Icon name="arrow" />
+              </article>
+            )) : questions.map(answer => <AnswerRow answer={answer} full />)}
+          </section>
+        ))}
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+<script>
+  const input = document.querySelector<HTMLInputElement>("[data-hub-search]")!;
+  const reset = document.querySelector<HTMLButtonElement>("[data-hub-reset]")!;
+  const count = document.querySelector<HTMLElement>("[data-hub-count]")!;
+  const empty = document.querySelector<HTMLElement>("[data-hub-empty]")!;
+  const groups = Array.from(document.querySelectorAll<HTMLElement>("[data-hub-group]")).map(section => ({
+    section,
+    link: document.querySelector<HTMLAnchorElement>('.directory-topics a[href="#' + section.id + '"]')!,
+    rows: Array.from(section.querySelectorAll<HTMLElement>("[data-hub-item]")).map(row =>
+      ({row, haystack: normalize(section.querySelector("h2")!.textContent + " " + row.textContent)})),
+  }));
+  const noun = document.querySelector(".answer-row") ? "question" : "guide";
+  function normalize(value: string) {
+    return value.toLowerCase().replace(/\bco[ -]op\b/g, "coop").replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  }
+  function filter() {
+    const words = normalize(input.value).split(" ").filter(Boolean);
+    let total = 0;
+    for (const {section, link, rows} of groups) {
+      let matches = 0;
+      for (const {row, haystack} of rows) {
+        row.hidden = !words.every(w => haystack.includes(w));
+        if (!row.hidden) matches++;
+      }
+      link.querySelector("span")!.textContent = String(matches);
+      section.hidden = link.hidden = !matches;
+      total += matches;
+    }
+    count.textContent = total + " " + noun + (total === 1 ? "" : "s");
+    document.querySelector<HTMLElement>(".directory-topics")!.hidden = !total;
+    empty.hidden = total > 0;
+    reset.disabled = !input.value;
+  }
+  function followHash() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target?.matches("[data-hub-item], [data-hub-group]")) return;
+    if (target.hidden) { input.value = ""; filter(); }
+    if (target instanceof HTMLDetailsElement) target.open = true;
+    target.scrollIntoView({ block: "start", behavior: "instant" });
+  }
+  input.addEventListener("input", filter);
+  reset.addEventListener("click", () => { input.value = ""; filter(); input.focus(); });
+  document.querySelector<HTMLElement>("[data-hub-tools]")!.hidden = false;
+  window.addEventListener("hashchange", followHash);
+  filter();
+  document.fonts.ready.then(followHash);
+</script>

@@ -9,7 +9,7 @@
     "modified": null,
     "depth": null,
     "incomingPages": 0,
-    "outgoingPages": 16
+    "outgoingPages": 18
   },
   {
     "page": "/about/",
@@ -20,8 +20,8 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 24,
-    "outgoingPages": 13
+    "incomingPages": 26,
+    "outgoingPages": 15
   },
   {
     "page": "/category/guides/",
@@ -32,8 +32,8 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 24,
-    "outgoingPages": 21
+    "incomingPages": 26,
+    "outgoingPages": 23
   },
   {
     "page": "/category/settings/",
@@ -44,8 +44,8 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 24,
-    "outgoingPages": 16
+    "incomingPages": 26,
+    "outgoingPages": 18
   },
   {
     "page": "/category/tools/",
@@ -56,8 +56,8 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 24,
-    "outgoingPages": 13
+    "incomingPages": 26,
+    "outgoingPages": 15
   },
   {
     "page": "/contact/",
@@ -68,8 +68,20 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 24,
-    "outgoingPages": 13
+    "incomingPages": 26,
+    "outgoingPages": 15
+  },
+  {
+    "page": "/faq/",
+    "file": "faq/index.html",
+    "title": "Carrot Planet FAQ | Answers by Topic",
+    "canonical": "https://carrotplanetguide.com/faq/",
+    "candidate": true,
+    "lang": "en",
+    "modified": null,
+    "depth": 1,
+    "incomingPages": 26,
+    "outgoingPages": 26
   },
   {
     "page": "/guides/carrot-planet-beginner-bunny-terminal/",
@@ -80,8 +92,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 25,
-    "outgoingPages": 18
+    "incomingPages": 27,
+    "outgoingPages": 20
   },
   {
     "page": "/guides/carrot-planet-bunnybots-dock-zone/",
@@ -92,8 +104,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 25,
-    "outgoingPages": 16
+    "incomingPages": 27,
+    "outgoingPages": 18
   },
   {
     "page": "/guides/carrot-planet-conveyor-splitters/",
@@ -104,8 +116,8 @@
     "lang": "en",
     "modified": "2026-12-15",
     "depth": 1,
-    "incomingPages": 12,
-    "outgoingPages": 17
+    "incomingPages": 14,
+    "outgoingPages": 19
   },
   {
     "page": "/guides/carrot-planet-coop-host/",
@@ -116,8 +128,8 @@
     "lang": "en",
     "modified": "2026-12-15",
     "depth": 1,
-    "incomingPages": 25,
-    "outgoingPages": 16
+    "incomingPages": 27,
+    "outgoingPages": 18
   },
   {
     "page": "/guides/carrot-planet-demo-vs-full-game/",
@@ -128,8 +140,8 @@
     "lang": "en",
     "modified": "2026-12-13",
     "depth": 1,
-    "incomingPages": 6,
-    "outgoingPages": 16
+    "incomingPages": 8,
+    "outgoingPages": 18
   },
   {
     "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
@@ -140,8 +152,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 5,
-    "outgoingPages": 16
+    "incomingPages": 7,
+    "outgoingPages": 18
   },
   {
     "page": "/guides/carrot-planet-giant-carrots-orders/",
@@ -152,8 +164,8 @@
     "lang": "en",
     "modified": "2026-12-15",
     "depth": 1,
-    "incomingPages": 8,
-    "outgoingPages": 17
+    "incomingPages": 10,
+    "outgoingPages": 19
   },
   {
     "page": "/guides/carrot-planet-planting-mode/",
@@ -164,8 +176,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 8,
-    "outgoingPages": 16
+    "incomingPages": 10,
+    "outgoingPages": 18
   },
   {
     "page": "/guides/carrot-planet-release-date/",
@@ -176,8 +188,8 @@
     "lang": "en",
     "modified": "2026-12-13",
     "depth": 1,
-    "incomingPages": 4,
-    "outgoingPages": 15
+    "incomingPages": 6,
+    "outgoingPages": 17
   },
   {
     "page": "/guides/carrot-planet-slot-machine-shrines/",
@@ -188,8 +200,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 4,
-    "outgoingPages": 15
+    "incomingPages": 6,
+    "outgoingPages": 17
   },
   {
     "page": "/guides/carrot-planet-vehicles-villagers-coop/",
@@ -200,8 +212,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 7,
-    "outgoingPages": 17
+    "incomingPages": 9,
+    "outgoingPages": 19
   },
   {
     "page": "/",
@@ -212,8 +224,20 @@
     "lang": "en",
     "modified": null,
     "depth": 0,
-    "incomingPages": 25,
-    "outgoingPages": 24
+    "incomingPages": 27,
+    "outgoingPages": 26
+  },
+  {
+    "page": "/library/",
+    "file": "library/index.html",
+    "title": "Carrot Planet Guide Library | All Guides & Tools",
+    "canonical": "https://carrotplanetguide.com/library/",
+    "candidate": true,
+    "lang": "en",
+    "modified": null,
+    "depth": 1,
+    "incomingPages": 26,
+    "outgoingPages": 26
   },
   {
     "page": "/privacy/",
@@ -224,8 +248,8 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 24,
-    "outgoingPages": 13
+    "incomingPages": 26,
+    "outgoingPages": 15
   },
   {
     "page": "/read/",
@@ -236,7 +260,7 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 25,
+    "incomingPages": 27,
     "outgoingPages": 16
   },
   {
@@ -248,8 +272,8 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 24,
-    "outgoingPages": 13
+    "incomingPages": 26,
+    "outgoingPages": 15
   },
   {
     "page": "/settings/carrot-planet-build-messages/",
@@ -260,8 +284,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 7,
-    "outgoingPages": 17
+    "incomingPages": 9,
+    "outgoingPages": 19
   },
   {
     "page": "/settings/carrot-planet-controller-camera/",
@@ -272,8 +296,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 5,
-    "outgoingPages": 16
+    "incomingPages": 7,
+    "outgoingPages": 18
   },
   {
     "page": "/settings/carrot-planet-voice-chat/",
@@ -284,8 +308,8 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 7,
-    "outgoingPages": 17
+    "incomingPages": 9,
+    "outgoingPages": 19
   },
   {
     "page": "/terms/",
@@ -296,8 +320,8 @@
     "lang": "en",
     "modified": null,
     "depth": 1,
-    "incomingPages": 24,
-    "outgoingPages": 13
+    "incomingPages": 26,
+    "outgoingPages": 15
   },
   {
     "page": "/tools/upgrade-machine-unlock-checklist/",
@@ -308,7 +332,7 @@
     "lang": "en",
     "modified": "2026-12-10",
     "depth": 1,
-    "incomingPages": 25,
-    "outgoingPages": 15
+    "incomingPages": 27,
+    "outgoingPages": 17
   }
 ]

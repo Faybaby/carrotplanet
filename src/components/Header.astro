@@ -2,7 +2,7 @@
 import Icon from "./Icon.astro";
 import SearchBox from "./SearchBox.astro";
 import { categoriesWithGuides, guideArticleNumber, guidePath, guidesInContentOrder, type Guide } from "../lib/guides";
-import { siteConfig, sitePath } from "../lib/config";
+import { hasPortal, siteConfig, sitePath } from "../lib/config";
 
 interface Props {
   guides: Guide[];
@@ -66,6 +66,12 @@ const readingHref = currentGuide
           ))
         ) : (
           <>
+            {hasPortal && (
+              <>
+                <a class="portal-nav" href="/library/" aria-current={pathname === "/library/" ? "page" : undefined}>Library</a>
+                <a class="portal-nav" href="/faq/" aria-current={pathname === "/faq/" ? "page" : undefined}>FAQ</a>
+              </>
+            )}
             {siteConfig.isMixed && (
               <a class="font-medium no-underline" aria-current={pathname.includes("/upgrade-machine-unlock-checklist/") ? "page" : undefined} href={sitePath("/tools/upgrade-machine-unlock-checklist/#tool")}>
                 Checklist

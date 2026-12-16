@@ -1,0 +1,14 @@
+---
+import type { Answer } from "../lib/portal";
+interface Props { answer: Answer; full?: boolean }
+const { answer, full = false } = Astro.props;
+---
+<details class="answer-row" data-hub-item={full || undefined} id={full ? answer.id : undefined}>
+  <summary>{answer.question}</summary>
+  <div>
+    <p>{answer.text}</p>
+    {(full ? [answer, ...answer.related] : [answer]).map(ref => (
+      <div><span>{ref.scope}</span><a href={ref.href}>{ref.label} →</a></div>
+    ))}
+  </div>
+</details>

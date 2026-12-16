@@ -1,7 +1,7 @@
 {
   "scope": "Offline Chromium on loopback, third-party traffic blocked. No production, CDN or field measurements.",
   "compared": false,
-  "pagesPerViewport": 26,
+  "pagesPerViewport": 28,
   "method": "Visible body text and first viewport PNGs after fonts, local visible images and paint. No baseline means no visual comparison.",
   "tolerance": "At most 100 color channels per viewport with no channel differing by more than 2/255. Non-identical PNGs are logged separately.",
   "lab": "Single unthrottled home navigation per viewport. FCP and latest observed LCP candidate at capture, not final Core Web Vitals.",
@@ -11,7 +11,7 @@
         "width": 390,
         "height": 844
       },
-      "rendered": 26,
+      "rendered": 28,
       "sameTextAndMeta": 0,
       "sameScreenshot": 0,
       "pixelNoise": [],
@@ -21,12 +21,14 @@
         "homepage to checklist, status filters, suction cost, dock preview and reload",
         "reading contents, shared checklist persistence and reset",
         "search shortcut, empty state, option focus and Escape",
-        "guide search and navigation"
+        "guide search and navigation",
+        "all 16 crew sizes and featured answer disclosure",
+        "directory searches, reset, deep-linked FAQ and original guide passage"
       ],
       "homeLabMs": {
-        "ttfb": 12,
-        "fcp": 180,
-        "lcpCandidate": 200
+        "ttfb": 17,
+        "fcp": 312,
+        "lcpCandidate": 348
       }
     },
     {
@@ -34,7 +36,7 @@
         "width": 1440,
         "height": 900
       },
-      "rendered": 26,
+      "rendered": 28,
       "sameTextAndMeta": 0,
       "sameScreenshot": 0,
       "pixelNoise": [],
@@ -44,12 +46,14 @@
         "homepage to checklist, status filters, suction cost, dock preview and reload",
         "reading contents, shared checklist persistence and reset",
         "search shortcut, empty state, option focus and Escape",
-        "guide search and navigation"
+        "guide search and navigation",
+        "all 16 crew sizes and featured answer disclosure",
+        "directory searches, reset, deep-linked FAQ and original guide passage"
       ],
       "homeLabMs": {
-        "ttfb": 4,
-        "fcp": 116,
-        "lcpCandidate": 132
+        "ttfb": 5,
+        "fcp": 180,
+        "lcpCandidate": 204
       }
     }
   ],

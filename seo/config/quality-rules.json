@@ -1,6 +1,11 @@
 {
   "scope":"Internal change review thresholds, not ranking signals. Refresh only with reviewed change and prior commit.",
   "maxRelativeGrowth":{"home":0.06,"homeGzip":0.04,"largestPage":0.04,"totalHtml":0.04,"css":0.05,"hero":0.02,"executableJs":0.03},
+  "portal":{
+    "scope":"Compared with 1675a3b. Homepage includes the new directories, planner and community sections. Cap directory HTML, shared portal CSS and local video previews separately.",
+    "additionalHome":11500,"additionalHomeGzip":3800,
+    "library":36000,"faq":53500,"css":14500,"thumbnails":78000
+  },
   "distribution":"Only dist/ is publishable",
   "approvalRequired":["visible content","title or description","layout","new or deleted URL","indexing policy","tool behavior","public experiment"]
 }

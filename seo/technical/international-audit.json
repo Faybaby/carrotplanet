@@ -34,6 +34,11 @@
       "alternatives": []
     },
     {
+      "page": "/faq/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
       "page": "/guides/carrot-planet-beginner-bunny-terminal/",
       "lang": "en",
       "alternatives": []
@@ -94,6 +99,11 @@
       "alternatives": []
     },
     {
+      "page": "/library/",
+      "lang": "en",
+      "alternatives": []
+    },
+    {
       "page": "/privacy/",
       "lang": "en",
       "alternatives": []
@@ -137,7 +147,7 @@
   "note": "English only. Additional locales need reciprocal hreflang review.",
   "status": "pass",
   "summary": {
-    "pages": 26,
+    "pages": 28,
     "errors": 0,
     "warnings": 0
   }

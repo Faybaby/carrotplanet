@@ -6,19 +6,18 @@ import GuideCard from "../components/GuideCard.astro";
 import { homepageStatusLabel } from "../lib/release";
 import ToolHome from "../components/ToolHome.astro";
 import SearchBox from "../components/SearchBox.astro";
-import { siteConfig, sitePath } from "../lib/config";
+import PortalHighlights from "../components/PortalHighlights.astro";
+import { publishedAnswers, topics } from "../lib/portal";
+import { hasPortal, siteConfig, sitePath } from "../lib/config";
 import { categoriesWithGuides, guidePath, publishedGuides } from "../lib/guides";
-import { cardEyebrow, cardTitle, type CardTopic } from "../lib/card-topics";
+import { cardEyebrow, cardTitle } from "../lib/card-topics";
 import { websiteSchema } from "../lib/schema";
 
 const statusLabel = homepageStatusLabel();
 const isTool = siteConfig.isTool;
 const guides = isTool ? [] : await publishedGuides();
 const categories = categoriesWithGuides(guides);
-const topics: Record<CardTopic, string> = {
-  beginner: "Beginner", automation: "Automation", coop: "Co-op", checklist: "Upgrades",
-  settings: "Settings", events: "Events", release: "Release",
-};
+const answers = hasPortal ? publishedAnswers(guides) : [];
 const available = new Set<string>(guides.map(guide => cardEyebrow(guide).topic));
 const beginnerGuide = guides.find((guide) => guide.data.category === "beginner") ?? guides[0];
 const description =
@@ -79,6 +78,17 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           </div>
         </div>
       </section>
+      {hasPortal && (
+        <nav class="portal launch-links mx-auto max-w-6xl px-4 sm:px-6" aria-label="Explore Carrot Planet">
+          <a href="/library/"><Icon name="book" /><span>Guide library<small>{guides.length} guides &amp; tools</small></span><Icon name="arrow" /></a>
+          <a href="/faq/"><Icon name="question" /><span>FAQ<small>{answers.length} answers</small></span><Icon name="arrow" /></a>
+          <a href="#starter"><Icon name="beginner" />Start here</a>
+          <a href="#planner"><Icon name="coop" />Co-op planner</a>
+          <a href="#updates"><Icon name="release" />Updates</a>
+          <a href="#videos"><Icon name="play" />Videos</a>
+          <a href="#community"><Icon name="chat" />Reviews</a>
+        </nav>
+      )}
       <section id="guides" class="guides-anchor mx-auto max-w-6xl px-4 sm:px-6" aria-labelledby="guides-heading">
         <div class="guide-toolbar">
           <h2 id="guides-heading"><Icon name="grid" />Guides</h2>
@@ -90,16 +100,21 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           </div>
           <span class="sr-only" role="status" data-guide-count></span>
         </div>
-        <div class="guide-grid">
-          {guides.map((guide, index) => (
-            <>
-              <GuideCard guide={guide} preview />
-              {index === 2 && <AdSlot variant="homepage" label="home-after-row1" />}
-            </>
-          ))}
+        <div class:list={["guide-grid", hasPortal && "guide-shelf"]} id="guide-rail">
+          {guides.map(guide => <GuideCard guide={guide} preview />)}
         </div>
-        <AdSlot variant="homepage" label="home-before-footer" />
+        {hasPortal && (
+          <div class="shelf-footer">
+            <a class="p-link" href="/library/">Open full library →</a>
+            <div data-shelf-controls hidden>
+              <button type="button" aria-label="Previous guides" aria-controls="guide-rail"><Icon name="arrow" /></button>
+              <button type="button" aria-label="Next guides" aria-controls="guide-rail"><Icon name="arrow" /></button>
+            </div>
+          </div>
+        )}
+        <AdSlot variant="homepage" label="home-after-row1" />
       </section>
+      {hasPortal && <PortalHighlights answers={answers} />}
       <section class="game-intro" aria-labelledby="game-intro-heading">
         <div class="mx-auto max-w-6xl px-4 sm:px-6">
           <div class="game-intro-grid">
@@ -116,6 +131,7 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           </div>
         </div>
       </section>
+      <AdSlot variant="homepage" label="home-before-footer" />
     </>
   ) : (
     <>
@@ -191,6 +207,26 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
     const cards = document.querySelectorAll<HTMLElement>("#guides .guide-card");
     const buttons = filters.querySelectorAll<HTMLButtonElement>("[data-guide-filter]");
     const count = document.querySelector<HTMLElement>("[data-guide-count]");
+    const rail = document.querySelector<HTMLElement>(".guide-shelf");
+    const controls = document.querySelector<HTMLElement>("[data-shelf-controls]");
+    function refreshControls() {
+      if (!rail || !controls) return;
+      const end = rail.scrollWidth - rail.clientWidth;
+      controls.hidden = end < 2;
+      const [prev, next] = controls.querySelectorAll("button");
+      prev.disabled = rail.scrollLeft < 2;
+      next.disabled = rail.scrollLeft >= end - 2;
+    }
+    if (rail && controls) {
+      controls.querySelectorAll("button").forEach((button, i) => {
+        button.addEventListener("click", () => {
+          rail.scrollBy({left: (i ? 1 : -1) * rail.clientWidth});
+        });
+      });
+      rail.addEventListener("scroll", refreshControls, {passive: true});
+      window.addEventListener("resize", refreshControls);
+      refreshControls();
+    }
     for (const button of buttons) {
       button.addEventListener("click", () => {
         const topic = button.dataset.guideFilter;
@@ -200,6 +236,8 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           card.hidden = topic !== "all" && card.dataset.topic !== topic;
           if (!card.hidden) shown++;
         }
+        if (rail) rail.scrollLeft = 0;
+        refreshControls();
         if (count) count.textContent = shown === 1 ? "1 guide" : shown + " guides";
       });
     }

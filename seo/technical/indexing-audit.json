@@ -46,6 +46,13 @@
       "listed": true
     },
     {
+      "page": "/faq/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/faq/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
       "page": "/guides/carrot-planet-beginner-bunny-terminal/",
       "candidate": true,
       "canonical": "https://carrotplanetguide.com/guides/carrot-planet-beginner-bunny-terminal/",
@@ -130,6 +137,13 @@
       "listed": true
     },
     {
+      "page": "/library/",
+      "candidate": true,
+      "canonical": "https://carrotplanetguide.com/library/",
+      "robots": "index, follow, max-image-preview:large",
+      "listed": true
+    },
+    {
       "page": "/privacy/",
       "candidate": true,
       "canonical": "https://carrotplanetguide.com/privacy/",
@@ -190,10 +204,10 @@
   "liveXRobotsTag": null,
   "indexedPages": null,
   "note": "Candidates reflect the site policy and build only. Search engine index status requires external evidence.",
-  "candidates": 24,
+  "candidates": 26,
   "status": "pass",
   "summary": {
-    "pages": 26,
+    "pages": 28,
     "errors": 0,
     "warnings": 0
   }

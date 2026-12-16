@@ -85,8 +85,17 @@ async function rendered(page, url, compare) {
   assert.equal(response.status(), 200, url);
   const data = await page.evaluate(async () => {
     await document.fonts.ready;
-    await Promise.allSettled([...document.images].filter(img => img.getBoundingClientRect().height > 0 && img.getBoundingClientRect().top < innerHeight)
-      .map(img => img.decode()));
+    // Cards beyond the horizontal scroller are lazy-loaded. decode() on an
+    // offscreen lazy image can wait forever, even when its top is in view.
+    const visible = [...document.images].filter(img => {
+      const box = img.getBoundingClientRect();
+      return box.width && box.height && box.top < innerHeight && box.bottom > 0 &&
+        box.left < innerWidth && box.right > 0 && img.src.startsWith(location.origin + '/');
+    });
+    await Promise.race([
+      Promise.all(visible.map(img => img.decode())),
+      new Promise((_,reject) => setTimeout(() => reject(Error('Visible image timeout at '+location.pathname)),6000)),
+    ]);
     await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(() => done())));
     return {
       overflow: document.documentElement.scrollWidth - innerWidth,
@@ -213,6 +222,42 @@ async function interactions(page, origin, checks) {
   await action('main [data-search-panel] a[href*="' + leaf + '"]');
   await page.waitForURL(origin + '/guides/' + leaf + '/');
   checks.push('guide search and navigation');
+
+  await page.goto(origin + '/');
+  const size=page.locator('#crew-size');
+  await size.press('Home');
+  for (let i=1; i<=16; i++) {
+    if (i>1) await size.press('ArrowRight');
+    assert.equal(await page.locator('[data-planet]').innerText(),i<=4?'Small':i<=8?'Medium':'Big');
+    assert.equal(await page.locator('#planner output').innerText(),String(i));
+  }
+  await action('#quick-faq summary');
+  assert.ok(await page.locator('#quick-faq details[open] a').isVisible());
+  checks.push('all 16 crew sizes and featured answer disclosure');
+  await action('main a[href="/library/"]');
+  for (const path of ['/library/','/faq/']) {
+    await page.waitForURL(origin+path);
+    const input=page.locator('[data-hub-search]');
+    const rows=page.locator('[data-hub-item]').and(page.locator(':visible'));
+    const count=await rows.count();
+    await input.fill('bunnybot');
+    assert.ok(await rows.count()>0 && await rows.count()<count);
+    await input.fill('no-match-test-91235');
+    assert.equal(await rows.count(),0);
+    assert.ok(await page.locator('[data-hub-empty]').isVisible());
+    await action('[data-hub-reset]');
+    assert.equal(await rows.count(),count);
+    if(path==='/library/') await action('main a[href="/faq/"]');
+  }
+  const item='#how-many-players-can-join-one-planet';
+  await page.goto(origin+'/faq/'+item);
+  await page.locator(item+'[open]').waitFor();
+  await clearHeader(item);
+  const link=await page.locator(item+' a').first().getAttribute('href');
+  await action(item+' a');
+  await page.waitForURL(origin+link);
+  assert.equal(await page.locator('#'+link.split('#')[1]).count(),1);
+  checks.push('directory searches, reset, deep-linked FAQ and original guide passage');
 }
 let browser;
 try {
@@ -228,6 +273,7 @@ try {
     const page = await session(browser, current, viewport, mobile, original);
     for (const path of paths) {
       const key = viewport.width + ' ' + path;
+      if (process.env.SEO_VERBOSE) console.log('Checking', key);
       // Compare sequentially in the same foreground tab to avoid compositor differences.
       const before = original && await rendered(page, original + path, true);
       const now = await rendered(page, current + path, !!original);

@@ -1481,6 +1481,7 @@ html[data-theme="light"] .icon-sun { display: none; }
 [data-carrot] .header-bar nav a:is(:hover, [aria-current]) { color: var(--accent-primary); }
 .header-actions { min-width: 0; }
 [data-carrot] .header-actions { margin: 0; justify-content: flex-end; }
+[data-carrot] .header-actions .theme-chip { flex-shrink: 0; }
 [data-carrot] .header-search { min-width: 0; max-width: 16rem; }
 [data-carrot] .theme-chip {
   border-radius: var(--radius-pill);
@@ -1959,4 +1960,27 @@ html[data-theme="light"] .icon-sun { display: none; }
     animation: none !important;
   }
   .guide-card:hover, .hero-actions .btn:hover, .hero-actions .btn:active { transform: none; }
+}
+
+/* The compact bar keeps the two directory shortcuts just below the hero on phones. */
+@media (max-width: 1240px) {
+  [data-carrot] .header-bar nav { gap: .75rem; font-size: .85rem; }
+  [data-carrot] .header-actions a span {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  [data-carrot] .header-actions a { padding: 0; }
+}
+@media (min-width: 961px) and (max-width: 1079px) {
+  [data-carrot] .header-bar { gap: .85rem; }
+  [data-carrot] .header-bar > div:first-child > a { font-size: 1.2rem; }
+}
+@media (max-width: 735px) {
+  [data-carrot] .header-bar nav a.portal-nav { display: none; }
+}
+@media (max-width: 640px) {
+  [data-carrot] .header-bar nav { gap: .4rem; font-size: clamp(.76rem, 3.8vw, .95rem); }
 }

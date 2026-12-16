@@ -12,13 +12,28 @@
     }
   },
   "bytes": {
-    "home": 35260,
-    "homeGzip": 8199,
+    "home": 50616,
+    "homeGzip": 11883,
     "largestPage": 156204,
-    "totalHtml": 950784,
-    "css": 72647,
+    "totalHtml": 1057188,
+    "css": 86940,
     "hero": 252299,
-    "executableJs": 149900
+    "executableJs": 163894
+  },
+  "portal": {
+    "library": 34334,
+    "faq": 50754,
+    "css": 13622,
+    "thumbnails": 74574
+  },
+  "portalLimits": {
+    "scope": "Compared with 1675a3b. Homepage includes the new directories, planner and community sections. Cap directory HTML, shared portal CSS and local video previews separately.",
+    "additionalHome": 11500,
+    "additionalHomeGzip": 3800,
+    "library": 36000,
+    "faq": 53500,
+    "css": 14500,
+    "thumbnails": 78000
   },
   "scope": "Local bytes. homeGzip uses node:zlib, independent of CDN settings. JS counts repeated inline code across pages, excluding JSON-LD. Browser lab timings recorded separately.",
   "field": {

@@ -40,6 +40,12 @@
       "ariaReferences": 1
     },
     {
+      "page": "/faq/",
+      "headings": "12222222",
+      "images": 1,
+      "ariaReferences": 1
+    },
+    {
       "page": "/guides/carrot-planet-beginner-bunny-terminal/",
       "headings": "1223333332233332223333",
       "images": 2,
@@ -107,9 +113,15 @@
     },
     {
       "page": "/",
-      "headings": "123333333333333332",
+      "headings": "12333333333333333233322233323332333322",
+      "images": 22,
+      "ariaReferences": 5
+    },
+    {
+      "page": "/library/",
+      "headings": "12323333233232333233233",
       "images": 16,
-      "ariaReferences": 3
+      "ariaReferences": 1
     },
     {
       "page": "/privacy/",
@@ -163,7 +175,7 @@
   "note": "Static checks only. Keyboard, screen reader and contrast testing remain separate.",
   "status": "pass",
   "summary": {
-    "pages": 26,
+    "pages": 28,
     "errors": 0,
     "warnings": 0
   }

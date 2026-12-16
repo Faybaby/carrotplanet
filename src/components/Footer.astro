@@ -1,5 +1,5 @@
 ---
-import { affiliationLine, siteConfig, sitePath } from "../lib/config";
+import { affiliationLine, hasPortal, siteConfig, sitePath } from "../lib/config";
 
 const year = new Date().getUTCFullYear();
 const utility = [{ href: "/search/", label: "Search" }];
@@ -23,6 +23,7 @@ const toolHelp =
 const links = [...utility, ...toolHelp, ...legal];
 const friends = siteConfig.friendLinks ?? [];
 const guideLinks = [
+  ...(hasPortal ? [{href: "/library/", label: "Guide library"}, {href: "/faq/", label: "FAQ"}] : []),
   { href: "/guides/carrot-planet-beginner-bunny-terminal/", label: "Beginner Guide" },
   { href: "/tools/upgrade-machine-unlock-checklist/", label: "Upgrades & Machine Unlock Hub" },
   { href: "/guides/carrot-planet-bunnybots-dock-zone/", label: "Bunnybots & Dock Zone" },

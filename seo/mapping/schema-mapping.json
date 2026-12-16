@@ -104,6 +104,23 @@
     ]
   },
   {
+    "page": "/faq/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/faq/#webpage",
+        "type": "WebPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/faq/#breadcrumb",
+        "type": "BreadcrumbList",
+        "links": {}
+      }
+    ]
+  },
+  {
     "page": "/guides/carrot-planet-beginner-bunny-terminal/",
     "nodes": [
       {
@@ -584,6 +601,28 @@
       {
         "id": "https://carrotplanetguide.com/#featured-guides",
         "type": "ItemList",
+        "links": {}
+      }
+    ]
+  },
+  {
+    "page": "/library/",
+    "nodes": [
+      {
+        "id": "https://carrotplanetguide.com/library/#collection",
+        "type": "CollectionPage",
+        "links": {
+          "isPartOf": "https://carrotplanetguide.com/#website"
+        }
+      },
+      {
+        "id": "https://carrotplanetguide.com/library/#itemlist",
+        "type": "ItemList",
+        "links": {}
+      },
+      {
+        "id": "https://carrotplanetguide.com/library/#breadcrumb",
+        "type": "BreadcrumbList",
         "links": {}
       }
     ]

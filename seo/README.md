@@ -31,6 +31,6 @@ CHROME_PATH=/path/to/chromium node seo/run.mjs browser ../previous/dist
 
 ## 公开站点和私有证据
 
-手动执行 `node seo/run.mjs live` 串行抽查 14 个地址，需支持 %header 的 curl。使用 `node seo/run.mjs live --full --json` 增加全部已审核候选路径，本次共 31 项。遇到差异返回非零，详情见[部署排查](reports/recommendations/hosting.md)。构建和提交检查不请求正式网站。保留变更前构建用于回滚。
+手动执行 `node seo/run.mjs live` 串行抽查 15 个地址，需支持 %header 的 curl。使用 `node seo/run.mjs live --full --json` 增加全部已审核候选路径，本次共 32 项。遇到差异返回非零，详情见[部署排查](reports/recommendations/hosting.md)。构建和提交检查不请求正式网站。保留变更前构建用于回滚。
 
 [Search Console](performance/search-console/README.md) 单独核查历史落地页和实测查询。[GEO 基准](geo/strategy.md) 按平台和地区记录可验证结果，`node seo/run.mjs geo /private/evaluations.json` 接受仓库外的人工记录数组，字段见[测试用例](tests/mapping/geo.test.mjs)。只输出到本地终端，不将结果写入站点。

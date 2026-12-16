@@ -58,6 +58,15 @@
       "stepCount": 0
     },
     {
+      "page": "/faq/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
       "page": "/guides/carrot-planet-beginner-bunny-terminal/",
       "types": [
         "WebPage",
@@ -211,6 +220,16 @@
       "stepCount": 0
     },
     {
+      "page": "/library/",
+      "types": [
+        "CollectionPage",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "faqCount": 0,
+      "stepCount": 0
+    },
+    {
       "page": "/privacy/",
       "types": [
         "WebPage",
@@ -303,7 +322,7 @@
   "note": "Local JSON-LD structure, references and page alignment. Does not establish rich result eligibility.",
   "status": "pass",
   "summary": {
-    "pages": 26,
+    "pages": 28,
     "errors": 0,
     "warnings": 0
   }

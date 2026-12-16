@@ -23,12 +23,27 @@ const baseline=JSON.parse(fs.readFileSync(file));
 const bytes=measure('dist');
 const rules=JSON.parse(fs.readFileSync('seo/config/quality-rules.json'));
 assert(!fs.existsSync('dist/seo'),'Internal datasets cannot be deployed');
+// Count the two new HTML routes and the directory stylesheet separately.
+// Keep the original aggregate and relative limits for the existing assets.
+const assetSizes=(dir, match)=>sum(fs.readdirSync(dir).filter(match).map(f=>size(join(dir,f))));
+const portal={
+  library:size('dist/library/index.html'), faq:size('dist/faq/index.html'),
+  css:assetSizes('dist/_astro', f=>f.endsWith('.css') && fs.readFileSync(join('dist/_astro',f),'utf8').includes('.directory-tools')),
+  thumbnails:assetSizes('dist/images/watch', ()=>true)
+};
+for(const [k,v] of Object.entries(portal)){
+  assert(v>0 && v<=rules.portal[k], 'Portal '+k+' outside budget: '+v+' (max '+rules.portal[k]+')');
+}
+const additions={
+  home:rules.portal.additionalHome, homeGzip:rules.portal.additionalHomeGzip,
+  totalHtml:portal.library+portal.faq, css:portal.css
+};
 for(const [k,v] of Object.entries(bytes)){
-  const max=Math.ceil(baseline.bytes[k]*(1+rules.maxRelativeGrowth[k]));
+  const max=Math.ceil(baseline.bytes[k]*(1+rules.maxRelativeGrowth[k]))+(additions[k]??0);
   assert(v<=max, k+' exceeds review threshold: '+v+' > '+max);
 }
 console.log('Within size budgets', bytes);
 if(process.argv.includes('--report')) fs.writeFileSync('seo/technical/performance-audit.json',JSON.stringify({
-  baseline,bytes,scope:'Local bytes. homeGzip uses node:zlib, independent of CDN settings. JS counts repeated inline code across pages, excluding JSON-LD. Browser lab timings recorded separately.',
+  baseline,bytes,portal,portalLimits:rules.portal,scope:'Local bytes. homeGzip uses node:zlib, independent of CDN settings. JS counts repeated inline code across pages, excluding JSON-LD. Browser lab timings recorded separately.',
   field:{LCP:null,INP:null,CLS:null},status:'within internal byte thresholds'
 },null,2)+'\n');

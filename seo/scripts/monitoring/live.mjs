@@ -8,11 +8,12 @@ import { parse } from 'parse5';
 import { navigation } from './navigation.mjs';
 
 const origin = 'https://carrotplanetguide.com';
+const standalone = ['/library/', '/faq/'];
 const quick = [
-  '/', '/about/', '/category/guides/', '/read/', '/tools/upgrade-machine-unlock-checklist/',
+  '/', ...standalone, '/about/', '/category/guides/', '/read/', '/tools/upgrade-machine-unlock-checklist/',
   '/guides/carrot-planet-bunnybots-dock-zone/', '/settings/carrot-planet-voice-chat/'
 ];
-const historical = ['/faq/', '/disclaimer/'];
+const historical = ['/disclaimer/'];
 const missing = '/does-not-exist-20261215/';
 
 // Historical expectations are review signals, never instructions to change a route.
@@ -37,12 +38,30 @@ export function targets(mapping) {
   ];
 }
 
+// A fallback can return 200 with the requested title and URL but the wrong page body.
+// Compare the static main content only, without exposing any response text in reports.
+function mainDigest(document) {
+  const elements = [document];
+  for (const node of elements) {
+    if (node.tagName === 'main') {
+      const text = n => ['script','style','template'].includes(n.tagName) ? '' :
+        n.nodeName === '#text' ? n.value : (n.childNodes ?? []).map(text).join(' ');
+      const value = text(node).replace(/\s+/g, ' ').trim();
+      return value ? createHash('sha256').update(value).digest('hex') : null;
+    }
+    elements.push(...(node.childNodes ?? []));
+  }
+  return null;
+}
+
 function snapshot(html, url) {
   const document = parse(html);
   const nodes = document.childNodes.find(n=>n.tagName==='html').childNodes.find(n=>n.tagName==='head').childNodes;
   const lookup = (key,value,name) => nodes.find(n=>n.attrs?.some(a=>a.name===key && a.value===value))?.attrs.find(a=>a.name===name)?.value;
   const graph = nodes.filter(n=>n.attrs?.some(a=>a.value==='application/ld+json')).flatMap(n=>JSON.parse(n.childNodes[0].value)['@graph']??[]);
-  return {...navigation(document, url), title:nodes.find(n=>n.tagName==='title')?.childNodes[0]?.value, canonical:lookup('rel','canonical','href'),
+  return {...navigation(document, url),
+    ...(standalone.includes(new URL(url).pathname) ? {mainDigest:mainDigest(document)} : {}),
+    title:nodes.find(n=>n.tagName==='title')?.childNodes[0]?.value, canonical:lookup('rel','canonical','href'),
     robots:lookup('name','robots','content'),schema:graph.map(n=>n['@type']).sort()};
 }
 
@@ -71,6 +90,10 @@ function inspect(target, response, readLocal) {
       const local = readLocal(legacy ? '/' : path).toString();
       if (html) {
         const built = snapshot(local, legacy ? origin + '/' : url);
+        if (standalone.includes(path)) {
+          if (actual.canonical !== url) problems.push('expected self canonical');
+          if (!actual.mainDigest) problems.push('missing static main content');
+        }
         const keys = legacy ? ['canonical', 'robots', 'title'] : Object.keys(built);
         for (const key of keys) {
           if (JSON.stringify(actual[key]) !== JSON.stringify(built[key]))

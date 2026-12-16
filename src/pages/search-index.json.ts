@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { APIRoute } from "astro";
-import { siteConfig, sitePath } from "../lib/config";
+import { hasPortal, siteConfig, sitePath } from "../lib/config";
 import { publishedGuides, searchRecords } from "../lib/guides";
 
 export const GET: APIRoute = async () => {
@@ -31,6 +31,14 @@ export const GET: APIRoute = async () => {
     });
   }
   const records = searchRecords(await publishedGuides());
+  if (hasPortal) {
+    records.push(
+      { title: "Carrot Planet Guide Library", url: "/library/", category: "Directory",
+        description: "Browse guides by task and topic.", keywords: ["library", "all guides", "guide index", "wiki"] },
+      { title: "Carrot Planet FAQ", url: "/faq/", category: "Directory",
+        description: "Search questions and answers.", keywords: ["faq", "questions", "answers", "help"] },
+    );
+  }
   return new Response(JSON.stringify(records), {
     headers: {
       "Content-Type": "application/json; charset=utf-8",

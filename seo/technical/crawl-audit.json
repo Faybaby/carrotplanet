@@ -30,6 +30,10 @@
       "externalReferences": []
     },
     {
+      "page": "/faq/",
+      "externalReferences": []
+    },
+    {
       "page": "/guides/carrot-planet-beginner-bunny-terminal/",
       "externalReferences": [
         "https://store.steampowered.com/news/app/5520870/"
@@ -101,6 +105,26 @@
     },
     {
       "page": "/",
+      "externalReferences": [
+        "https://store.steampowered.com/news/app/5520870/view/680769372964259517",
+        "https://store.steampowered.com/news/app/5520870/",
+        "https://store.steampowered.com/news/app/5520870/view/680769372964259813",
+        "https://store.steampowered.com/news/app/5520870/view/680769372964259447",
+        "https://www.youtube.com/watch?v=AiiOZOkOXLQ",
+        "https://www.youtube.com/watch?v=IX3a9aB9gL8",
+        "https://www.youtube.com/watch?v=ecDq181c2KE",
+        "https://steamcommunity.com/app/5520870/reviews/",
+        "https://steamcommunity.com/id/SquashyMelonz/recommended/5520870/",
+        "https://steamcommunity.com/profiles/76561198072656357/recommended/5520870/",
+        "https://steamcommunity.com/id/Penny224/recommended/5520870/",
+        "https://steamcommunity.com/app/5520870/discussions/0/569305610356715698/",
+        "https://steamcommunity.com/app/5520870/discussions/0/569305610356603480/",
+        "https://steamcommunity.com/app/5520870/discussions/0/569305282187179255/",
+        "https://steamcommunity.com/app/5520870/discussions/"
+      ]
+    },
+    {
+      "page": "/library/",
       "externalReferences": []
     },
     {
@@ -160,7 +184,7 @@
   ],
   "redirects": [],
   "sitemapFormat": "urlset",
-  "sitemapEntries": 24,
+  "sitemapEntries": 26,
   "liveChecks": {
     "httpStatus": null,
     "redirectResponses": null,
@@ -168,10 +192,10 @@
     "botAccess": null
   },
   "maxCandidateDepth": 1,
-  "internalAnchors": 1191,
+  "internalAnchors": 1445,
   "status": "pass",
   "summary": {
-    "pages": 26,
+    "pages": 28,
     "errors": 0,
     "warnings": 0
   }

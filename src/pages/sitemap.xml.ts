@@ -1,5 +1,5 @@
 import type { APIRoute } from "astro";
-import { absoluteUrl, siteConfig, sitePath } from "../lib/config";
+import { absoluteUrl, hasPortal, siteConfig, sitePath } from "../lib/config";
 import { categoriesWithGuides, guideDate, guidePath, publishedGuides } from "../lib/guides";
 
 function urlEntry(pathname: string, lastmod?: string, image?: string): string {
@@ -30,6 +30,7 @@ export const GET: APIRoute = async () => {
     ...legal,
     ...helperPages,
     ...reading,
+    ...(hasPortal ? [urlEntry("/library/"), urlEntry("/faq/")] : []),
     ...categoriesWithGuides(guides).map(({ category }) => urlEntry(sitePath(`/category/${category.slug}/`))),
     ...guides.map((guide) =>
       urlEntry(guidePath(guide), guideDate(guide), guide.data.featured_image || "/images/hero.png"),

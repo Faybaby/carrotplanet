@@ -1,0 +1,95 @@
+{
+  "checkedOn": "2026-12-16",
+  "updates": [
+    {
+      "url": "https://store.steampowered.com/news/app/5520870/view/680769372964259813",
+      "summary": "The pitchfork and vacuum can now lift giant carrots. A 1.4.2 hotfix addresses getting stuck on the way to the mothership.",
+      "date": "2026-12-14",
+      "version": "1.4",
+      "label": "Lifting giant carrots"
+    },
+    {
+      "url": "https://store.steampowered.com/news/app/5520870/view/680769372964259517",
+      "summary": "New runs offer Small (up to 4 players), Medium (8) or Big (16), with the same unlocks and ending.",
+      "date": "2026-12-13",
+      "version": "1.3",
+      "label": "Planet size & co-op"
+    },
+    {
+      "url": "https://store.steampowered.com/news/app/5520870/view/680769372964259447",
+      "summary": "A new three-way splitter and sorter let players route items by type or overflow.",
+      "date": "2026-12-12",
+      "version": "1.2",
+      "label": "Splitters & sorting"
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Squashy",
+      "date": "2026-12-11",
+      "url": "https://steamcommunity.com/id/SquashyMelonz/recommended/5520870/",
+      "verdict": "Recommended",
+      "summary": "Squashy enjoyed the upgrades and saw the developer ask for feedback during a Twitch stream."
+    },
+    {
+      "author": "Kirstianna",
+      "date": "2026-12-13",
+      "url": "https://steamcommunity.com/profiles/76561198072656357/recommended/5520870/",
+      "verdict": "Recommended",
+      "summary": "Kirstianna found harvesting and baking relaxing, with secret carrots to discover along the way."
+    },
+    {
+      "author": "Penny",
+      "date": "2026-12-12",
+      "url": "https://steamcommunity.com/id/Penny224/recommended/5520870/",
+      "verdict": "Not Recommended",
+      "summary": "Penny felt the tutorial gave too much direction and made some purchases feel free by refunding them."
+    }
+  ],
+  "threads": [
+    {
+      "url": "https://steamcommunity.com/app/5520870/discussions/0/569305610356715698/",
+      "author": "Equitime77",
+      "date": "2026-12-14",
+      "label": "Stuck on the trip to the mothership"
+    },
+    {
+      "url": "https://steamcommunity.com/app/5520870/discussions/0/569305610356603480/",
+      "author": "pouw62",
+      "date": "2026-12-13",
+      "label": "DualSense detection on PC"
+    },
+    {
+      "url": "https://steamcommunity.com/app/5520870/discussions/0/569305282187179255/",
+      "author": "MadZec",
+      "date": "2026-12-12",
+      "label": "How does solo play feel?"
+    }
+  ],
+  "videos": [
+    {
+      "id": "AiiOZOkOXLQ",
+      "author": "Zhain Gaming",
+      "label": "Full-game walkthrough",
+      "scope": "PC · Part 1",
+      "time": "2:20:58",
+      "url": "https://www.youtube.com/watch?v=AiiOZOkOXLQ"
+    },
+    {
+      "id": "IX3a9aB9gL8",
+      "author": "stenwick",
+      "label": "From the first to the third stage",
+      "scope": "Pre-release gameplay",
+      "time": "3:20:00",
+      "url": "https://www.youtube.com/watch?v=IX3a9aB9gL8"
+    },
+    {
+      "id": "ecDq181c2KE",
+      "author": "Carrot Planet",
+      "label": "Carrot Empire Automation",
+      "scope": "Developer short",
+      "time": "00:20",
+      "url": "https://www.youtube.com/watch?v=ecDq181c2KE"
+    }
+  ]
+}

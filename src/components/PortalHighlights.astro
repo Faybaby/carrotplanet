@@ -1,0 +1,128 @@
+---
+import AnswerRow from "./AnswerRow.astro";
+import Icon from "./Icon.astro";
+import { featuredAnswers, shortDate, type Answer } from "../lib/portal";
+import { checkedOn, reviews, threads, videos, updates } from "../lib/community.json";
+import { siteConfig } from "../lib/config";
+import "../styles/portal.css";
+
+interface Props { answers: Answer[] }
+const { answers } = Astro.props;
+const steps = [
+  ["shrine", "Make your first sale", "Pick carrots near the station and spend your earnings at the Bunny terminal.", "beginner-bunny-terminal"],
+  ["vehicles", "Connect a conveyor", "Build outside the station pad and route the belt into a station socket.", "conveyor-splitters"],
+  ["bots", "Put Bunnybots to work", "Place a dock and check which sectors its work area covers.", "bunnybots-dock-zone"],
+];
+const sizes = [{ name: "Small", limit: 4 }, { name: "Medium", limit: 8 }, { name: "Big", limit: 16 }];
+const planetPost = updates.find(item => item.version === "1.3")!;
+---
+<div class="portal portal-home mx-auto max-w-6xl px-4 sm:px-6">
+  <div class="portal-pair">
+    <section id="starter" class="portal-panel">
+      <h2><Icon name="beginner" />Your first harvest</h2>
+      <ol class="start-list">
+        {steps.map(([image, name, tip, slug], i) => (
+          <li>
+            <a href={`/guides/carrot-planet-${slug}/`}>
+              <div><img src={`/images/guides/${image}.webp`} alt="" width="512" height="288" loading="lazy" decoding="async" /><b>{i + 1}</b></div>
+              <div><h3>{name}</h3><p>{tip}</p></div><Icon name="arrow" />
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+    <section id="planner" class="portal-panel planet-planner">
+      <h2><Icon name="coop" />Co-op planet planner</h2>
+      <p>Choose your group size to find the smallest planet that fits everyone.</p>
+      <div data-planner hidden>
+        <label for="crew-size">Players including the host <output for="crew-size">4</output></label>
+        <input type="range" id="crew-size" min="1" max="16" step="1" value="4" />
+        <p class="planet-result" role="status">Smallest fit <strong data-planet>Small</strong></p>
+      </div>
+      <ul>
+        {sizes.map(size => <li data-limit={size.limit}><strong>{size.name}</strong>Up to {size.limit}</li>)}
+      </ul>
+      <div class="source-line"><a href="/guides/carrot-planet-coop-host/">Hosting guide →</a><a href={planetPost.url}>Steam update 1.3</a></div>
+    </section>
+  </div>
+  <div class="portal-pair faq-news">
+    <section id="quick-faq">
+      <div class="p-heading">
+        <h2><Icon name="book" />Quick answers</h2>
+        <a class="p-link" href="/faq/">All {answers.length} FAQs →</a>
+      </div>
+      <div class="quick-list">
+        {featuredAnswers(answers).map(answer => <AnswerRow answer={answer} />)}
+      </div>
+    </section>
+    <section id="updates">
+      <div class="p-heading">
+        <h2><Icon name="release" />Game updates</h2>
+        <a class="p-link" href={siteConfig.authoritativeOutbound}>Steam news</a>
+      </div>
+      <ol class="patch-list">
+        {updates.map(post => (
+          <li><a href={post.url}>
+            <b>v{post.version}</b>
+            <div><time datetime={post.date}>{shortDate(post.date)}</time><h3>{post.label}</h3><p>{post.summary}</p></div>
+          </a></li>
+        ))}
+      </ol>
+    </section>
+  </div>
+  <section id="videos">
+    <div class="p-heading"><h2><Icon name="play" />Watch the game</h2><span>On YouTube</span></div>
+    <div class="portal-trio">
+      {videos.map(v => (
+        <a class="clip" href={v.url} aria-label={`${v.label} by ${v.author} on YouTube, ${v.time}`}>
+          <div><img src={`/images/watch/${v.id}.webp`} alt="" width="448" height="252" loading="lazy" decoding="async" />
+            <Icon name="play" /><b>{v.time}</b>
+          </div>
+          <h3>{v.label}</h3><p>{v.author} · {v.scope}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+  <section id="community">
+    <div class="p-heading"><h2><Icon name="coop" />Player reviews</h2><a class="p-link" href="https://steamcommunity.com/app/5520870/reviews/">All Steam reviews</a></div>
+    <p>Three selected reviews, summarized in our own words. Each link opens the original Steam review.</p>
+    <div class="portal-trio">
+      {reviews.map(r => (
+        <article class="review-card">
+          <div><strong>{r.author}</strong><time datetime={r.date}>{shortDate(r.date)}</time></div>
+          <h3 class:list={[r.verdict === "Recommended" ? "yes" : "no"]}>{r.verdict}</h3>
+          <p>{r.summary}</p>
+          <a class="p-link" href={r.url} aria-label={`Read ${r.author}’s original review on Steam`}>Read original</a>
+        </article>
+      ))}
+    </div>
+    <div class="discussion-links">
+      <h3>Community discussions</h3>
+      {threads.map(thread => <a href={thread.url}>{thread.label}</a>)}
+    </div>
+  </section>
+  <section id="sources" class="source-note">
+    <h2>Sources &amp; versions</h2>
+    <p>We use <a href={siteConfig.authoritativeOutbound}>developer patch notes</a> for release changes. Demo guides describe earlier builds. Check each guide’s version before relying on prices or unlocks. Reviews and <a href="https://steamcommunity.com/app/5520870/discussions/">forum posts</a> describe individual experiences.</p>
+    <p>Community and video links checked <time datetime={checkedOn}>{shortDate(checkedOn)}</time>. <a href="/contact/">Report a correction →</a></p>
+  </section>
+</div>
+<script>
+  const planner = document.querySelector<HTMLElement>("[data-planner]");
+  if (planner) {
+    const slider = planner.querySelector<HTMLInputElement>("input")!;
+    const players = planner.querySelector("output")!;
+    const result = planner.querySelector<HTMLElement>("[data-planet]")!;
+    const choices = [...document.querySelectorAll<HTMLElement>("#planner [data-limit]")];
+    const plan = () => {
+      const size = choices.find(item => Number(item.dataset.limit) >= slider.valueAsNumber)!;
+      for (const item of choices) item.classList.toggle("fits", item === size);
+      players.value = slider.value;
+      result.textContent = size.querySelector("strong")!.textContent;
+    };
+    plan();
+    planner.hidden = false;
+    slider.addEventListener("input", plan);
+    window.addEventListener("pageshow", plan);
+  }
+</script>

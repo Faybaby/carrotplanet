@@ -152,7 +152,7 @@ function checkSchema(page, nodes, main, lang, title, modified, ids) {
   const types = graph.map(n => n['@type']);
   const required = page === '/' ? ['WebSite','Organization','ItemList','VideoGame'] :
     posts.has(page) ? ['Article','WebPage','BreadcrumbList'] :
-    page.startsWith('/category/') ? ['CollectionPage','ItemList'] :
+    (page === '/library/' || page.startsWith('/category/')) ? ['CollectionPage','ItemList'] :
     excluded.has(page) ? [] : ['WebPage'];
   if (page===checklist) required.push('WebApplication');
   for (const t of required) if (!types.includes(t)) issue('schema', page, 'missing-node', t);

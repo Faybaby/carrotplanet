@@ -49,6 +49,7 @@ export interface SiteConfig {
   gameName: string;
   steamAppId: string;
   steamUrl: string;
+  authoritativeOutbound?: string;
   developer: string;
   publisher: string;
   accentColor: string;
@@ -77,6 +78,7 @@ export interface SiteConfig {
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
 export const siteConfig = loadSiteConfig(root) as SiteConfig;
+export const hasPortal = siteConfig.isMixed && siteConfig.domain === "carrotplanetguide.com";
 export const siteUrl = `https://${siteConfig.domain}`;
 export const pathPrefix = siteConfig.pathPrefix || "";
 

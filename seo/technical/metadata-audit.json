@@ -64,6 +64,16 @@
       "socialImage": "https://carrotplanetguide.com/images/hero.png"
     },
     {
+      "page": "/faq/",
+      "title": "Carrot Planet FAQ | Answers by Topic",
+      "description": "Search Carrot Planet questions about saves, multiplayer limits, upgrades, farming, controls and automation. Check the version and open each source guide.",
+      "h1": [
+        "Carrot Planet FAQ"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
       "page": "/guides/carrot-planet-beginner-bunny-terminal/",
       "title": "Carrot Planet Beginner Guide: Bunny Terminal & Early Tips",
       "description": "Pick carrots near the station, buy Bunny terminal upgrades, then build machines and conveyor belts.",
@@ -184,6 +194,16 @@
       "socialImage": "https://carrotplanetguide.com/images/hero-keyart.jpg"
     },
     {
+      "page": "/library/",
+      "title": "Carrot Planet Guide Library | All Guides & Tools",
+      "description": "Find Carrot Planet routes for your next task, from the first Bunny Terminal upgrade to belts, giant carrots, planting, co-op hosting and troubleshooting.",
+      "h1": [
+        "Carrot Planet Guide Library"
+      ],
+      "modified": null,
+      "socialImage": "https://carrotplanetguide.com/images/hero.png"
+    },
+    {
       "page": "/privacy/",
       "title": "Privacy Policy | Carrot Planet Guide",
       "description": "Privacy policy for Carrot Planet Guide: cookies, server logs, client-side search, and third-party advertising.",
@@ -280,7 +300,7 @@
   ],
   "status": "pass",
   "summary": {
-    "pages": 26,
+    "pages": 28,
     "errors": 0,
     "warnings": 0
   }

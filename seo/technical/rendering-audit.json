@@ -46,6 +46,13 @@
       "scripts": 4
     },
     {
+      "page": "/faq/",
+      "mainTextLength": 16168,
+      "mainTextSHA256": "81f8547016e950b74aeece8e0472ea381969cea7444470f2ae385be15669c07f",
+      "ledgerRows": 0,
+      "scripts": 5
+    },
+    {
       "page": "/guides/carrot-planet-beginner-bunny-terminal/",
       "mainTextLength": 7619,
       "mainTextSHA256": "2c0b32aa7d923dcacc4d6873905f2faf1e484a0399ecf81a4e84f54e1db0295d",
@@ -124,8 +131,15 @@
     },
     {
       "page": "/",
-      "mainTextLength": 3804,
-      "mainTextSHA256": "4333582aa122dff8130c0447e66e2451cab6231f5621df2791f8b37f4e296487",
+      "mainTextLength": 7630,
+      "mainTextSHA256": "24a76007974b91c646bd5d80379c976d0eb00c3e9410e826497507a853c8cced",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/library/",
+      "mainTextLength": 3583,
+      "mainTextSHA256": "b4a4080a1ab8668aedd91cb6e0b352d4e6907d54ca0545f4a3be872249df9339",
       "ledgerRows": 0,
       "scripts": 5
     },
@@ -189,7 +203,7 @@
   "note": "Raw SSG HTML only. Browser rendering, interaction and performance require separate tests.",
   "status": "pass",
   "summary": {
-    "pages": 26,
+    "pages": 28,
     "errors": 0,
     "warnings": 0
   }
