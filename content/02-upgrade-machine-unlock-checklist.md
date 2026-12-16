@@ -15,14 +15,14 @@ description: "Use this checklist for verified Suction Power costs, Dock Zone sha
 quickAnswer: "Buy tool upgrades at the **Bunny terminal**, then place **machines**, **conveyor belts**, **Splitters**, and **Bunnybot** docks outside the station pad. The published numbers on this page are the **Suction Power** price chain, the **Dock Zone** shape sequence, and the **Carrot rockets** gate at **5%** sectors mastered."
 game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
-featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/30d30952d0652d8b367fede3bd625882a235ec95/ss_30d30952d0652d8b367fede3bd625882a235ec95.1920x1080.jpg?t=1796733392"
+featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/af07f66dac3c5dd1d1a99e0f50a099068334b4f9/ss_af07f66dac3c5dd1d1a99e0f50a099068334b4f9.1920x1080.jpg?t=1796733392"
 ---
 
 Use the interactive checklist above to follow along. Tick what you already own, then buy or build in a clean order so you do not stall a line on a missing upgrade.
 
 For live checkboxes and progress math, [Try our interactive tool](/tools/upgrade-machine-unlock-checklist/#tool).
 
-![Carrot Planet Steam screenshot suited to upgrade and machine planning](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/30d30952d0652d8b367fede3bd625882a235ec95/ss_30d30952d0652d8b367fede3bd625882a235ec95.1920x1080.jpg?t=1796733392)
+![In-game Steam screenshot of a vacuum collecting carrots in the field](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/d6dc569df984c8b7861e9681db168f32f480ee0f/ss_d6dc569df984c8b7861e9681db168f32f480ee0f.1920x1080.jpg?t=1796733392)
 
 ## Getting Started
 
@@ -66,6 +66,8 @@ Drop **Splitters** where one belt must feed two directions. After Demo Update 2.
 
 Place a **Bunnybot** dock, then grow its work area with **Dock Zone**: **3×3 square** → **5×5 round** → **5×5 square** → **7×7 round**. Put the dock on the sectors you want harvested before expanding.
 
+![In-game Steam screenshot of wheeled harvest robots working beside a conveyor belt](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/af07f66dac3c5dd1d1a99e0f50a099068334b4f9/ss_af07f66dac3c5dd1d1a99e0f50a099068334b4f9.1920x1080.jpg?t=1796733392)
+
 [IMAGE_TODO: YouTube时间戳 05:00 - dKN3H1Feek0 机器与田地自动化，需人工核对画面]
 
 ### Step 5: Unlock Carrot rockets at 5% mastery
@@ -79,8 +81,6 @@ In the full game, you can harvest without a robot. See [five ways to harvest gia
 After Demo Update 2.3, **Rabbitor** pulls **giant carrots** by default. **Bunnybots** need **Giant Grip** for the same job, and that cost is still unpublished—check the card before buying.
 
 [IMAGE_TODO: YouTube时间戳 00:00 - ecDq181c2KE 官方短片 Carrot Empire Automation]
-
-![Steam screenshot useful for conveyor and machine layout reference](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/3e21027fca404b2abfe87aaec3df23ef88156611/ss_3e21027fca404b2abfe87aaec3df23ef88156611.1920x1080.jpg?t=1796733392)
 
 ## Tips & Common Mistakes
 

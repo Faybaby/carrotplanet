@@ -1392,7 +1392,7 @@ html[data-theme="light"] .icon-sun { display: none; }
   z-index: -1;
   background: linear-gradient(90deg, var(--key-bg) 2%, rgb(10 18 49 / .9) 24%, rgb(9 17 45 / .63) 43%, transparent 69%);
 }
-[data-theme="light"] .hero-night-art, [data-theme="dark"] .hero-day-art { display: none; }
+[data-theme="light"] .night-scene, [data-theme="dark"] .hero-day-art { display: none; }
 [data-theme="light"] .hero-keyart {
   --key-bg: #fff0cb;
   --key-text: #172041;
@@ -1516,7 +1516,7 @@ html[data-theme="light"] .icon-sun { display: none; }
   .hero-keyart { --art-height: min(58vw, 22rem, 520px); }
   .hero-keyart-bg { width: 100%; height: var(--art-height); mask-image: none; }
   [data-theme="light"] .hero-day-art { width: 104%; right: -2%; }
-  .hero-keyart .hero-night-art { width: 104%; max-width: none; }
+  .hero-keyart .night-scene { width: 104%; max-width: none; }
   .hero-keyart .hero-keyart-scrim, [data-theme="light"] .hero-keyart .hero-keyart-scrim {
     background: linear-gradient(transparent 69%, var(--key-bg) 100%);
     height: calc(var(--art-height) + 1px);
@@ -1901,24 +1901,101 @@ html[data-theme="light"] .icon-sun { display: none; }
   .guide-card:is(:hover, :focus-within) > img { transform: scale(1.018); }
   .guide-card:active { transform: translateY(1px); }
   .header-search:focus-within { animation: arrive .16s ease-out; }
-  [data-theme="dark"] .hero-keyart-scrim::before {
-    content: "";
+}
+
+/* Use the same right/top cover geometry for the local sprite stage and still. */
+.sky-status { display: flex; align-items: center; gap: .55rem; }
+.sky-toggle { display: none; }
+.night-scene { container-type: size; overflow: hidden; }
+.hero-night-art { width: 100%; height: 100%; object-fit: cover; object-position: right top; }
+.sky-cast, .sky-lanes { position: absolute; pointer-events: none; }
+.sky-cast {
+  top: 0;
+  right: 0;
+  width: max(100%,177.530864cqh);
+  aspect-ratio: 1438/810;
+}
+.sky-cast canvas { position: absolute; height: auto; }
+.sky-lanes { inset: 0 25% 37% 46%; overflow: hidden; }
+.sky-cast, .sky-lanes { display: none; }
+@container landing (width <= max(720px, 45rem)) {
+  .sky-lanes { inset: 0 31% 35% 2%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-theme=dark] :is(.sky-cast,.sky-lanes) { display: block; }
+  [data-theme=dark] .sky-toggle:not([hidden]) {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    margin-block: -4px;
+    border: 1px solid #ffffff36;
+    border-radius: 50%;
+    background: #10213dcc;
+    transition: color .2s, scale .2s;
+  }
+  .sky-toggle::before { content: ""; width: 9px; height: 11px; border-inline: 3px solid; }
+  .sky-toggle[data-still]::before { border: 6px solid transparent; border-left: 9px solid; width: 0; height: 0; margin-left: 8px; }
+  .sky-toggle:is(:hover,:focus-visible) { color: var(--key-accent); scale: 1.06; }
+  .sky-toggle:active { scale: .94; }
+  .meteor {
     position: absolute;
-    left: 60%;
-    top: 7%;
-    width: 7rem;
+    left: 48%;
+    top: 29%;
+    width: 34%;
     height: 2px;
-    rotate: -32deg;
     opacity: 0;
     border-radius: var(--radius-pill);
-    background: linear-gradient(90deg, white, transparent);
-    animation: shooting-star 1.1s .35s ease-out;
+    rotate: -35deg;
+    transform-origin: left;
+    background: linear-gradient(90deg,#fff,#bbebff9c 28%,transparent);
+    filter: drop-shadow(0 0 3px #a7deff);
+    animation: shooting-star 8.1s .1s linear infinite both;
+  }
+  .meteor::before {
+    content: "";
+    position: absolute;
+    inset: -1px auto auto -1px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 0 5px 1px #c9edff;
+  }
+  .meteor:nth-child(2) {
+    top: 49%; left: 55%; width: 29%; rotate: -29deg;
+    animation-delay: 2.65s;
+  }
+  .meteor:nth-child(3) {
+    top: 38%; left: 39%; width: 24%; rotate: -40deg;
+    animation-delay: 5.55s;
   }
   @keyframes shooting-star {
-    from { transform: translateX(80%) scaleX(.2); }
-    25% { opacity: .95; }
-    to { transform: translateX(-145%); }
+    0% { transform: translateX(88%) scaleX(.08); animation-timing-function: ease-in; }
+    5% { opacity: .98; transform: translateX(10%) scaleX(1); }
+    10% { opacity: .85; transform: translateX(-66%) scaleX(.92); }
+    16%,100% { opacity: 0; transform: translateX(-138%) scaleX(.54); }
   }
+  .satellite { animation: little-orbit 9.8s ease-in-out infinite alternate; }
+  @keyframes little-orbit {
+    from { transform: translate(-35px,22px); }
+    to { transform: translate(52px,-38px); }
+  }
+  .mothership { animation: hover-ship 6.8s ease-in-out -1s infinite; }
+  @keyframes hover-ship { 50% { transform: translate(1%,-3.4%); } }
+  .pilot,.pilot-suit { --cycle: 3.85s; --phase: -.25s; }
+  .bunnybot,.bot-suit { --cycle: 4.65s; --phase: -2.1s; }
+  .pilot,.bunnybot,.pilot-suit,.bot-suit {
+    transform-origin: 50% 99%;
+    animation: breathe var(--cycle) ease-in-out var(--phase) infinite;
+  }
+  .pilot { --lift: -3.5%; --tilt: 1.4deg; }
+  .bunnybot { --lift: -2.85%; --tilt: -1.15deg; }
+  @keyframes breathe { 46% { transform: translateY(var(--lift)) rotate(var(--tilt)); } }
+  .bot-suit,.pilot-suit { animation-name: inhale; }
+  @keyframes inhale { 46% { transform: scale(1.01,1.052); } }
+  .hero-keyart[data-paused] :is(.meteor,.satellite,canvas,.orbit > path) { animation-play-state: paused; }
 }
 
 /* Native disclosures keep a stationary hit area while the label and control respond. */

@@ -93,7 +93,7 @@ const PREVIEWS: Record<string, string> = {
   "giant-carrots-orders": "giant",
   "planting-mode": "harvest",
   "slot-machine-shrines": "slots",
-  "upgrade-machine-unlock-checklist": "terminal",
+  "upgrade-machine-unlock-checklist": "bots",
   "voice-chat": "sunset",
   "release-date": "rockets",
 };

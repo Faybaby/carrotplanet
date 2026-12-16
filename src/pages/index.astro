@@ -44,37 +44,46 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
   {siteConfig.isMixed ? (
     <>
       <section class="hero-keyart text-[var(--text-main)]">
-        <img
-          class="hero-keyart-bg hero-night-art"
-          src={`${import.meta.env.BASE_URL}images/hero-keyart.jpg`}
-          width="1438"
-          height="810"
-          alt=""
-          fetchpriority="high"
-          loading="eager"
-          decoding="async"
-        />
+        <div class="hero-keyart-bg night-scene" aria-hidden="true">
+          <img
+            class="hero-night-art"
+            src={`${import.meta.env.BASE_URL}images/hero-keyart.jpg`}
+            width="1438"
+            height="810"
+            alt=""
+            fetchpriority="high"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
         <div class="hero-keyart-bg hero-day-art" aria-hidden="true"></div>
-        <div class="hero-keyart-scrim" aria-hidden="true"></div>
+        <div class="hero-keyart-scrim" aria-hidden="true">
+          <div class="sky-lanes">
+            <i class="meteor"></i><i class="meteor"></i><i class="meteor"></i>
+          </div>
+        </div>
         <svg class="orbit" viewBox="0 0 500 310" fill="none" aria-hidden="true">
           <path d="M5 301C189 282 338 140 240 137C177 135 198 231 363 110Q430 61 475 20" stroke="currentColor" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" opacity=".53"/>
-          <g transform="translate(356 115) rotate(-32)">
+          <g class="satellite"><g transform="translate(356 115) rotate(-32)">
             <circle r="22" fill="currentColor"/>
             <path d="M-20 -7C-46 -6 -54 8 0 8S46 -6 20 -7" stroke="var(--key-bg)" stroke-width="6"/>
             <path d="M-20 -7C-46 -6 -54 8 0 8S46 -6 20 -7" stroke="var(--key-text)" stroke-width="2.6"/>
             <path d="M-12 -8Q-10 -13 0 -15" stroke="var(--key-bg)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
-          </g>
+          </g></g>
           <path fill="var(--key-text)" d="M174 42Q174 59 187 60Q174 61 174 78Q173 62 161 60Q173 59 174 42M396 201Q397 211 404 212Q397 213 396 223Q395 213 388 212Q395 211 396 201"/>
           <circle cx="224" cy="32" r="3" fill="currentColor"/><circle cx="454" cy="162" r="2.5" fill="currentColor"/>
         </svg>
         <div class="hero-keyart-copy mx-auto flex max-w-6xl items-center px-4 py-12 sm:px-6 sm:py-16">
           <div class="max-w-xl">
-            {statusLabel && (
-              <p class="version-capsule">
-                <span class="version-dot" aria-hidden="true"></span>
-                <span>{statusLabel}</span>
-              </p>
-            )}
+            <div class="sky-status">
+              {statusLabel && (
+                <p class="version-capsule">
+                  <span class="version-dot" aria-hidden="true"></span>
+                  <span>{statusLabel}</span>
+                </p>
+              )}
+              <button class="sky-toggle" type="button" aria-label="Pause sky animation" hidden></button>
+            </div>
             <h1 class="hero-display mt-3">
               <span class="hero-display-line">Carrot Planet</span>
               <span class="hero-display-line hero-display-accent">Field Guide</span>
@@ -207,6 +216,10 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
 
 <script>
   import { reveal } from "../scripts/motion";
+  import { initSky } from "../scripts/sky";
+
+  const night = document.querySelector<HTMLElement>(".night-scene");
+  if (night) initSky(night);
 
   const filters = document.querySelector<HTMLElement>(".guide-filters");
   if (filters) {
