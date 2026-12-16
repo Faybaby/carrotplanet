@@ -5,8 +5,8 @@
   "pages": [
     {
       "page": "/404.html",
-      "mainTextLength": 809,
-      "mainTextSHA256": "7ce870a6093bc44e40cf992160530cbe2d25e7dd975b6389e1ae23da6bc58a43",
+      "mainTextLength": 791,
+      "mainTextSHA256": "8983b9aeabcfaabaf99a15a50eefc48827907e33117b08a1a338f29ba51aca20",
       "ledgerRows": 0,
       "scripts": 4
     },
@@ -19,22 +19,22 @@
     },
     {
       "page": "/category/guides/",
-      "mainTextLength": 2570,
-      "mainTextSHA256": "0cf0edf58461c4131803208c2cbe6750dd3ffa38afd5dc75737bc5cd22baa8e2",
+      "mainTextLength": 2504,
+      "mainTextSHA256": "28f42fe2a0d2e7e452b1127c9a2d494360c7044a3b68cae4f095f64a8245eb0c",
       "ledgerRows": 0,
       "scripts": 5
     },
     {
       "page": "/category/settings/",
-      "mainTextLength": 865,
-      "mainTextSHA256": "3410e60bb5b3797e4b7aad5bd5c2c1f040814a270661df352a740af926a9a558",
+      "mainTextLength": 847,
+      "mainTextSHA256": "19423633f460a78eb0512c72bf8d0e4378d70cc28401f699a49703978e1b8f1e",
       "ledgerRows": 0,
       "scripts": 5
     },
     {
       "page": "/category/tools/",
-      "mainTextLength": 411,
-      "mainTextSHA256": "f59affb19e38b8f3f775368dd0c5c4177348580cc6c18fecc4fe5f7c8c8f22f7",
+      "mainTextLength": 405,
+      "mainTextSHA256": "3f7c3357e8558db84de29ed3e1cb8133a08e2e00d5300acc1d9f10b76d187402",
       "ledgerRows": 0,
       "scripts": 5
     },
@@ -47,99 +47,99 @@
     },
     {
       "page": "/faq/",
-      "mainTextLength": 16168,
-      "mainTextSHA256": "81f8547016e950b74aeece8e0472ea381969cea7444470f2ae385be15669c07f",
-      "ledgerRows": 0,
-      "scripts": 6
-    },
-    {
-      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
-      "mainTextLength": 7619,
-      "mainTextSHA256": "2c0b32aa7d923dcacc4d6873905f2faf1e484a0399ecf81a4e84f54e1db0295d",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
-      "mainTextLength": 6364,
-      "mainTextSHA256": "777c36c11140f1c69e53e4d6264e0c313e0820d91fbdd495b9f13ff1b4d16825",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-conveyor-splitters/",
-      "mainTextLength": 7637,
-      "mainTextSHA256": "1114e49cd08d32a54297cbc557085f084ba99cd0643d4e2e86e64e575ea04e52",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-coop-host/",
-      "mainTextLength": 6010,
-      "mainTextSHA256": "fdf154b0cce52a88e48b9236a2f5a20c1ad8b7f619eceed6c154b88685b94c44",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-demo-vs-full-game/",
-      "mainTextLength": 4286,
-      "mainTextSHA256": "4d8f386c39c9bfab1412654243b45eb0ece3bfc9ff44ed33a46d211e9d0510bf",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
-      "mainTextLength": 5732,
-      "mainTextSHA256": "0d766468361e39be61669ad90558da0c8b684a743ea451297d7cb34a532d93ac",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-giant-carrots-orders/",
-      "mainTextLength": 6588,
-      "mainTextSHA256": "73b8d17b31991cad621975dcff8387f286e22d7f7d460eaca1ce2c29546c8ef3",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-planting-mode/",
-      "mainTextLength": 7514,
-      "mainTextSHA256": "5ef0132b47c2f01cce89472e6c6082454e867693f259192794a1f39ce67b3c26",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-release-date/",
-      "mainTextLength": 2683,
-      "mainTextSHA256": "84d8b8455a3b4cce26bc2e554007433bb27c49ee21188cf423d252d9a06146de",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-slot-machine-shrines/",
-      "mainTextLength": 5716,
-      "mainTextSHA256": "7471157a9cc3650276fda178c393c86882907baaa2607c4b48a8dea9abb1a5a0",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/guides/carrot-planet-vehicles-villagers-coop/",
-      "mainTextLength": 6936,
-      "mainTextSHA256": "3858694912d2be5c37072f409e5f4248ed52b14a7a1d9f6c76c3056f04d6b900",
-      "ledgerRows": 0,
-      "scripts": 5
-    },
-    {
-      "page": "/",
-      "mainTextLength": 7535,
-      "mainTextSHA256": "be1291644ad2786d15cf51b491a6807f4cd0b185451ef165f192a168d3831685",
+      "mainTextLength": 16046,
+      "mainTextSHA256": "48b85ce2b8a7a37bfe3e3a690f2277ff36439414db7a744402fa456264d054fe",
       "ledgerRows": 0,
       "scripts": 7
     },
     {
+      "page": "/guides/carrot-planet-beginner-bunny-terminal/",
+      "mainTextLength": 7595,
+      "mainTextSHA256": "39146d87503818d743442159962a2480a2a52870919c9163f3d84fb134015974",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-bunnybots-dock-zone/",
+      "mainTextLength": 6340,
+      "mainTextSHA256": "5acd89aa85ad6876c347b629f533ae6f3d3106b2d9c0346589fb102ab352dcac",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-conveyor-splitters/",
+      "mainTextLength": 7613,
+      "mainTextSHA256": "ee11fa180759adf42af6203ddf62b8e49abd3b8fe7785a0bdbab1effa561168a",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-coop-host/",
+      "mainTextLength": 5986,
+      "mainTextSHA256": "f03bc5889d6585354bfe18d3337cbd6bfa6bf58a4be655459721545465fadd02",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-demo-vs-full-game/",
+      "mainTextLength": 4262,
+      "mainTextSHA256": "5628b569698928532b66c88ef4b45b2b585b89c4787ed5babee4a3e707f06e7a",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
+      "mainTextLength": 5708,
+      "mainTextSHA256": "9a62442e0f1997690051e4c77cda94a309edef900d0d011a5ca74dd403653e61",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-giant-carrots-orders/",
+      "mainTextLength": 6564,
+      "mainTextSHA256": "f23b2188ff62ca8a3cb9b19b5f8ebbda0155fa311a848155a0e6cf957b95020d",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-planting-mode/",
+      "mainTextLength": 7490,
+      "mainTextSHA256": "94f2b449a3c14554255903885d604b7ea3d8992ab9e78b1996f44f8e25430210",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-release-date/",
+      "mainTextLength": 2659,
+      "mainTextSHA256": "ada8d4123e16f56626e6b0b572245cb1664de1669dfab9bfde45b5c56311e9a7",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-slot-machine-shrines/",
+      "mainTextLength": 5692,
+      "mainTextSHA256": "cce063c3d8339a8688861c5b2ed9d2859785a622d5834303d36f0758f6fd1716",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/guides/carrot-planet-vehicles-villagers-coop/",
+      "mainTextLength": 6912,
+      "mainTextSHA256": "7b361dd6bae60872c5a502a520ad8fe6ea582eb9eb6fcb9e32509a62ee3a6043",
+      "ledgerRows": 0,
+      "scripts": 6
+    },
+    {
+      "page": "/",
+      "mainTextLength": 7462,
+      "mainTextSHA256": "61c4151d0c5d29d08e558da1dae51a2770a8a6c630a60e7443a1d547f4af2f27",
+      "ledgerRows": 0,
+      "scripts": 8
+    },
+    {
       "page": "/library/",
-      "mainTextLength": 3583,
-      "mainTextSHA256": "b4a4080a1ab8668aedd91cb6e0b352d4e6907d54ca0545f4a3be872249df9339",
+      "mainTextLength": 3581,
+      "mainTextSHA256": "826ebcbd5f94ace77e9641baa8d692580623d756b7ac475735014d1e27cc5062",
       "ledgerRows": 0,
       "scripts": 6
     },
@@ -152,8 +152,8 @@
     },
     {
       "page": "/read/",
-      "mainTextLength": 59746,
-      "mainTextSHA256": "8ec68f0c8cfb87d8411c46923059a9111bb78b096ee419ee604536c0aaaf854a",
+      "mainTextLength": 60325,
+      "mainTextSHA256": "4beec160cea65b6ad8ab82a319008e49e84da037d59a6914eeefb59b5300f7aa",
       "ledgerRows": 0,
       "scripts": 5
     },
@@ -166,24 +166,24 @@
     },
     {
       "page": "/settings/carrot-planet-build-messages/",
-      "mainTextLength": 5710,
-      "mainTextSHA256": "f04cf1eef6e94a7d3fe50404b21b79a411e59837231347752ff115cbfbf92f2d",
+      "mainTextLength": 5686,
+      "mainTextSHA256": "b2ca0be4af689f2a052a4d7bb53a0259148c82c1138089d50b809a94f44d80c1",
       "ledgerRows": 0,
-      "scripts": 5
+      "scripts": 6
     },
     {
       "page": "/settings/carrot-planet-controller-camera/",
-      "mainTextLength": 4498,
-      "mainTextSHA256": "10a1ad31eefb0c07a5e1c11b069689c06795176bd72e513f3c8564199e1570de",
+      "mainTextLength": 4474,
+      "mainTextSHA256": "1dae6060a47b3a6d5f42d8fb9b5fb2f5313e0ae646f08a1318e69c8f7a80618e",
       "ledgerRows": 0,
-      "scripts": 5
+      "scripts": 6
     },
     {
       "page": "/settings/carrot-planet-voice-chat/",
-      "mainTextLength": 6280,
-      "mainTextSHA256": "72c7f7b52e9c5ce3ca1b94a06e978bb568d5a4a7943e90e66c16aa6253d3a3f2",
+      "mainTextLength": 6256,
+      "mainTextSHA256": "c2fa8a276b9a6cec4fe0a4b6a2b1aa228cbe0e75bfc7d533bfebff3f556849a7",
       "ledgerRows": 0,
-      "scripts": 5
+      "scripts": 6
     },
     {
       "page": "/terms/",
@@ -194,10 +194,10 @@
     },
     {
       "page": "/tools/upgrade-machine-unlock-checklist/",
-      "mainTextLength": 10651,
-      "mainTextSHA256": "4601e3f03323be1ab9169c82bf1816a6d90cb0cce4e4da1400b20a2a285d2b00",
+      "mainTextLength": 11285,
+      "mainTextSHA256": "6c60257642e80c345df395f20c3844d4df1f7fe8eeb24b1530466791898810e6",
       "ledgerRows": 7,
-      "scripts": 6
+      "scripts": 7
     }
   ],
   "note": "Raw SSG HTML only. Browser rendering, interaction and performance require separate tests.",

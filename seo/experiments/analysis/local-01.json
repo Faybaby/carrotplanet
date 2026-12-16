@@ -4,8 +4,8 @@
   "results": {
     "ai-queries": {
       "n": 15,
-      "plain": 9,
-      "context": 10,
+      "plain": 8,
+      "context": 9,
       "wins": 2,
       "losses": 1,
       "trials": [
@@ -30,14 +30,14 @@
         {
           "query": "Can a villager take an empty seat in my vehicle?",
           "target": "carrot-planet-vehicles-villagers-coop",
-          "plain": "carrot-planet-vehicles-villagers-coop",
-          "context": "carrot-planet-vehicles-villagers-coop"
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
         },
         {
           "query": "Can I harvest a giant carrot with a vacuum?",
           "target": "carrot-planet-giant-carrots-orders",
-          "plain": "carrot-planet-giant-carrots-orders",
-          "context": "carrot-planet-giant-carrots-orders"
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
         },
         {
           "query": "How do I route different items on the same belt?",
@@ -66,8 +66,8 @@
         {
           "query": "Can I count the slot machine spins?",
           "target": "carrot-planet-slot-machine-shrines",
-          "plain": "checklist-cards",
-          "context": "checklist-cards"
+          "plain": "carrot-planet-slot-machine-shrines",
+          "context": "carrot-planet-slot-machine-shrines"
         },
         {
           "query": "Does turning off explosive carrots change the rest of the party?",
@@ -103,9 +103,9 @@
     },
     "holdout-queries": {
       "n": 15,
-      "plain": 9,
+      "plain": 8,
       "context": 10,
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
       "trials": [
         {
@@ -117,8 +117,8 @@
         {
           "query": "Which machine unlocks have published numbers in this upgrade guide?",
           "target": "upgrade-machine-unlock-checklist",
-          "plain": "checklist-cards",
-          "context": "checklist-cards"
+          "plain": "carrot-planet-slot-machine-shrines",
+          "context": "upgrade-machine-unlock-checklist"
         },
         {
           "query": "How do I enter planting on an AZERTY keyboard?",
@@ -129,8 +129,8 @@
         {
           "query": "Do free teleports use the paid teleport cooldown?",
           "target": "carrot-planet-vehicles-villagers-coop",
-          "plain": "carrot-planet-vehicles-villagers-coop",
-          "context": "carrot-planet-vehicles-villagers-coop"
+          "plain": "checklist-cards",
+          "context": "checklist-cards"
         },
         {
           "query": "What do I use for a Push Raker mothership order?",
@@ -165,14 +165,14 @@
         {
           "query": "What does the three carrot spin reward do?",
           "target": "carrot-planet-slot-machine-shrines",
-          "plain": "checklist-cards",
-          "context": "checklist-cards"
+          "plain": "carrot-planet-demo-vs-full-game",
+          "context": "carrot-planet-explosive-carrots-safe-harvest"
         },
         {
           "query": "How does Safe Harvest affect the carrots that explode?",
           "target": "carrot-planet-explosive-carrots-safe-harvest",
           "plain": "checklist-cards",
-          "context": "carrot-planet-vehicles-villagers-coop"
+          "context": "checklist-cards"
         },
         {
           "query": "What is the difference between TPS View and voice controls?",
