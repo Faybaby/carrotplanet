@@ -45,13 +45,13 @@ const unit = library ? "guides" : "questions";
         <p class="p-kicker">{total} {unit} · {groups.length} topics</p>
         <h1>{title}</h1>
         <p>{library ? "Choose a task or look up a game mechanic. Each guide lists the version it covers." : "Find a direct answer, then open the relevant guide. Demo details may differ from the full game."}</p>
-        <a class="p-link" href={library ? "/faq/" : "/library/"}>{library ? "Browse all questions" : "Explore the guide library"} →</a>
+        <a class="p-link" href={library ? "/faq/" : "/library/"}>{library ? "Browse all questions" : "Explore the guide library"}</a>
       </div>
       <img src={library ? "/images/guides/sunset.webp" : "/images/guides/builder.webp"} alt="" loading="lazy" decoding="async" width="512" height="288" />
     </header>
     <div class="directory-tools" hidden data-hub-tools>
       <label><Icon name="search" />
-        <input type="search" aria-label={library ? "Filter guides" : "Search questions and answers"} data-hub-search placeholder={library ? "Find a guide or mechanic" : "Search questions and answers"} autocomplete="off" />
+        <input type="search" aria-label={library ? "Filter guides" : "Search questions and answers"} data-hub-search enterkeyhint="go" placeholder={library ? "Find a guide" : "Search all FAQs"} autocomplete="off" />
       </label>
       <span data-hub-count role="status">{total} {unit}</span>
       <button data-hub-reset type="button">Clear</button>
@@ -92,21 +92,46 @@ const unit = library ? "guides" : "questions";
   const groups = Array.from(document.querySelectorAll<HTMLElement>("[data-hub-group]")).map(section => ({
     section,
     link: document.querySelector<HTMLAnchorElement>('.directory-topics a[href="#' + section.id + '"]')!,
-    rows: Array.from(section.querySelectorAll<HTMLElement>("[data-hub-item]")).map(row =>
-      ({row, haystack: normalize(section.querySelector("h2")!.textContent + " " + row.textContent)})),
+    rows: Array.from(section.querySelectorAll<HTMLElement>("[data-hub-item]")).map(row => {
+      const title = row.querySelector<HTMLElement>("summary span, h3 a")!;
+      const text = [section.querySelector("h2"), ...row.querySelectorAll("summary, p, a, small, .answer-links span")];
+      return { row, title, label: title.textContent!, haystack: normalize(text.map(el => el?.textContent).join(" ")) };
+    }),
   }));
   const noun = document.querySelector(".answer-row") ? "question" : "guide";
   function normalize(value: string) {
     return value.toLowerCase().replace(/\bco[ -]op\b/g, "coop").replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   }
+  for (const {section} of groups) {
+    const back = document.createElement("button");
+    back.type = "button";
+    back.textContent = "↑ Search";
+    section.querySelector("h2")!.append(back);
+    back.onclick = () => {
+      input.focus({ preventScroll: true });
+      input.select();
+      input.scrollIntoView({block:"center"});
+    };
+  }
+
   function filter() {
     const words = normalize(input.value).split(" ").filter(Boolean);
+    const query = input.value.trim().toLowerCase();
     let total = 0;
     for (const {section, link, rows} of groups) {
       let matches = 0;
-      for (const {row, haystack} of rows) {
+      for (const {row, title, label, haystack} of rows) {
         row.hidden = !words.every(w => haystack.includes(w));
-        if (!row.hidden) matches++;
+        if (row.hidden) continue;
+        matches++;
+        const at = query ? label.toLowerCase().indexOf(query) : -1;
+        if (at !== -1) {
+          const mark = document.createElement("mark");
+          mark.textContent = label.slice(at, at + query.length);
+          title.replaceChildren(label.slice(0, at), mark, label.slice(at + query.length));
+        } else if (title.firstElementChild) {
+          title.textContent = label;
+        }
       }
       link.querySelector("span")!.textContent = String(matches);
       section.hidden = link.hidden = !matches;
@@ -125,13 +150,42 @@ const unit = library ? "guides" : "questions";
     target.scrollIntoView({ block: "start", behavior: "instant" });
   }
   input.addEventListener("input", filter);
+  // Keep the active topic in sync when reading or jumping between sections.
+  let active: HTMLAnchorElement | undefined;
+  function trackTopic() {
+    const top = document.querySelector(".site-header")!.getBoundingClientRect().bottom + 48;
+    const visible = groups.filter(group => !group.section.hidden);
+    const current = (visible.findLast(group => group.section.getBoundingClientRect().top <= top) ?? visible[0])?.link;
+    if (current === active) return;
+    active?.removeAttribute("aria-current");
+    active = current;
+    active?.setAttribute("aria-current", "location");
+  }
+  let frame = 0;
+  function queueTopic() {
+    if (!frame) frame = requestAnimationFrame(() => { frame = 0; trackTopic(); });
+  }
+  window.addEventListener("scroll", queueTopic, {passive: true});
+  window.addEventListener("resize", queueTopic);
+  document.addEventListener("toggle", queueTopic, true);
+  input.addEventListener("input", trackTopic);
   function resetFilter() {
     input.value = "";
     filter();
+    trackTopic();
     input.focus({ preventScroll: true });
   }
   input.addEventListener("keydown", event => {
-    if (event.key === "Escape" && input.value && !event.isComposing) {
+    if (event.isComposing) return;
+    if (event.key === "Enter" && input.value.trim()) {
+      event.preventDefault();
+      const first = document.querySelector<HTMLElement>("[data-hub-item]:not([hidden])");
+      if (!first) return;
+      if (first instanceof HTMLDetailsElement) first.open = true;
+      first.querySelector<HTMLElement>("summary, h3 a")!.focus({ preventScroll: true });
+      first.scrollIntoView({block:"start"});
+    }
+    if (event.key === "Escape" && input.value) {
       event.preventDefault();
       resetFilter();
     }
@@ -140,5 +194,6 @@ const unit = library ? "guides" : "questions";
   document.querySelector<HTMLElement>("[data-hub-tools]")!.hidden = false;
   window.addEventListener("hashchange", followHash);
   filter();
+  trackTopic();
   document.fonts.ready.then(followHash);
 </script>

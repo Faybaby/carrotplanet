@@ -913,14 +913,9 @@ html:not([data-theme="light"]) .unlock-card-badge {
   overflow: hidden;
 }
 .hub-sources > summary {
-  list-style: none;
-  cursor: pointer;
   padding: 0.9rem 1rem;
   font-size: 0.92rem;
   font-weight: 700;
-}
-.hub-sources > summary::-webkit-details-marker {
-  display: none;
 }
 .hub-sources[open] > summary {
   border-bottom: 1px solid var(--border-subtle);
@@ -1858,7 +1853,7 @@ html[data-theme="light"] .icon-sun { display: none; }
     animation: arrive .18s ease-out;
   }
   .header-bar nav > a::before, .section-menu summary::after { transition: transform .2s ease; }
-  .guide-filters button, .theme-chip { transition: scale .16s, background-color .2s, color .2s; }
+  .guide-filters button, .theme-chip, .section-menu a { transition: scale .16s, background-color .2s, color .2s, border-color .2s; }
   :is(.guide-filters button, .theme-chip):active { scale: .95; }
   .hero-actions .btn, .guide-filters button { position: relative; }
   .press-ink {
@@ -1922,5 +1917,86 @@ html[data-theme="light"] .icon-sun { display: none; }
     from { transform: translateX(80%) scaleX(.2); }
     25% { opacity: .95; }
     to { transform: translateX(-145%); }
+  }
+}
+
+/* Native disclosures keep a stationary hit area while the label and control respond. */
+.disclosure > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+  isolation: isolate;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 600;
+  scroll-margin-top: var(--anchor-gap);
+  border-radius: var(--radius-md);
+}
+.disclosure summary::-webkit-details-marker { display: none; }
+.disclosure summary::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: .24rem 0;
+  border-radius: inherit;
+  background: linear-gradient(100deg, color-mix(in srgb, var(--accent-primary) 15%, transparent), color-mix(in srgb, var(--accent-primary) 5%, transparent));
+  box-shadow: inset 3px 0 var(--accent-primary);
+  opacity: var(--engaged,0);
+}
+.disclosure summary::after {
+  content: "";
+  flex: none;
+  width: 1.95rem;
+  height: 1.95rem;
+  margin-right: .45rem;
+  border-radius: 50%;
+  color: var(--symbol, var(--accent-primary));
+  --stroke: linear-gradient(currentColor, currentColor);
+  background: var(--stroke) center / 14px 2px no-repeat, var(--stroke) center / 2px 14px no-repeat;
+  background-color: var(--disc, color-mix(in srgb, currentColor 10%, transparent));
+}
+.disclosure[open] summary::after {
+  background-size: 14px 2px, 2px 0;
+  rotate: 180deg;
+}
+.disclosure[open] summary, .disclosure summary:is(:focus-visible,:active) {
+  --engaged: 1;
+  --symbol: var(--on-accent);
+  --disc: var(--accent-primary);
+  color: var(--accent-primary);
+}
+@media (hover: hover) {
+  .disclosure summary:hover {
+    --engaged: 1;
+    --symbol: var(--on-accent);
+    --disc: var(--accent-primary);
+    color: var(--accent-primary);
+  }
+}
+.disclosure summary > span { padding-inline-start: .55rem; }
+.hub-sources summary::before { inset-inline: .4rem; }
+.disclosure summary:active::before { background: color-mix(in srgb,var(--accent-primary) 24%,transparent); }
+@media (prefers-reduced-motion: no-preference) {
+  .disclosure summary { transition: color .18s; }
+  .disclosure summary::before {
+    transform-origin: left;
+    scale: calc(.87 + var(--engaged,0) * .13) 1;
+    transition: opacity .19s, scale .28s cubic-bezier(.2,.8,.2,1);
+  }
+  .disclosure summary > span {
+    translate: calc(var(--engaged,0) * .42rem) 0;
+    transition: translate .26s cubic-bezier(.2,.85,.25,1);
+  }
+  .disclosure summary::after {
+    transition: rotate .34s cubic-bezier(.24,1.5,.5,1), scale .22s, background-size .23s, background-color .2s, color .2s, box-shadow .25s;
+    scale: calc(1 + var(--engaged,0) * .08);
+  }
+  .disclosure:not([open]) summary::after { rotate: calc(var(--engaged,0) * 90deg); }
+  .disclosure summary:active::after { scale: .82; transition-duration: .08s; }
+  @media (hover: hover) {
+    .disclosure summary:hover::after { box-shadow: 0 0 0 4px color-mix(in srgb,var(--accent-primary) 14%,transparent); }
+    .guide-filters button[aria-pressed=false]:hover:not(:active), .theme-chip:hover:not(:active), [data-shelf-controls] button:enabled:hover:not(:active) { scale: 1.06; }
   }
 }

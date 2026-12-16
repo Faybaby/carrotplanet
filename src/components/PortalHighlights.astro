@@ -49,7 +49,7 @@ const planetPost = updates.find(item => item.version === "1.3")!;
     <section id="quick-faq">
       <div class="p-heading">
         <h2><Icon name="book" />Quick answers</h2>
-        <a class="p-link" href="/faq/">All {answers.length} FAQs →</a>
+        <a class="p-link" href="/faq/">All {answers.length} FAQs</a>
       </div>
       <div class="quick-list">
         {featuredAnswers(answers).map(answer => <AnswerRow answer={answer} />)}

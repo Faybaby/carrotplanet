@@ -360,8 +360,8 @@ const cardItems = categories.flatMap((cat) =>
   )}
 
   {!embed && (
-  <details class="card hub-sources">
-    <summary>Verified Demo Data &amp; Patch Sources</summary>
+  <details class="card hub-sources disclosure">
+    <summary><span>Verified Demo Data &amp; Patch Sources</span></summary>
     <div class="ledger-frame mt-3">
       <div class="overflow-x-auto">
         <table class="min-w-full text-left text-sm">
@@ -660,18 +660,6 @@ const cardItems = categories.flatMap((cat) =>
   .hub-tool .hub-tab-count { min-width: 1.1rem; background: #0002; border-radius: var(--radius-pill); }
   .hub-tool .lookup-pill { flex: 1; padding-inline: .25rem; }
   .hub-tool .checklist-reset { min-width: 7.5rem; }
-  .hub-sources > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
-  .hub-sources > summary::after {
-    content: "";
-    width: .55rem;
-    height: .55rem;
-    border: solid var(--accent-primary);
-    border-width: 0 2px 2px 0;
-    rotate: 45deg;
-    flex: none;
-    transition: rotate .2s;
-  }
-  .hub-sources[open] > summary::after { rotate: 225deg; }
   .hub-sources > summary:focus-visible { outline-offset: -4px; }
 
   .hub-left { container-type: inline-size; }

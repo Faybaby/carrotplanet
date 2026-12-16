@@ -233,6 +233,16 @@ async function interactions(page, origin, checks) {
   }
   await action('#quick-faq summary');
   assert.ok(await page.locator('#quick-faq details[open] a').isVisible());
+  const featured=page.locator('#quick-faq details[open]');
+  const answerId=await featured.getAttribute('id');
+  await page.evaluate(() => {
+    Object.defineProperty(navigator,'clipboard',{value:{writeText:async url=>{window.copied=url;}}});
+  });
+  await featured.locator('button').click();
+  assert.equal(await page.evaluate(()=>window.copied),origin+'/faq/#'+answerId);
+  await featured.locator('button').press('Escape');
+  assert.equal(await page.locator('#quick-faq details[open]').count(),0);
+  assert.equal(await page.locator('#quick-faq summary:focus').count(),1);
   checks.push('all 16 crew sizes and featured answer disclosure');
   await action('main a[href="/library/"]');
   for (const path of ['/library/','/faq/']) {
@@ -242,6 +252,16 @@ async function interactions(page, origin, checks) {
     const count=await rows.count();
     await input.fill('bunnybot');
     assert.ok(await rows.count()>0 && await rows.count()<count);
+    await input.press('Enter');
+    const destination=path==='/library/'?'h3 a:focus':'summary:focus';
+    assert.ok(await rows.first().locator(destination).isVisible());
+    if (path==='/faq/') {
+      assert.ok(await rows.first().evaluate(el=>el.open));
+      await page.keyboard.press('Escape');
+      assert.ok(!await rows.first().evaluate(el=>el.open));
+    }
+    await action('[data-hub-group]:visible h2 button');
+    assert.ok(await input.evaluate(el=>el===document.activeElement));
     await input.fill('no-match-test-91235');
     assert.equal(await rows.count(),0);
     assert.ok(await page.locator('[data-hub-empty]').isVisible());
