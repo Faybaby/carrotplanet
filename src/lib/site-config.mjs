@@ -231,6 +231,13 @@ export function themeTokensCss(config) {
     quickAnswerBg: "#F2E2DE",
     quickAnswerBorder: "#C2410C",
   };
+  if (config.domain === "carrotplanetguide.com") {
+    Object.assign(light, {
+      canvas: "#FFF9ED", text: "#172041", muted: "#535D72",
+      primaryAccent: "#AA4008", borderAccent: "#AA4008", borderSubtle: "#DED9CE",
+      header: "rgb(255 252 244 / 0.97)", quickAnswerBg: "#FFF0D5",
+    });
+  }
   const block = (prefix, tokens, extras = {}) => `${prefix}{
 --bg-canvas:${tokens.canvas};
 --bg-surface:${tokens.surface};

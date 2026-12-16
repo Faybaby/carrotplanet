@@ -23,6 +23,7 @@
     "build:carrot": "node scripts/use-profile.mjs carrot-planet-mixed && npm run build && node scripts/copy-audit.mjs BUILD_AUDIT.carrot-planet-mixed.md"
   },
   "dependencies": {
+    "@fontsource-variable/fredoka": "5.3.1",
     "@fontsource/inter": "^5.2.8",
     "astro": "^5.16.6",
     "github-slugger": "^2.0.0",

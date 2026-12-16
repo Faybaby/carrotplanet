@@ -27,3 +27,10 @@ for (const file of walk(dist)) {
   if (next !== html) fs.writeFileSync(file, next);
 }
 console.log(`ensure-img-dims: patched ${patched} <img> tag(s)`);
+
+// Preserve the existing build workflow of the other demo profiles.
+const config = JSON.parse(fs.readFileSync(new URL('../site.config.json', import.meta.url)));
+if (config.domain === 'carrotplanetguide.com' && config.siteMode === 'mixed') {
+  const { verifyImages } = await import('./measure-carrot-images.mjs');
+  console.log('Carrot image metadata', await verifyImages({ write: true }));
+}

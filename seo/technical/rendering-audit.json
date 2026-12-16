@@ -8,7 +8,7 @@
       "mainTextLength": 809,
       "mainTextSHA256": "7ce870a6093bc44e40cf992160530cbe2d25e7dd975b6389e1ae23da6bc58a43",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 3
     },
     {
       "page": "/about/",
@@ -124,8 +124,8 @@
     },
     {
       "page": "/",
-      "mainTextLength": 3741,
-      "mainTextSHA256": "824250945554b2390fbd1b0d3bde431a6fdbd67dc2f94369b176d695fc0f097e",
+      "mainTextLength": 3804,
+      "mainTextSHA256": "4333582aa122dff8130c0447e66e2451cab6231f5621df2791f8b37f4e296487",
       "ledgerRows": 0,
       "scripts": 5
     },
@@ -148,7 +148,7 @@
       "mainTextLength": 139,
       "mainTextSHA256": "22f32aafbb973e0df1866c85d61c893b6a55f3adb669bf18c8d26a712b16e9ec",
       "ledgerRows": 0,
-      "scripts": 5
+      "scripts": 4
     },
     {
       "page": "/settings/carrot-planet-build-messages/",

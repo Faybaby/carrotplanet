@@ -68,7 +68,7 @@ const jsonLd = pageSchema({
             </p>
             {guide.data.slug.includes("upgrade-machine-unlock-checklist") && (
               <div class="article-tool reading-checklist-tool">
-                <MixedTool embed />
+                <MixedTool embed idPrefix={`article-${num}-`} />
               </div>
             )}
             <div class="prose prose-theme" set:html={bodyHtml} />
@@ -93,25 +93,7 @@ const jsonLd = pageSchema({
       var articles = Array.prototype.slice.call(document.querySelectorAll("[data-article]"));
       if (!articles.length) return;
 
-      // IDs are already prefixed in static HTML. Skip any id that already has the article prefix.
-      articles.forEach(function (section) {
-        var prefix = "article-" + section.getAttribute("data-article") + "-";
-        section.querySelectorAll("[id]").forEach(function (el) {
-          if (el === section) return;
-          var oldId = el.id;
-          if (!oldId || oldId.indexOf(prefix) === 0) return;
-          el.id = prefix + oldId;
-        });
-        section.querySelectorAll('a[href^="#"]').forEach(function (link) {
-          var href = link.getAttribute("href") || "";
-          var id = href.slice(1);
-          if (!id || id.indexOf("article-") === 0) return;
-          if (section.querySelector("#" + CSS.escape(prefix + id))) {
-            link.setAttribute("href", "#" + prefix + id);
-          }
-        });
-      });
-
+      // Markdown and the embedded checklist share a stable prefix at build time.
       var navLinks = Array.prototype.slice.call(document.querySelectorAll("[data-read-nav]"));
       if ("IntersectionObserver" in window) {
         var active = null;

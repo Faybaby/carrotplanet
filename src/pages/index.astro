@@ -1,19 +1,25 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AdSlot from "../components/AdSlot.astro";
+import Icon from "../components/Icon.astro";
 import GuideCard from "../components/GuideCard.astro";
 import { homepageStatusLabel } from "../lib/release";
 import ToolHome from "../components/ToolHome.astro";
 import SearchBox from "../components/SearchBox.astro";
 import { siteConfig, sitePath } from "../lib/config";
 import { categoriesWithGuides, guidePath, publishedGuides } from "../lib/guides";
-import { cardTitle } from "../lib/card-topics";
+import { cardEyebrow, cardTitle, type CardTopic } from "../lib/card-topics";
 import { websiteSchema } from "../lib/schema";
 
 const statusLabel = homepageStatusLabel();
 const isTool = siteConfig.isTool;
 const guides = isTool ? [] : await publishedGuides();
 const categories = categoriesWithGuides(guides);
+const topics: Record<CardTopic, string> = {
+  beginner: "Beginner", automation: "Automation", coop: "Co-op", checklist: "Upgrades",
+  settings: "Settings", events: "Events", release: "Release",
+};
+const available = new Set<string>(guides.map(guide => cardEyebrow(guide).topic));
 const beginnerGuide = guides.find((guide) => guide.data.category === "beginner") ?? guides[0];
 const description =
   siteConfig.isMixed
@@ -49,19 +55,7 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           loading="eager"
           decoding="async"
         />
-        <picture class="hero-day-picture">
-          <source media="(max-width: 720px)" srcset={`${import.meta.env.BASE_URL}images/hero-day-mobile.jpg`} width="1550" height="861" />
-          <img
-            class="hero-keyart-bg hero-day-art"
-            src={`${import.meta.env.BASE_URL}images/hero-day-mobile.jpg`}
-            width="1550"
-            height="861"
-            alt=""
-            fetchpriority="high"
-            loading="eager"
-            decoding="async"
-          />
-        </picture>
+        <div class="hero-keyart-bg hero-day-art" aria-hidden="true"></div>
         <div class="hero-keyart-scrim" aria-hidden="true"></div>
         <div class="hero-keyart-copy mx-auto flex max-w-6xl items-center px-4 py-12 sm:px-6 sm:py-16">
           <div class="max-w-xl">
@@ -78,14 +72,34 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
             <p class="hero-deck mt-4 max-w-md text-lg leading-relaxed">
               Co-op automation guides, Bunnybot layouts, and a progression checklist.
             </p>
-            <div class="mt-6 flex flex-wrap gap-3">
-              <a class="btn" href="#guides">Browse guides</a>
-              <a class="btn btn-secondary checklist-home-link" href={sitePath("/tools/upgrade-machine-unlock-checklist/#tool")}>Open the checklist<span class="checklist-home-badge" data-home-checklist-badge hidden></span></a>
+            <div class="hero-actions">
+              <a class="btn" href="#guides">Browse guides <Icon name="arrow" /></a>
+              <a class="btn btn-secondary checklist-home-link" href={sitePath("/tools/upgrade-machine-unlock-checklist/#tool")}><Icon name="checklist" />Open the checklist<span class="checklist-home-badge" data-home-checklist-badge hidden></span></a>
             </div>
           </div>
         </div>
       </section>
-      <div class="intro-scallop" aria-hidden="true"></div>
+      <section id="guides" class="guides-anchor mx-auto max-w-6xl px-4 sm:px-6" aria-labelledby="guides-heading">
+        <div class="guide-toolbar">
+          <h2 id="guides-heading"><Icon name="grid" />Guides</h2>
+          <div class="guide-filters" role="group" aria-label="Filter guides by topic" hidden>
+            <button type="button" data-guide-filter="all" aria-pressed="true">All</button>
+            {Object.entries(topics).filter(([id]) => available.has(id)).map(([id, label]) => (
+              <button type="button" data-guide-filter={id} aria-pressed="false">{label}</button>
+            ))}
+          </div>
+          <span class="sr-only" role="status" data-guide-count></span>
+        </div>
+        <div class="guide-grid">
+          {guides.map((guide, index) => (
+            <>
+              <GuideCard guide={guide} preview />
+              {index === 2 && <AdSlot variant="homepage" label="home-after-row1" />}
+            </>
+          ))}
+        </div>
+        <AdSlot variant="homepage" label="home-before-footer" />
+      </section>
       <section class="game-intro" aria-labelledby="game-intro-heading">
         <div class="mx-auto max-w-6xl px-4 sm:px-6">
           <div class="game-intro-grid">
@@ -102,23 +116,6 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           </div>
         </div>
       </section>
-      <div class="mx-auto max-w-6xl px-4 pt-5 pb-10 sm:px-6">
-        <section id="guides" class="guides-anchor" aria-labelledby="guides-heading">
-          <h2 id="guides-heading" class="text-2xl font-semibold tracking-tight">Guides</h2>
-          <div class="mt-6 grid gap-4 md:grid-cols-3">
-            {guides.slice(0, 3).map((guide) => <GuideCard guide={guide} />)}
-          </div>
-          <AdSlot variant="homepage" label="home-after-row1" />
-          {
-            guides.length > 3 && (
-              <div class="mt-4 grid gap-4 md:grid-cols-3">
-                {guides.slice(3).map((guide) => <GuideCard guide={guide} />)}
-              </div>
-            )
-          }
-          <AdSlot variant="homepage" label="home-before-footer" />
-        </section>
-      </div>
     </>
   ) : (
     <>
@@ -188,19 +185,40 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
     </>
   )}
 
-<script is:inline>
-  (() => {
-    const badge = document.querySelector("[data-home-checklist-badge]");
+<script>
+  const filters = document.querySelector<HTMLElement>(".guide-filters");
+  if (filters) {
+    const cards = document.querySelectorAll<HTMLElement>("#guides .guide-card");
+    const buttons = filters.querySelectorAll<HTMLButtonElement>("[data-guide-filter]");
+    const count = document.querySelector<HTMLElement>("[data-guide-count]");
+    for (const button of buttons) {
+      button.addEventListener("click", () => {
+        const topic = button.dataset.guideFilter;
+        for (const choice of buttons) choice.setAttribute("aria-pressed", String(choice === button));
+        let shown = 0;
+        for (const card of cards) {
+          card.hidden = topic !== "all" && card.dataset.topic !== topic;
+          if (!card.hidden) shown++;
+        }
+        if (count) count.textContent = shown === 1 ? "1 guide" : shown + " guides";
+      });
+    }
+    filters.hidden = false;
+  }
+
+  function updateBadge() {
+    const badge = document.querySelector<HTMLElement>("[data-home-checklist-badge]");
     if (!badge) return;
     try {
       const saved = JSON.parse(localStorage.getItem("carrot-planet-mixed-checklist-v1") || "null");
       const checked = Array.isArray(saved && saved.checked) ? saved.checked.length : 0;
-      if (checked > 0) {
-        badge.hidden = false;
-        badge.textContent = `${checked}/24`;
-      }
+      badge.hidden = checked === 0;
+      badge.textContent = checked > 0 ? `${checked}/24` : "";
     } catch (_) {}
-  })();
+  }
+  updateBadge();
+  window.addEventListener("pageshow", updateBadge);
+  window.addEventListener("storage", updateBadge);
 </script>
 
 </BaseLayout>

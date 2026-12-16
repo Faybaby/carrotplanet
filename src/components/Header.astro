@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 import SearchBox from "./SearchBox.astro";
 import { categoriesWithGuides, guideArticleNumber, guidePath, guidesInContentOrder, type Guide } from "../lib/guides";
 import { siteConfig, sitePath } from "../lib/config";
@@ -46,7 +47,7 @@ const readingHref = currentGuide
 
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:px-6 lg:flex-row lg:items-center">
+  <div class="header-bar mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:px-6 lg:flex-row lg:items-center">
     <div class="flex items-center justify-between gap-4">
       <a href={home} class="flex items-center gap-2 font-semibold text-[var(--text-main)] no-underline">
         <span class="brand-mark grid h-8 w-8 place-items-center text-sm font-bold" aria-hidden="true">
@@ -66,12 +67,12 @@ const readingHref = currentGuide
         ) : (
           <>
             {siteConfig.isMixed && (
-              <a class="font-medium no-underline" href={sitePath("/tools/upgrade-machine-unlock-checklist/#tool")}>
+              <a class="font-medium no-underline" aria-current={pathname.includes("/upgrade-machine-unlock-checklist/") ? "page" : undefined} href={sitePath("/tools/upgrade-machine-unlock-checklist/#tool")}>
                 Checklist
               </a>
             )}
             {categories.map(({ category }) => (
-              <a class="font-medium no-underline" href={sitePath(`/category/${category.slug}/`)}>
+              <a class="font-medium no-underline" aria-current={pathname === sitePath(`/category/${category.slug}/`) ? "page" : undefined} href={sitePath(`/category/${category.slug}/`)}>
                 {category.name}
               </a>
             ))}
@@ -82,12 +83,12 @@ const readingHref = currentGuide
         <a class="font-medium no-underline" href={siteConfig.steamUrl} rel="noopener noreferrer">Steam</a>
       )}
     </nav>
-    <div class="flex items-center gap-2 lg:ml-auto lg:w-auto">
-      <a class="theme-chip" href={readingHref}>Reading mode</a>
+    <div class="header-actions flex items-center gap-2 lg:ml-auto lg:w-auto">
+      <a class="theme-chip" href={readingHref} title="Reading mode"><Icon name="book" /><span>Reading mode</span></a>
       <button type="button" class="theme-chip" data-theme-toggle aria-label="Toggle day and night theme">
-        Day / Night
+        <Icon name="sun" /><Icon name="moon" /><span data-theme-label>Day / Night</span>
       </button>
-      <div class="lg:w-72">
+      <div class="header-search lg:w-72">
         <SearchBox />
       </div>
     </div>

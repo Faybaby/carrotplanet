@@ -4,8 +4,9 @@ import mixedData from "../../profiles/carrot-planet-mixed/data.json";
 
 interface Props {
   embed?: boolean;
+  idPrefix?: string;
 }
-const { embed = false } = Astro.props as Props;
+const { embed = false, idPrefix = "" } = Astro.props as Props;
 
 const checklist = mixedData.checklist;
 const formulas = mixedData.formulas;
@@ -164,24 +165,24 @@ const cardItems = categories.flatMap((cat) =>
 );
 ---
 
-<section id="tool" class="scroll-mt-24 hub-tool" aria-labelledby="tool-heading" data-mixed-hub>
+<section id={idPrefix + "tool"} class="scroll-mt-24 hub-tool" aria-labelledby={idPrefix + "tool-heading"} data-mixed-hub>
   {!embed && (
   <header class="hub-hero">
     <p class="hub-eyebrow">PROGRESSION PLANNER</p>
-    <h1 id="tool-heading" class="hub-title">Carrot Planet Upgrades &amp; Machine Unlock Guide</h1>
+    <h1 id={idPrefix + "tool-heading"} class="hub-title">Carrot Planet Upgrades &amp; Machine Unlock Guide</h1>
     <p class="hub-subtitle">
       Track your route from hand-picking carrots to Bunnybot fleets, check verified Suction Power prices, and preview every Dock Zone footprint.
     </p>
   </header>
   )}
-  {embed && <h2 id="tool-heading" class="sr-only">Upgrade and Machine Unlock Checklist</h2>}
+  {embed && <h2 id={idPrefix + "tool-heading"} class="sr-only">Upgrade and Machine Unlock Checklist</h2>}
 
   <div class="hub-dashboard" data-mixed-checklist>
     <section class="hub-left card" aria-label="Unlock checklist">
       <div class="hub-toolbar">
         <div class="hub-progress-block">
           <div class="hub-progress-meta">
-            <p class="hub-progress-label" id="checklist-progress-label" data-progress-label>
+            <p class="hub-progress-label" id={idPrefix + "checklist-progress-label"} data-progress-label>
               0 / {checklist.length} Unlocked · 0%
             </p>
           </div>
@@ -189,7 +190,7 @@ const cardItems = categories.flatMap((cat) =>
             <div
               class="checklist-progress-track hub-progress-track"
               role="progressbar"
-              aria-labelledby="checklist-progress-label"
+              aria-labelledby={idPrefix + "checklist-progress-label"}
               aria-valuemin="0"
               aria-valuemax={checklist.length}
               aria-valuenow="0"
@@ -202,10 +203,10 @@ const cardItems = categories.flatMap((cat) =>
                 <path d="M9 11C5.5 7.5 3 7.5 1.5 9.5C3.5 11.2 6.2 11.5 9 11Z" fill="#4ade80"></path>
                 <path d="M9 11C5.5 14.5 3 14.5 1.5 12.5C3.5 10.8 6.2 10.5 9 11Z" fill="#22c55e"></path>
                 <path d="M9.5 11C6 9.5 4 6 5.5 4.5C7.5 5.5 8.8 8.2 9.5 11Z" fill="#16a34a"></path>
-                <path d="M9.5 6.2C13 5.4 22.5 7.6 29.2 10.1C30.3 10.5 30.3 11.5 29.2 11.9C22.5 14.4 13 16.6 9.5 15.8C7.6 15.3 7.6 6.7 9.5 6.2Z" fill="url(#hub-carrot-grad)"></path>
+                <path d="M9.5 6.2C13 5.4 22.5 7.6 29.2 10.1C30.3 10.5 30.3 11.5 29.2 11.9C22.5 14.4 13 16.6 9.5 15.8C7.6 15.3 7.6 6.7 9.5 6.2Z" fill={`url(#${idPrefix}hub-carrot-grad)`}></path>
                 <path d="M14 8.2V11.2M18.5 10.8V13.4M23 9.4V11.4" stroke="#c2410c" stroke-width="1.2" stroke-linecap="round" opacity="0.55"></path>
                 <defs>
-                  <linearGradient id="hub-carrot-grad" x1="8" y1="6" x2="30" y2="16" gradientUnits="userSpaceOnUse">
+                  <linearGradient id={idPrefix + "hub-carrot-grad"} x1="8" y1="6" x2="30" y2="16" gradientUnits="userSpaceOnUse">
                     <stop stop-color="#fb923c"></stop>
                     <stop offset="1" stop-color="#ea580c"></stop>
                   </linearGradient>
@@ -232,49 +233,63 @@ const cardItems = categories.flatMap((cat) =>
               type="button"
               class="hub-tab"
               role="tab"
+              id={`${idPrefix}upgrade-tab-${cat.id}`}
               data-category={cat.id}
+              aria-controls={idPrefix + "upgrade-panel"}
               aria-selected={cat.id === "automation" ? "true" : "false"}
+              tabindex={cat.id === "automation" ? 0 : -1}
             >
               {cat.label}
               <span class="hub-tab-count">{cat.ids.length}</span>
             </button>
           ))
         }
-        <button type="button" class="hub-tab" role="tab" data-category="all" aria-selected="false">
+        <button
+          type="button"
+          class="hub-tab"
+          role="tab"
+          id={idPrefix + "upgrade-tab-all"}
+          data-category="all"
+          aria-controls={idPrefix + "upgrade-panel"}
+          aria-selected="false"
+          tabindex="-1"
+        >
           All
           <span class="hub-tab-count">{checklist.length}</span>
         </button>
       </div>
 
-      <div class="hub-cards" data-cards-grid>
-        {
-          cardItems.map((item) => (
-            <button
-              type="button"
-              class="unlock-card"
-              role="checkbox"
-              data-check-row
-              data-item-card={item.id}
-              data-item={item.id}
-              data-card-category={item.category}
-              aria-checked="false"
-            >
-              <span class="unlock-check" aria-hidden="true">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
-                  <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </span>
-              <span class="unlock-card-title">{item.name}</span>
-              <span class="unlock-card-blurb">{item.blurb}</span>
-              {item.badge && <span class="unlock-card-badge">{item.badge}</span>}
-            </button>
-          ))
-        }
-      </div>
+      <div id={idPrefix + "upgrade-panel"} role="tabpanel" aria-labelledby={idPrefix + "upgrade-tab-automation"}>
+        <div class="hub-cards" data-cards-grid>
+          {
+            cardItems.map((item) => (
+              <button
+                type="button"
+                class="unlock-card"
+                role="checkbox"
+                data-check-row
+                data-item-card={item.id}
+                data-item={item.id}
+                data-card-category={item.category}
+                aria-checked="false"
+              >
+                <span class="unlock-check" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </span>
+                <span class="unlock-card-title">{item.name}</span>
+                <span class="unlock-card-blurb">{item.blurb}</span>
+                {item.badge && <span class="unlock-card-badge">{item.badge}</span>}
+              </button>
+            ))
+          }
+        </div>
 
-      <div class="hub-empty" data-empty-state hidden>
-        <p>No upgrades match this filter.</p>
-        <button type="button" class="btn" data-clear-filters>Show all in this category</button>
+        <div class="hub-empty" data-empty-state hidden>
+          <p>No upgrades match this filter.</p>
+          <button type="button" class="btn" data-clear-filters>Show all in this category</button>
+        </div>
       </div>
     </section>
 
@@ -384,6 +399,9 @@ const cardItems = categories.flatMap((cat) =>
     if (!hub || !root) return;
 
     const cards = [...root.querySelectorAll("[data-item-card]")];
+    const tabs = [...root.querySelectorAll("[role='tab'][data-category]")];
+    const panel = root.querySelector('[role="tabpanel"]');
+    const defaultTab = tabs.find((tab) => tab.getAttribute("aria-selected") === "true");
     const key = "carrot-planet-mixed-checklist-v1";
     const costs = formulas.suction_power_costs || [18200, 47320, 104000, 184000];
     const shapes = formulas.dock_zone_shapes || ["3x3 square", "5x5 round", "5x5 square", "7x7 round"];
@@ -397,7 +415,7 @@ const cardItems = categories.flatMap((cat) =>
     const suctionFill = hub.querySelector("[data-suction-fill]");
     const dockTiles = hub.querySelector("[data-dock-tiles]");
     let filter = "all";
-    let category = "automation";
+    let category = defaultTab.dataset.category;
     let suctionLevel = 0;
     let dockLevel = 0;
 
@@ -579,13 +597,34 @@ const cardItems = categories.flatMap((cat) =>
       });
     });
 
-    root.querySelectorAll("[role='tab'][data-category]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        category = btn.getAttribute("data-category") || "automation";
-        root.querySelectorAll("[role='tab'][data-category]").forEach((other) => {
-          other.setAttribute("aria-selected", other === btn ? "true" : "false");
-        });
+    function selectCategory(selected) {
+      category = selected.dataset.category;
+      panel.setAttribute("aria-labelledby", selected.id);
+      tabs.forEach((tab) => {
+        tab.setAttribute("aria-selected", String(tab === selected));
+        tab.tabIndex = tab === selected ? 0 : -1;
+      });
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => {
+        selectCategory(tab);
         applyFilter();
+      });
+      tab.addEventListener("keydown", (event) => {
+        if (event.altKey || event.ctrlKey || event.metaKey || event.isComposing) return;
+        let next;
+        switch (event.key) {
+          case "ArrowLeft": next = (index + tabs.length - 1) % tabs.length; break;
+          case "ArrowRight": next = (index + 1) % tabs.length; break;
+          case "Home": next = 0; break;
+          case "End": next = tabs.length - 1; break;
+          default: return;
+        }
+        event.preventDefault();
+        selectCategory(tabs[next]);
+        applyFilter();
+        tabs[next].focus();
       });
     });
 
@@ -613,15 +652,9 @@ const cardItems = categories.flatMap((cat) =>
     root.querySelector("[data-reset]")?.addEventListener("click", () => {
       setChecked([]);
       filter = "all";
-      category = "automation";
+      selectCategory(defaultTab);
       root.querySelectorAll("[data-filter]").forEach((btn) => {
         btn.setAttribute("aria-pressed", btn.getAttribute("data-filter") === "all" ? "true" : "false");
-      });
-      root.querySelectorAll("[role='tab'][data-category]").forEach((btn) => {
-        btn.setAttribute(
-          "aria-selected",
-          btn.getAttribute("data-category") === "automation" ? "true" : "false",
-        );
       });
       render();
     });

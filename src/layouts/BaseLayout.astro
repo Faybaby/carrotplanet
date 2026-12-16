@@ -51,7 +51,7 @@ const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && ad
 ---
 
 <!doctype html>
-<html lang="en" data-theme={defaultTheme} class:list={[isReading && "reading-mode"]}>
+<html lang="en" data-carrot={siteConfig.domain === "carrotplanetguide.com" || undefined} data-theme={defaultTheme} class:list={[isReading && "reading-mode"]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -150,11 +150,11 @@ const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && ad
           } catch (e) {}
           var meta = document.querySelector('meta[name="theme-color"]');
           if (meta) {
-            meta.setAttribute("content", theme === "light" ? "#F3F4F6" : "#14162E");
+            meta.setAttribute("content", getComputedStyle(document.documentElement).getPropertyValue("--bg-canvas").trim());
           }
           document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
             btn.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
-            btn.textContent = theme === "light" ? "Night" : "Day";
+            (btn.querySelector("[data-theme-label]") || btn).textContent = theme === "light" ? "Night" : "Day";
           });
         }
         applyTheme(currentTheme());

@@ -77,3 +77,28 @@ export function cardStamp(guide: Guide): string {
     : version.replace(/;\s*full game unreleased\s*$/i, "").trim();
   return shortVersion ? `Updated ${shortDate} · ${shortVersion}` : `Updated ${shortDate}`;
 }
+
+// Small local derivatives of screenshots already used by the guide collection.
+// The link title supplies the accessible name. New guides can ship without an image.
+const PREVIEWS: Record<string, string> = {
+  "beginner-bunny-terminal": "shrine",
+  "bunnybots-dock-zone": "bots",
+  "coop-host": "sunset",
+  "vehicles-villagers-coop": "vehicles",
+  "build-messages": "builder",
+  "controller-camera": "controls",
+  "conveyor-splitters": "bots",
+  "demo-vs-full-game": "claw",
+  "explosive-carrots-safe-harvest": "snow",
+  "giant-carrots-orders": "giant",
+  "planting-mode": "harvest",
+  "slot-machine-shrines": "slots",
+  "upgrade-machine-unlock-checklist": "terminal",
+  "voice-chat": "sunset",
+  "release-date": "rockets",
+};
+
+export function cardPreview(guide: Guide) {
+  const file = PREVIEWS[leafOf(guide).replace(/^carrot-planet-/, "")];
+  return file && `${import.meta.env.BASE_URL}images/guides/${file}.webp`;
+}

@@ -119,8 +119,42 @@ async function interactions(page, origin, checks) {
   const action = selector => page.locator(selector).first().click();
   const tool = '/tools/upgrade-machine-unlock-checklist/';
   await page.goto(origin + '/');
+  const clearHeader = async (selector) => {
+    const top = await page.locator(selector).evaluate(el => el.getBoundingClientRect().top);
+    const header = await page.locator('.site-header').evaluate(el => el.getBoundingClientRect().bottom);
+    assert(top >= header - 1 && top < header + 65, selector + ' behind header or off screen');
+  };
+  await action('main a[href="#guides"]');
+  await clearHeader('#guides-heading');
+  const all = page.locator('#guides .guide-card');
+  const topics = await all.evaluateAll(nodes => nodes.map(n => n.dataset.topic));
+  assert(topics.length && topics.every(Boolean));
+  for (const topic of new Set(topics)) {
+    const choice = page.locator('[data-guide-filter="' + topic + '"]');
+    await choice.click();
+    assert.equal(await choice.getAttribute('aria-pressed'), 'true');
+    const visible = await page.locator('#guides .guide-card:visible').evaluateAll(nodes => nodes.map(n => n.dataset.topic));
+    assert.deepEqual(visible, topics.filter(id => id === topic));
+  }
+  await action('[data-guide-filter="all"]');
+  assert.equal(await page.locator('#guides .guide-card:visible').count(), topics.length);
+  await action('[data-theme-toggle]');
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+  await action('[data-theme-toggle]');
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+  checks.push('guide anchor, topic filters, restore all and theme controls');
+
   await action('main a[href="' + tool + '#tool"]');
   await page.waitForURL(origin + tool + '#tool');
+  await clearHeader('#tool');
+  const tab = page.locator('[data-category="automation"]');
+  await tab.press('End');
+  assert.equal(await page.locator('[role=tab]:focus').getAttribute('data-category'), 'all');
+  await page.keyboard.press('Home');
+  await page.keyboard.press('ArrowRight');
+  assert.equal(await tab.getAttribute('aria-selected'), 'true');
+  assert.equal(await tab.getAttribute('tabindex'), '0');
+  checks.push('checklist anchor and category keyboard controls');
   const progress = () => page.locator('[data-progress-track]').getAttribute('aria-valuenow');
   const card = page.locator('[data-item-card="bunnybots"]');
   assert.equal(await progress(),'0');
@@ -148,6 +182,11 @@ async function interactions(page, origin, checks) {
   await page.waitForFunction(id => location.hash === '#' + id &&
     Math.abs(document.getElementById(id).getBoundingClientRect().top) < 180, article);
   assert.equal(await card.getAttribute('aria-checked'),'true');
+  const unresolved = await page.locator('[data-mixed-hub]').evaluate(hub =>
+    [hub, ...hub.querySelectorAll('[aria-controls],[aria-labelledby]')].flatMap(el =>
+      ['aria-controls', 'aria-labelledby'].flatMap(k => (el.getAttribute(k) || '').split(/\s+/))
+        .filter(id => id && !document.getElementById(id))));
+  assert.deepEqual(unresolved, []);
   await action('[data-reset]');
   await page.goto(origin + tool);
   assert.equal(await card.getAttribute('aria-checked'),'false');
@@ -156,6 +195,20 @@ async function interactions(page, origin, checks) {
 
   const leaf = 'carrot-planet-bunnybots-dock-zone';
   await page.goto(origin + '/search/');
+  await page.keyboard.press('/');
+  const header = page.locator('.site-header [data-search-input]');
+  assert.equal(await header.evaluate(el => el === document.activeElement), true);
+  await header.fill('no-match-for-this-text');
+  await page.locator('.site-header [data-search-panel] [aria-disabled=true]').waitFor();
+  await header.press('Escape');
+  assert.equal(await header.getAttribute('aria-expanded'), 'false');
+  await header.fill('carrot');
+  await page.locator('.site-header [data-search-panel] a').first().waitFor();
+  const previous = await header.getAttribute('aria-activedescendant');
+  await header.press('ArrowDown');
+  assert.notEqual(await header.getAttribute('aria-activedescendant'), previous);
+  await header.press('Escape');
+  checks.push('search shortcut, empty state, option focus and Escape');
   await page.locator('main [data-search-input]').last().fill('bunnybots');
   await action('main [data-search-panel] a[href*="' + leaf + '"]');
   await page.waitForURL(origin + '/guides/' + leaf + '/');

@@ -44,8 +44,8 @@ const jsonLd = collectionPageSchema({
     <p class="mt-3 max-w-3xl text-[var(--text-muted)]">
       {description} Each article is written for {siteConfig.gameName} version notes listed on the card.
     </p>
-    <div class="mt-8 grid gap-4 md:grid-cols-2">
-      {entry.guides.map((guide) => <GuideCard guide={guide} headingLevel="h2" />)}
+    <div class="mt-8 guide-grid">
+      {entry.guides.map((guide) => <GuideCard guide={guide} headingLevel="h2" preview={siteConfig.isMixed} />)}
     </div>
   </div>
 </BaseLayout>

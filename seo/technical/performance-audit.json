@@ -12,13 +12,13 @@
     }
   },
   "bytes": {
-    "home": 39802,
-    "homeGzip": 8256,
-    "largestPage": 154961,
-    "totalHtml": 996019,
-    "css": 74633,
+    "home": 35260,
+    "homeGzip": 8199,
+    "largestPage": 156204,
+    "totalHtml": 950784,
+    "css": 72647,
     "hero": 252299,
-    "executableJs": 174279
+    "executableJs": 149900
   },
   "scope": "Local bytes. homeGzip uses node:zlib, independent of CDN settings. JS counts repeated inline code across pages, excluding JSON-LD. Browser lab timings recorded separately.",
   "field": {
