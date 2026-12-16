@@ -78,17 +78,6 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           </div>
         </div>
       </section>
-      {hasPortal && (
-        <nav class="portal launch-links mx-auto max-w-6xl px-4 sm:px-6" aria-label="Explore Carrot Planet">
-          <a href="/library/"><Icon name="book" /><span>Guide library<small>{guides.length} guides &amp; tools</small></span><Icon name="arrow" /></a>
-          <a href="/faq/"><Icon name="question" /><span>FAQ<small>{answers.length} answers</small></span><Icon name="arrow" /></a>
-          <a href="#starter"><Icon name="beginner" />Start here</a>
-          <a href="#planner"><Icon name="coop" />Co-op planner</a>
-          <a href="#updates"><Icon name="release" />Updates</a>
-          <a href="#videos"><Icon name="play" />Videos</a>
-          <a href="#community"><Icon name="chat" />Reviews</a>
-        </nav>
-      )}
       <section id="guides" class="guides-anchor mx-auto max-w-6xl px-4 sm:px-6" aria-labelledby="guides-heading">
         <div class="guide-toolbar">
           <h2 id="guides-heading"><Icon name="grid" />Guides</h2>

@@ -13,9 +13,21 @@
   {
     "page": "/404.html",
     "target": "/",
-    "count": 2,
+    "count": 7,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
-      "CP Carrot Planet Guide"
+      "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews"
     ]
   },
   {
@@ -181,9 +193,21 @@
   {
     "page": "/about/",
     "target": "/",
-    "count": 2,
+    "count": 7,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
-      "CP Carrot Planet Guide"
+      "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews"
     ]
   },
   {
@@ -319,9 +343,21 @@
   {
     "page": "/category/guides/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -538,9 +574,21 @@
   {
     "page": "/category/settings/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -706,9 +754,21 @@
   {
     "page": "/category/tools/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -849,9 +909,21 @@
   {
     "page": "/contact/",
     "target": "/",
-    "count": 2,
+    "count": 7,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
-      "CP Carrot Planet Guide"
+      "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews"
     ]
   },
   {
@@ -1001,9 +1073,21 @@
   {
     "page": "/faq/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -1348,9 +1432,21 @@
   {
     "page": "/guides/carrot-planet-beginner-bunny-terminal/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -1568,9 +1664,21 @@
   {
     "page": "/guides/carrot-planet-bunnybots-dock-zone/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -1773,9 +1881,21 @@
   {
     "page": "/guides/carrot-planet-conveyor-splitters/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -1983,9 +2103,21 @@
   {
     "page": "/guides/carrot-planet-coop-host/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -2172,9 +2304,21 @@
   {
     "page": "/guides/carrot-planet-demo-vs-full-game/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -2370,9 +2514,21 @@
   {
     "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -2576,9 +2732,21 @@
   {
     "page": "/guides/carrot-planet-giant-carrots-orders/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -2789,9 +2957,21 @@
   {
     "page": "/guides/carrot-planet-planting-mode/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -2971,9 +3151,21 @@
   {
     "page": "/guides/carrot-planet-release-date/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -3162,9 +3354,21 @@
   {
     "page": "/guides/carrot-planet-slot-machine-shrines/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -3357,9 +3561,21 @@
   {
     "page": "/guides/carrot-planet-vehicles-villagers-coop/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -3531,31 +3747,30 @@
     "count": 9,
     "fragments": [
       "main",
-      "guides",
       "starter",
       "planner",
       "updates",
       "videos",
-      "community"
+      "community",
+      "guides"
     ],
     "anchors": [
       "Skip to content",
       "CP Carrot Planet Guide",
-      "Browse guides",
       "Start here",
       "Co-op planner",
       "Updates",
       "Videos",
-      "Reviews"
+      "Reviews",
+      "Browse guides"
     ]
   },
   {
     "page": "/",
     "target": "/library/",
-    "count": 4,
+    "count": 3,
     "anchors": [
       "Library",
-      "Guide library 15 guides & tools",
       "Open full library →",
       "Guide library"
     ]
@@ -3563,10 +3778,9 @@
   {
     "page": "/",
     "target": "/faq/",
-    "count": 4,
+    "count": 3,
     "anchors": [
       "FAQ",
-      "FAQ 47 answers",
       "All 47 FAQs →"
     ]
   },
@@ -3844,9 +4058,21 @@
   {
     "page": "/library/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -4074,9 +4300,21 @@
   {
     "page": "/privacy/",
     "target": "/",
-    "count": 2,
+    "count": 7,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
-      "CP Carrot Planet Guide"
+      "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews"
     ]
   },
   {
@@ -4387,9 +4625,21 @@
   {
     "page": "/search/",
     "target": "/",
-    "count": 2,
+    "count": 7,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
-      "CP Carrot Planet Guide"
+      "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews"
     ]
   },
   {
@@ -4547,9 +4797,21 @@
   {
     "page": "/settings/carrot-planet-build-messages/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -4750,9 +5012,21 @@
   {
     "page": "/settings/carrot-planet-controller-camera/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -4950,9 +5224,21 @@
   {
     "page": "/settings/carrot-planet-voice-chat/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },
@@ -5133,9 +5419,21 @@
   {
     "page": "/terms/",
     "target": "/",
-    "count": 2,
+    "count": 7,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
-      "CP Carrot Planet Guide"
+      "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews"
     ]
   },
   {
@@ -5307,9 +5605,21 @@
   {
     "page": "/tools/upgrade-machine-unlock-checklist/",
     "target": "/",
-    "count": 3,
+    "count": 8,
+    "fragments": [
+      "starter",
+      "planner",
+      "updates",
+      "videos",
+      "community"
+    ],
     "anchors": [
       "CP Carrot Planet Guide",
+      "Start here",
+      "Co-op planner",
+      "Updates",
+      "Videos",
+      "Reviews",
       "Home"
     ]
   },

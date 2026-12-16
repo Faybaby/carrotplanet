@@ -26,9 +26,9 @@
         "directory searches, reset, deep-linked FAQ and original guide passage"
       ],
       "homeLabMs": {
-        "ttfb": 17,
-        "fcp": 312,
-        "lcpCandidate": 348
+        "ttfb": 10,
+        "fcp": 164,
+        "lcpCandidate": 180
       }
     },
     {
@@ -51,9 +51,9 @@
         "directory searches, reset, deep-linked FAQ and original guide passage"
       ],
       "homeLabMs": {
-        "ttfb": 5,
-        "fcp": 180,
-        "lcpCandidate": 204
+        "ttfb": 4,
+        "fcp": 152,
+        "lcpCandidate": 152
       }
     }
   ],

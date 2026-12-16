@@ -8,147 +8,147 @@
       "mainTextLength": 809,
       "mainTextSHA256": "7ce870a6093bc44e40cf992160530cbe2d25e7dd975b6389e1ae23da6bc58a43",
       "ledgerRows": 0,
-      "scripts": 3
+      "scripts": 4
     },
     {
       "page": "/about/",
       "mainTextLength": 1613,
       "mainTextSHA256": "b126dc209724960272f27c28d450b5ef4c5f89c7f51c134f943e9f0004c3370c",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/category/guides/",
       "mainTextLength": 2570,
       "mainTextSHA256": "0cf0edf58461c4131803208c2cbe6750dd3ffa38afd5dc75737bc5cd22baa8e2",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/category/settings/",
       "mainTextLength": 865,
       "mainTextSHA256": "3410e60bb5b3797e4b7aad5bd5c2c1f040814a270661df352a740af926a9a558",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/category/tools/",
       "mainTextLength": 411,
       "mainTextSHA256": "f59affb19e38b8f3f775368dd0c5c4177348580cc6c18fecc4fe5f7c8c8f22f7",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/contact/",
       "mainTextLength": 1258,
       "mainTextSHA256": "677482882978d514e4e2d0cc42aa252b851b9bfc52883a6f1aec77b725c25c53",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/faq/",
       "mainTextLength": 16168,
       "mainTextSHA256": "81f8547016e950b74aeece8e0472ea381969cea7444470f2ae385be15669c07f",
       "ledgerRows": 0,
-      "scripts": 5
+      "scripts": 6
     },
     {
       "page": "/guides/carrot-planet-beginner-bunny-terminal/",
       "mainTextLength": 7619,
       "mainTextSHA256": "2c0b32aa7d923dcacc4d6873905f2faf1e484a0399ecf81a4e84f54e1db0295d",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-bunnybots-dock-zone/",
       "mainTextLength": 6364,
       "mainTextSHA256": "777c36c11140f1c69e53e4d6264e0c313e0820d91fbdd495b9f13ff1b4d16825",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-conveyor-splitters/",
       "mainTextLength": 7637,
       "mainTextSHA256": "1114e49cd08d32a54297cbc557085f084ba99cd0643d4e2e86e64e575ea04e52",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-coop-host/",
       "mainTextLength": 6010,
       "mainTextSHA256": "fdf154b0cce52a88e48b9236a2f5a20c1ad8b7f619eceed6c154b88685b94c44",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-demo-vs-full-game/",
       "mainTextLength": 4286,
       "mainTextSHA256": "4d8f386c39c9bfab1412654243b45eb0ece3bfc9ff44ed33a46d211e9d0510bf",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-explosive-carrots-safe-harvest/",
       "mainTextLength": 5732,
       "mainTextSHA256": "0d766468361e39be61669ad90558da0c8b684a743ea451297d7cb34a532d93ac",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-giant-carrots-orders/",
       "mainTextLength": 6588,
       "mainTextSHA256": "73b8d17b31991cad621975dcff8387f286e22d7f7d460eaca1ce2c29546c8ef3",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-planting-mode/",
       "mainTextLength": 7514,
       "mainTextSHA256": "5ef0132b47c2f01cce89472e6c6082454e867693f259192794a1f39ce67b3c26",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-release-date/",
       "mainTextLength": 2683,
       "mainTextSHA256": "84d8b8455a3b4cce26bc2e554007433bb27c49ee21188cf423d252d9a06146de",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-slot-machine-shrines/",
       "mainTextLength": 5716,
       "mainTextSHA256": "7471157a9cc3650276fda178c393c86882907baaa2607c4b48a8dea9abb1a5a0",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/guides/carrot-planet-vehicles-villagers-coop/",
       "mainTextLength": 6936,
       "mainTextSHA256": "3858694912d2be5c37072f409e5f4248ed52b14a7a1d9f6c76c3056f04d6b900",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/",
-      "mainTextLength": 7630,
-      "mainTextSHA256": "24a76007974b91c646bd5d80379c976d0eb00c3e9410e826497507a853c8cced",
+      "mainTextLength": 7535,
+      "mainTextSHA256": "be1291644ad2786d15cf51b491a6807f4cd0b185451ef165f192a168d3831685",
       "ledgerRows": 0,
-      "scripts": 6
+      "scripts": 7
     },
     {
       "page": "/library/",
       "mainTextLength": 3583,
       "mainTextSHA256": "b4a4080a1ab8668aedd91cb6e0b352d4e6907d54ca0545f4a3be872249df9339",
       "ledgerRows": 0,
-      "scripts": 5
+      "scripts": 6
     },
     {
       "page": "/privacy/",
       "mainTextLength": 3571,
       "mainTextSHA256": "a8a8bec56b2e0e9ddd362d92f0d5b79d4307f67d0fa85f64f73ea901f06582e5",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/read/",
@@ -162,42 +162,42 @@
       "mainTextLength": 139,
       "mainTextSHA256": "22f32aafbb973e0df1866c85d61c893b6a55f3adb669bf18c8d26a712b16e9ec",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/settings/carrot-planet-build-messages/",
       "mainTextLength": 5710,
       "mainTextSHA256": "f04cf1eef6e94a7d3fe50404b21b79a411e59837231347752ff115cbfbf92f2d",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/settings/carrot-planet-controller-camera/",
       "mainTextLength": 4498,
       "mainTextSHA256": "10a1ad31eefb0c07a5e1c11b069689c06795176bd72e513f3c8564199e1570de",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/settings/carrot-planet-voice-chat/",
       "mainTextLength": 6280,
       "mainTextSHA256": "72c7f7b52e9c5ce3ca1b94a06e978bb568d5a4a7943e90e66c16aa6253d3a3f2",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/terms/",
       "mainTextLength": 4033,
       "mainTextSHA256": "4a1c0a79c1a9a1937be99d3d5011b8326cb4cf495cb65a9c49f3a14c11f300bc",
       "ledgerRows": 0,
-      "scripts": 4
+      "scripts": 5
     },
     {
       "page": "/tools/upgrade-machine-unlock-checklist/",
       "mainTextLength": 10651,
       "mainTextSHA256": "4601e3f03323be1ab9169c82bf1816a6d90cb0cce4e4da1400b20a2a285d2b00",
       "ledgerRows": 7,
-      "scripts": 5
+      "scripts": 6
     }
   ],
   "note": "Raw SSG HTML only. Browser rendering, interaction and performance require separate tests.",

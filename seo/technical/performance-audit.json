@@ -12,18 +12,18 @@
     }
   },
   "bytes": {
-    "home": 50616,
-    "homeGzip": 11883,
+    "home": 49839,
+    "homeGzip": 11893,
     "largestPage": 156204,
-    "totalHtml": 1057188,
-    "css": 86940,
+    "totalHtml": 1078823,
+    "css": 86242,
     "hero": 252299,
-    "executableJs": 163894
+    "executableJs": 174046
   },
   "portal": {
-    "library": 34334,
-    "faq": 50754,
-    "css": 13622,
+    "library": 35196,
+    "faq": 51616,
+    "css": 11398,
     "thumbnails": 74574
   },
   "portalLimits": {

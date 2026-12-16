@@ -77,11 +77,31 @@ const readingHref = currentGuide
                 Checklist
               </a>
             )}
-            {categories.map(({ category }) => (
+            {hasPortal ? (
+              <details class="section-menu">
+                <summary>More</summary>
+                <div class="section-menu-links">
+                  <div>
+                    <strong>Categories</strong>
+                    {categories.map(({category}) => (
+                      <a href={sitePath(`/category/${category.slug}/`)} aria-current={pathname === sitePath(`/category/${category.slug}/`) ? "page" : undefined}>{category.name}</a>
+                    ))}
+                  </div>
+                  <div>
+                    <strong>Explore</strong>
+                    <a href="/#starter">Start here</a>
+                    <a href="/#planner">Co-op planner</a>
+                    <a href="/#updates">Updates</a>
+                    <a href="/#videos">Videos</a>
+                    <a href="/#community">Reviews</a>
+                  </div>
+                </div>
+              </details>
+            ) : categories.map(({ category }) => (
               <a class="font-medium no-underline" aria-current={pathname === sitePath(`/category/${category.slug}/`) ? "page" : undefined} href={sitePath(`/category/${category.slug}/`)}>
                 {category.name}
               </a>
-            ))}
+            )) }
           </>
         )
       }
@@ -100,3 +120,23 @@ const readingHref = currentGuide
     </div>
   </div>
 </header>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>(".section-menu");
+  if (menu) {
+    const dismissOutside = (event: Event) => {
+      if (menu.open && !menu.contains(event.target as Node)) menu.open = false;
+    };
+    document.addEventListener("pointerdown", dismissOutside);
+    document.addEventListener("focusin", dismissOutside);
+    menu.addEventListener("click", (event) => {
+      if ((event.target as Element).closest("a")) menu.open = false;
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menu.open) {
+        menu.open = false;
+        menu.querySelector("summary")?.focus();
+      }
+    });
+  }
+</script>
