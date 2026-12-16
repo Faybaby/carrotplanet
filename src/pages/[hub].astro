@@ -149,7 +149,31 @@ const unit = library ? "guides" : "questions";
     if (target instanceof HTMLDetailsElement) target.open = true;
     target.scrollIntoView({ block: "start", behavior: "instant" });
   }
-  input.addEventListener("input", filter);
+  // Keep each search and its open answers local to this history entry.
+  const answers = Array.from(document.querySelectorAll<HTMLDetailsElement>("details[data-hub-item]"));
+  function rememberDirectory(link?: HTMLAnchorElement) {
+    const cpDirectory = {
+      query: input.value, open: answers.filter(row => row.open).map(row => row.id),
+      href: link?.getAttribute("href"), answer: link?.closest("details")?.id, width: innerWidth,
+    };
+    try { history.replaceState({ ...history.state, cpDirectory }, ""); } catch {}
+  }
+  const saved = history.state?.cpDirectory;
+  if (saved) {
+    input.value = saved.query;
+    for (const row of answers) row.open = saved.open.includes(row.id);
+    // Restore final heights before the browser restores the scroll offset.
+    for (const row of answers) {
+      if (row.open) row.getAnimations({ subtree: true }).forEach(animation => animation.finish());
+    }
+  }
+  for (const row of answers) row.addEventListener("toggle", () => rememberDirectory());
+  document.addEventListener("click", event => {
+    if (!(event.target instanceof Element)) return;
+    const link = event.target.closest<HTMLAnchorElement>("[data-hub-item] a");
+    if (link) rememberDirectory(link);
+  });
+  input.addEventListener("input", () => { filter(); rememberDirectory(); });
   // Keep the active topic in sync when reading or jumping between sections.
   let active: HTMLAnchorElement | undefined;
   function trackTopic() {
@@ -172,6 +196,7 @@ const unit = library ? "guides" : "questions";
   function resetFilter() {
     input.value = "";
     filter();
+    rememberDirectory();
     trackTopic();
     input.focus({ preventScroll: true });
   }
@@ -192,8 +217,23 @@ const unit = library ? "guides" : "questions";
   });
   reset.addEventListener("click", resetFilter);
   document.querySelector<HTMLElement>("[data-hub-tools]")!.hidden = false;
-  window.addEventListener("hashchange", followHash);
+  window.addEventListener("hashchange", () => { followHash(); rememberDirectory(); });
+  window.addEventListener("pageshow", event => {
+    queueTopic();
+    const entry = event.persisted ? history.state?.cpDirectory : saved;
+    if (entry?.href) rememberDirectory();
+    // Native vertical restoration uses the old layout after a rotation.
+    if (entry?.href && entry.width !== innerWidth) {
+      const links = document.querySelectorAll<HTMLAnchorElement>("[data-hub-item] a");
+      const link = Array.from(links).find(a =>
+        a.getAttribute("href") === entry.href && a.closest("details")?.id === entry.answer);
+      document.fonts.ready.then(() => {
+        requestAnimationFrame(() => link?.scrollIntoView({ block: "center", behavior: "instant" }));
+      });
+    }
+  });
   filter();
   trackTopic();
-  document.fonts.ready.then(followHash);
+  // A previous deep link may now be outside the restored search results.
+  if (!saved) document.fonts.ready.then(followHash);
 </script>

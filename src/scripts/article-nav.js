@@ -8,6 +8,15 @@ if (article) {
   const links = [...rail.querySelectorAll(".toc a")];
   const headings = links.map(link => document.getElementById(link.hash.slice(1)));
   const mobile = compact ? [...compact.querySelectorAll("a")] : [];
+  // Keep one reading position for this tab. Closed tabs leave no persistent history.
+  window.addEventListener("pagehide", () => {
+    if (!location.pathname.includes("/guides/")) return;
+    try {
+      sessionStorage.setItem("carrot:reading", JSON.stringify({
+        path: location.pathname, section: links[active]?.hash || ""
+      }));
+    } catch { /* Storage can be disabled. */ }
+  });
   const summary = compact?.querySelector("summary");
   const current = document.createElement("span");
   current.setAttribute("aria-hidden", "true");
@@ -30,7 +39,9 @@ if (article) {
   let active, pending = false;
   function update() {
     pending = false;
-    const offset = header.offsetHeight + (summary?.offsetHeight || 0) + 32;
+    // A larger default font also increases the CSS scroll margin for jumps.
+    const margin = headings[0] && parseFloat(getComputedStyle(headings[0]).scrollMarginTop);
+    const offset = Math.max(header.offsetHeight + (summary?.offsetHeight || 0) + 24, (margin || 0) + 4);
     const next = headings.findLastIndex(h => h && h.getBoundingClientRect().top <= offset);
     const extent = end.getBoundingClientRect().bottom + scrollY - innerHeight;
     const fraction = Math.max(0, Math.min(1, scrollY / Math.max(1, extent)));

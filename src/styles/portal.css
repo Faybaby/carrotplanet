@@ -230,7 +230,7 @@
 .directory-list section { min-width: 0; }
 .directory-list section > h2 { padding-block: .75rem; border-top: none; border-bottom: var(--line); font-size: 1.55rem; }
 .directory-list section:target h2 { color: var(--accent-primary); }
-.directory-list h2 { display: flex; align-items: center; justify-content: space-between; gap: .4rem; }
+.directory-list h2 { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem; }
 .directory-list h2 button { font: 600 .85rem var(--font-body); color: var(--accent-primary); min-height: 2.5rem; cursor: pointer; }
 .directory-list mark { background: var(--accent-primary); color: var(--on-accent); border-radius: .2em; }
 .directory-topics [aria-current] { background: var(--soft); color: var(--accent-primary); }

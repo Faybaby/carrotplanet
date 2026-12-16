@@ -56,6 +56,17 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
         />
         <div class="hero-keyart-bg hero-day-art" aria-hidden="true"></div>
         <div class="hero-keyart-scrim" aria-hidden="true"></div>
+        <svg class="orbit" viewBox="0 0 500 310" fill="none" aria-hidden="true">
+          <path d="M5 301C189 282 338 140 240 137C177 135 198 231 363 110Q430 61 475 20" stroke="currentColor" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" opacity=".53"/>
+          <g transform="translate(356 115) rotate(-32)">
+            <circle r="22" fill="currentColor"/>
+            <path d="M-20 -7C-46 -6 -54 8 0 8S46 -6 20 -7" stroke="var(--key-bg)" stroke-width="6"/>
+            <path d="M-20 -7C-46 -6 -54 8 0 8S46 -6 20 -7" stroke="var(--key-text)" stroke-width="2.6"/>
+            <path d="M-12 -8Q-10 -13 0 -15" stroke="var(--key-bg)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+          </g>
+          <path fill="var(--key-text)" d="M174 42Q174 59 187 60Q174 61 174 78Q173 62 161 60Q173 59 174 42M396 201Q397 211 404 212Q397 213 396 223Q395 213 388 212Q395 211 396 201"/>
+          <circle cx="224" cy="32" r="3" fill="currentColor"/><circle cx="454" cy="162" r="2.5" fill="currentColor"/>
+        </svg>
         <div class="hero-keyart-copy mx-auto flex max-w-6xl items-center px-4 py-12 sm:px-6 sm:py-16">
           <div class="max-w-xl">
             {statusLabel && (
@@ -65,16 +76,17 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
               </p>
             )}
             <h1 class="hero-display mt-3">
-              <span class="hero-display-line">Carrot Planet Guide</span>
-              <span class="hero-display-line hero-display-accent">Checklist &amp; Guides</span>
+              <span class="hero-display-line">Carrot Planet</span>
+              <span class="hero-display-line hero-display-accent">Field Guide</span>
             </h1>
             <p class="hero-deck mt-4 max-w-md text-lg leading-relaxed">
-              Co-op automation guides, Bunnybot layouts, and a progression checklist.
+              Plan a co-op farm, automate your harvest with Bunnybots, and track every upgrade.
             </p>
             <div class="hero-actions">
               <a class="btn" href="#guides">Browse guides <Icon name="arrow" /></a>
-              <a class="btn btn-secondary checklist-home-link" href={sitePath("/tools/upgrade-machine-unlock-checklist/#tool")}><Icon name="checklist" />Open the checklist<span class="checklist-home-badge" data-home-checklist-badge hidden></span></a>
+              <a class="btn btn-secondary checklist-home-link" href={sitePath("/tools/upgrade-machine-unlock-checklist/#tool")}><Icon name="checklist" />Upgrade checklist<span class="checklist-home-badge" data-home-checklist-badge hidden></span></a>
             </div>
+            <a class="guide-shortcut" href="#starter"><Icon name="beginner" /><span>New here?</span><strong>Start your first harvest</strong><Icon name="arrow" /></a>
           </div>
         </div>
       </section>
@@ -205,6 +217,17 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
     const controls = document.querySelector<HTMLElement>("[data-shelf-controls]");
     const range = controls?.querySelector<HTMLElement>("[data-range]");
     let visible = Array.from(cards);
+    let topic = "all";
+    const cardKey = (card?: Element | null) => card?.querySelector(".guide-card-link")?.getAttribute("href");
+    // Store guide identities on this history entry, never pixel offsets or URL parameters.
+    function rememberShelf(clicked?: Element | null) {
+      if (!rail || !visible.length) return;
+      const first = cardKey(visible[Math.round(rail.scrollLeft / paging(rail).step)]);
+      const last = history.state?.cpShelf;
+      if (clicked === undefined && last?.first === first && last?.topic === topic) return;
+      const cpShelf = { topic, first, selected: cardKey(clicked), width: innerWidth };
+      try { history.replaceState({ ...history.state, cpShelf }, ""); } catch {}
+    }
     function paging(rail: HTMLElement) {
       const gap = parseFloat(getComputedStyle(rail).columnGap);
       const step = visible[0].offsetWidth + gap;
@@ -230,27 +253,60 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           rail.scrollBy({ left: (i ? 1 : -1) * step * size });
         });
       });
-      rail.addEventListener("scroll", refreshControls, { passive: true });
+      rail.addEventListener("scroll", () => { refreshControls(); rememberShelf(); }, { passive: true });
+      rail.addEventListener("click", event => {
+        if (event.target instanceof Element) rememberShelf(event.target.closest(".guide-card"));
+      });
+      window.addEventListener("hashchange", () => rememberShelf());
       new ResizeObserver(refreshControls).observe(rail);
       refreshControls();
     }
+    function filterBy(button: HTMLButtonElement) {
+      topic = button.dataset.guideFilter!;
+      for (const choice of buttons) choice.setAttribute("aria-pressed", String(choice === button));
+      visible = [];
+      for (const card of cards) {
+        card.hidden = topic !== "all" && card.dataset.topic !== topic;
+        if (!card.hidden) visible.push(card);
+      }
+      if (count) count.textContent = visible.length === 1 ? "1 guide" : visible.length + " guides";
+    }
     for (const button of buttons) {
       button.addEventListener("click", () => {
-        const topic = button.dataset.guideFilter;
-        for (const choice of buttons) choice.setAttribute("aria-pressed", String(choice === button));
-        visible = [];
-        for (const card of cards) {
-          card.hidden = topic !== "all" && card.dataset.topic !== topic;
-          if (!card.hidden) visible.push(card);
-        }
-        if (rail) rail.scrollTo({ left: 0, behavior: "instant" });
-        const shown = visible.length;
-        reveal(visible.slice(0, rail && shown ? paging(rail).size : 3));
+        filterBy(button);
+        rail?.scrollTo({ left: 0, behavior: "instant" });
+        reveal(visible.slice(0, rail && visible.length ? paging(rail).size : 3));
         refreshControls();
-        if (count) count.textContent = shown === 1 ? "1 guide" : shown + " guides";
+        rememberShelf();
       });
     }
+    type ShelfState = { topic: string; first: string; selected?: string; width: number };
+    const initialShelf = history.state?.cpShelf;
+    function restoreShelf(saved?: ShelfState) {
+      if (!rail || !saved) return;
+      const button = Array.from(buttons).find(btn => btn.dataset.guideFilter === saved.topic);
+      if (!button) return;
+      filterBy(button);
+      if (!visible.length) return;
+      const { size, step } = paging(rail);
+      const start = Math.max(0, visible.findIndex(card => cardKey(card) === saved.first));
+      const selected = visible.findIndex(card => cardKey(card) === saved.selected);
+      // On a narrower screen, keep the guide the reader opened in view.
+      const index = selected >= start + size ? selected : start;
+      rail.scrollTo({ left: index * step, behavior: "instant" });
+      refreshControls();
+      return visible[selected];
+    }
     filters.hidden = false;
+    restoreShelf(initialShelf);
+    window.addEventListener("pageshow", event => {
+      const saved = event.persisted ? history.state?.cpShelf : initialShelf;
+      const selected = restoreShelf(saved);
+      if (selected) rememberShelf(null); // A later reload should use the current position.
+      if (selected && saved.width !== innerWidth) {
+        requestAnimationFrame(() => selected.scrollIntoView({ block: "center", inline: "nearest", behavior: "instant" }));
+      }
+    });
   }
 
   function updateBadge() {

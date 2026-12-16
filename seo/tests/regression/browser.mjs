@@ -128,6 +128,10 @@ async function interactions(page, origin, checks) {
   const action = selector => page.locator(selector).first().click();
   const tool = '/tools/upgrade-machine-unlock-checklist/';
   await page.goto(origin + '/');
+  // The render sweep above visits every article in this same tab.
+  await page.evaluate(() => sessionStorage.removeItem("carrot:reading"));
+  await page.reload();
+  assert.equal(await page.locator('.guide-shortcut').getAttribute('href'), '#starter');
   const clearHeader = async (selector) => {
     const top = await page.locator(selector).evaluate(el => el.getBoundingClientRect().top);
     const header = await page.locator('.site-header').evaluate(el => el.getBoundingClientRect().bottom);
@@ -223,7 +227,19 @@ async function interactions(page, origin, checks) {
   await page.waitForURL(origin + '/guides/' + leaf + '/');
   checks.push('guide search and navigation');
 
+  const chapter = page.locator('.toc-sticky .toc a').nth(1);
+  const fragment = await chapter.getAttribute('href');
+  await page.locator(fragment).scrollIntoViewIfNeeded();
+  await page.evaluate(hash => document.querySelector(hash).scrollIntoView({block:'start'}), fragment);
+  await page.waitForFunction(hash => document.querySelector('.toc-sticky [aria-current="location"]')?.hash === hash, fragment);
   await page.goto(origin + '/');
+  const shortcut = page.locator('.guide-shortcut');
+  await page.waitForFunction(hash => document.querySelector('.guide-shortcut').hash === hash, fragment);
+  assert.equal(await shortcut.evaluate(a => a.pathname), '/guides/' + leaf + '/');
+  await shortcut.click();
+  await page.waitForURL(origin + '/guides/' + leaf + '/' + fragment);
+  await page.goBack();
+  checks.push('resume at the last chapter in this tab');
   const size=page.locator('#crew-size');
   await size.press('Home');
   for (let i=1; i<=16; i++) {
@@ -259,6 +275,13 @@ async function interactions(page, origin, checks) {
       assert.ok(await rows.first().evaluate(el=>el.open));
       await page.keyboard.press('Escape');
       assert.ok(!await rows.first().evaluate(el=>el.open));
+    } else {
+      const filtered = await rows.count();
+      await rows.first().locator('h3 a').click();
+      await page.goBack();
+      assert.equal(await input.inputValue(), 'bunnybot');
+      assert.equal(await rows.count(), filtered);
+      checks.push('Back preserves the guide search and filtered results');
     }
     await action('[data-hub-group]:visible h2 button');
     assert.ok(await input.evaluate(el=>el===document.activeElement));

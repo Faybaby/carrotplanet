@@ -138,6 +138,22 @@ const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && ad
     </main>
     {!isReading && <Footer />}
     <script>
+      // If a Steam screenshot is unavailable, leave the original caption and
+      // a direct link without reserving a full-screen empty rectangle.
+      document.querySelectorAll<HTMLImageElement>('.prose img[src^="https://"], .hero-night-art, .guide-card > img').forEach(img => {
+        function fallback() {
+          if (img.alt === "") {
+            img.dataset.missing = "";
+            return;
+          }
+          const link = document.createElement("a");
+          link.href = img.src;
+          link.textContent = img.alt || "Open screenshot";
+          img.replaceWith(img.closest("a") ? document.createTextNode(link.textContent) : link);
+        }
+        if (img.complete && !img.naturalWidth) fallback();
+        else img.addEventListener("error", fallback, { once: true });
+      });
       (function () {
         function currentTheme() {
           return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
