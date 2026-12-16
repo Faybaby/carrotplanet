@@ -2,6 +2,7 @@
 import AdSlot from "./AdSlot.astro";
 import mixedData from "../../profiles/carrot-planet-mixed/data.json";
 import screenshots from "../../scripts/carrot-steam-images.json";
+import { atlasSize, iconStyle } from "../lib/upgrade-art";
 
 interface Props {
   embed?: boolean;
@@ -100,20 +101,20 @@ const blurbs = {
   carrot_rockets: "Bunnybots ability locked until 5% sectors mastered.",
   giant_grip: "Lets Bunnybots pull giant carrots. Price not published.",
   rabbitor: "Pulls giant carrots by default after Demo Update 2.3.",
-  seeds: "Named planting-mode action-bar item. No published price.",
-  rake: "Named planting-mode action-bar item. No published price.",
-  planting_pylon: "Placed on a mastered sector. No published price.",
-  pylon_reach: "Bunny terminal planting upgrade. Price not published.",
-  sprinkler_satellites: "Named planting machine for planted sectors. No published price.",
-  seedbot_nest: "Named planting machine for planted or mastered sectors.",
-  seedbots: "Named planting robots associated with the Seedbot Nest.",
-  push_raker: "Order reward 10,000.",
-  buggy: "Named garage vehicle. No published price.",
-  tractor: "Named garage vehicle. No published price.",
-  shuttle: "Named garage vehicle. No published price.",
-  burrow_express: "Named vehicle. No published price.",
-  safe_harvest: "Named shrine or slot-machine effect.",
-  paid_teleports: "5-minute cooldown per player. Fee not published.",
+  seeds: "Click an empty hole to plant one carrot.",
+  rake: "Sweep the ground to plant every empty hole in your path.",
+  planting_pylon: "Build on a mastered sector to open nearby sectors for planting.",
+  pylon_reach: "Upgrade at the Bunny Terminal to plant farther from your pylon.",
+  sprinkler_satellites: "Help planted carrots grow back faster.",
+  seedbot_nest: "Place a nest to send Seedbots into the surrounding area.",
+  seedbots: "Little carrot robots hop from hole to hole, stamping in seeds.",
+  push_raker: "Harvest a giant carrot with the Push Raker for a mothership order.",
+  buggy: "Pick up a following villager in a spare passenger seat.",
+  tractor: "A villager can ride along while you harvest.",
+  shuttle: "Players get first pick of the seats. Villagers can fill empty ones.",
+  burrow_express: "Drive with car-like steering and soft suspension.",
+  safe_harvest: "Visit a shrine or match three carrots on the reels to defuse boomer carrots as you pull them.",
+  paid_teleports: "Check the map for your cooldown. Free trips are unaffected.",
 };
 
 const badges = {
@@ -189,7 +190,8 @@ const cardItems = categories.flatMap((cat) =>
 );
 ---
 
-<section id={idPrefix + "tool"} class="scroll-mt-24 hub-tool" aria-labelledby={idPrefix + "tool-heading"} data-mixed-hub>
+<section id={idPrefix + "tool"} class="scroll-mt-24 hub-tool" aria-labelledby={idPrefix + "tool-heading"} data-mixed-hub
+  style={`--items:url(${import.meta.env.BASE_URL}images/upgrade-items.webp);--items-size:${atlasSize}`}>
   {!embed && (
   <header class="hub-hero">
     <p class="hub-eyebrow">PROGRESSION PLANNER</p>
@@ -316,9 +318,12 @@ const cardItems = categories.flatMap((cat) =>
                     <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
                   </svg>
                 </span>
-                <span class="unlock-card-title">{item.name}</span>
-                <span class="unlock-card-blurb">{item.blurb}</span>
-                {item.badge && <span class="unlock-card-badge">{item.badge}</span>}
+                <span aria-hidden="true" class="hub-art" style={iconStyle(item.id)}></span>
+                <span class="unlock-info">
+                  <span class="unlock-card-title">{item.name}</span>
+                  <span class="unlock-card-blurb">{item.blurb}</span>
+                  {item.badge && <span class="unlock-card-badge">{item.badge}</span>}
+                </span>
               </button>
             ))
           }
@@ -334,6 +339,7 @@ const cardItems = categories.flatMap((cat) =>
     <aside class="hub-right" aria-label="Quick calculators">
       <div class="card hub-lookup">
         <div class="hub-lookup-head">
+          <span aria-hidden="true" class="hub-art" style={iconStyle("suction_power")}></span>
           <p class="hub-lookup-title">Suction Power Cost</p>
           <span class="hub-verified">Verified Demo</span>
         </div>
@@ -370,6 +376,7 @@ const cardItems = categories.flatMap((cat) =>
 
       <div class="card hub-lookup">
         <div class="hub-lookup-head">
+          <span aria-hidden="true" class="hub-art" style={iconStyle("dock_zone")}></span>
           <p class="hub-lookup-title">Dock Zone Footprint</p>
           <span class="hub-verified" data-dock-tiles>9 tiles</span>
         </div>
@@ -394,7 +401,7 @@ const cardItems = categories.flatMap((cat) =>
   </div>
 
   {!embed && (
-  <p class="tool-footnote hub-footnote">{mixedData.notice}</p>
+  <p class="tool-footnote hub-footnote">{mixedData.notice} Item icons are original guide illustrations based on gameplay and patch notes.</p>
   )}
 
   {!embed && (
@@ -707,6 +714,9 @@ const cardItems = categories.flatMap((cat) =>
         }
         if (checked && !card.hidden) {
           animate(card.querySelector(".unlock-check")!, [{ scale: .6 }, { scale: 1.28 }, { scale: 1 }]);
+          animate(card.querySelector(".hub-art")!, [
+            { transform: "scale(.88)" }, { transform: "translateY(-4px) scale(1.08)" }, { transform: "none" }
+          ]);
         }
         animate(marker.firstElementChild!, [{ rotate: "0" }, { rotate: "-18deg", translate: "0 -4px" }, { rotate: "0" }]);
         status.textContent = progressLabel.textContent;
@@ -758,7 +768,6 @@ const cardItems = categories.flatMap((cat) =>
   .hub-tool button { cursor: pointer; touch-action: manipulation; }
   .hub-tool button:disabled { cursor: default; color: var(--text-muted); }
   .hub-tool :is(button,summary) { scroll-margin-top: var(--anchor-gap); }
-  .hub-tool .unlock-card { align-content: start; }
   .hub-tool .hub-tabs { flex-wrap: wrap; overflow: visible; }
   .hub-tool .hub-tab { justify-content: center; flex: 1 0 auto; padding-inline: .52rem; }
   .hub-tool .hub-tab-count { min-width: 1.1rem; background: #0002; border-radius: var(--radius-pill); }
@@ -769,13 +778,16 @@ const cardItems = categories.flatMap((cat) =>
   .hub-left { container-type: inline-size; }
   .hub-level-pills { gap: .2rem; }
   @container (max-width: 26rem) {
-    .hub-tool .hub-cards { grid-template-columns: 1fr; }
     .hub-tool .hub-toolbar { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .5rem; }
     .hub-toolbar-actions { display: contents; }
     .hub-status-pills { grid-area: 2 / 1 / auto / -1; }
     .hub-tool .checklist-reset { min-width: 0; padding-inline: .38rem; }
     .hub-tool .hub-tab { padding-inline: .25rem; }
     .hub-tool .hub-progress-label { white-space: normal; }
+  }
+  @container (max-width: 15rem) {
+    .hub-tool .hub-toolbar { display: flex; align-items: stretch; }
+    .hub-tool .hub-scene:not([hidden]) { flex-direction: column; }
   }
   @media (hover: hover) {
     .hub-tool :is(.lookup-pill,.checklist-reset,.unlock-card):enabled:hover {

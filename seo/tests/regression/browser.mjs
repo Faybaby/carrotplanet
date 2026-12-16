@@ -157,17 +157,64 @@ async function interactions(page, origin, checks) {
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
   checks.push('guide anchor, topic filters, restore all and theme controls');
 
+  const versions = await page.locator('#updates .patch-list').evaluate(list => {
+    const labels = [...list.querySelectorAll('b')];
+    const fits = () => labels.every(badge => {
+      const range = document.createRange();
+      range.selectNodeContents(badge);
+      const tag = badge.getBoundingClientRect();
+      const date = badge.parentElement.querySelector('time').getBoundingClientRect();
+      return range.getClientRects().length === 1 && badge.scrollWidth <= badge.clientWidth + 1 &&
+        (tag.right <= date.left || tag.bottom <= date.top) && list.scrollWidth <= list.clientWidth + 1;
+    });
+    const original = labels[0].textContent;
+    const current = fits();
+    labels[0].textContent = 'v12.34.56';
+    const extended = fits();
+    labels[0].textContent = original;
+    return current && extended;
+  });
+  assert(versions, 'Game update versions must stay on one line without obscuring dates');
+  checks.push('single-line version badges and longer patch numbers');
+
   await action('main a[href="' + tool + '#tool"]');
   await page.waitForURL(origin + tool + '#tool');
   await clearHeader('#tool');
   const tab = page.locator('[data-category="automation"]');
   await tab.press('End');
   assert.equal(await page.locator('[role=tab]:focus').getAttribute('data-category'), 'all');
+  const atlas = await page.locator('[data-cards-grid]').evaluate(async grid => {
+    const cards = grid.querySelectorAll('[data-item-card]');
+    const positions = new Set(), sources = new Set();
+    for (const card of cards) {
+      const icons = card.querySelectorAll('.hub-art');
+      if (icons.length !== 1 || icons[0].getAttribute('aria-hidden') !== 'true' || !icons[0].getClientRects().length) {
+        throw Error('Expected one decorative icon on ' + card.dataset.itemCard);
+      }
+      const style = getComputedStyle(icons[0]);
+      positions.add(style.backgroundPosition);
+      sources.add(style.backgroundImage);
+    }
+    const src = [...sources][0]?.match(/^url\("([^"]+)"\)$/)?.[1];
+    const url = src && new URL(src);
+    if (sources.size !== 1 || !url || url.origin !== location.origin || !url.pathname.endsWith('.webp')) {
+      throw Error('Expected one same-origin WebP atlas for all checklist icons');
+    }
+    const image = new Image();
+    image.src = url.href;
+    await image.decode();
+    return {cards: cards.length, positions: positions.size,
+      overflow: Math.max(grid.scrollWidth - grid.clientWidth, document.documentElement.scrollWidth - innerWidth)};
+  });
+  assert.equal(atlas.cards, 24);
+  assert.equal(atlas.positions, 24, 'Checklist icons must use distinct background positions');
+  assert(atlas.overflow <= 1, 'Checklist horizontal overflow ' + atlas.overflow);
   await page.keyboard.press('Home');
   await page.keyboard.press('ArrowRight');
   assert.equal(await tab.getAttribute('aria-selected'), 'true');
   assert.equal(await tab.getAttribute('tabindex'), '0');
   checks.push('checklist anchor and category keyboard controls');
+  checks.push('24 distinct decorative checklist icons from one local WebP atlas');
   const thumb = page.locator('[data-scene=automation] button');
   await thumb.click();
   const preview = page.locator('dialog.hub-photo');

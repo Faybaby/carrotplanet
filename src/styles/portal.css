@@ -161,8 +161,18 @@
 }
 .patch-list a { align-items: start; }
 .patch-list li:first-child a { padding-top: .25rem; }
-.patch-list b { padding: .35rem .65rem; font-size: .85rem; border-radius: var(--radius-md); color: var(--accent-primary); background: var(--soft); }
-.patch-list time { font-variant-numeric: tabular-nums; }
+.patch-list b {
+  flex: none;
+  white-space: nowrap;
+  text-align: center;
+  padding: .35rem .65rem;
+  font-size: .85rem;
+  line-height: 1.25;
+  border-radius: var(--radius-md);
+  color: var(--accent-primary);
+  background: var(--soft);
+}
+.patch-list { font-variant-numeric: tabular-nums; }
 .patch-list h3 { margin-top: .25rem; }
 .clip { display: block; }
 .clip > div { position: relative; margin-bottom: .9rem; }
