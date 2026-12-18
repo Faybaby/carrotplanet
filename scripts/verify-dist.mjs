@@ -81,6 +81,9 @@ const required = toolMode
       "sitemap.xml",
       "search-index.json",
       "favicon.svg",
+      "favicon.ico",
+      "favicon-96x96.png",
+      "icon-192.png",
       "_headers",
       "search/index.html",
       ...(subdir ? [] : ["404.html", "robots.txt"]),
@@ -99,6 +102,9 @@ const required = toolMode
       "sitemap.xml",
       "search-index.json",
       "favicon.svg",
+      "favicon.ico",
+      "favicon-96x96.png",
+      "icon-192.png",
       "images/hero.png",
       "_headers",
       "feed.xml",
@@ -110,6 +116,33 @@ const required = toolMode
     ];
 
 for (const rel of required) read(rel);
+
+// Confirm the output really contains the raster formats advertised in the page head.
+for (const [file, size] of [["favicon-96x96.png", 96], ["icon-192.png", 192]]) {
+  const target = path.join(dist, file);
+  if (fs.existsSync(target)) {
+    const bytes = fs.readFileSync(target);
+    if (bytes.length < 24 || bytes.toString("hex", 0, 8) !== "89504e470d0a1a0a" ||
+      bytes.readUInt32BE(16) !== size || bytes.readUInt32BE(20) !== size) fail(`invalid ${size}px PNG: ${file}`);
+  }
+}
+const icoFile = path.join(dist, "favicon.ico");
+if (fs.existsSync(icoFile)) {
+  const bytes = fs.readFileSync(icoFile);
+  if (bytes.length < 54 || bytes.readUInt16LE(2) !== 1 || bytes.readUInt16LE(4) !== 3 ||
+    ![16, 32, 48].every((size, i) => bytes[6 + 16 * i] === size && bytes[7 + 16 * i] === size)) fail("invalid favicon.ico sizes");
+}
+const iconHead = read("index.html").split("</head>")[0];
+if (!iconHead.includes(`href="${site.pathPrefix || ""}/favicon-96x96.png"`) ||
+    !iconHead.includes(`href="${site.pathPrefix || ""}/favicon.ico"`)) fail("homepage should declare both raster icon formats");
+if (site.domain === "carrotplanetguide.com" && mixedMode) {
+  const expected = "https://carrotplanetguide.com/images/hero-keyart.jpg";
+  const homeImages = read("sitemap.xml").match(/<url><loc>https:\/\/carrotplanetguide\.com\/<\/loc>[\s\S]*?<\/url>/)?.[0];
+  if (!homeImages?.includes(`<image:loc>${expected}</image:loc>`) ||
+      !iconHead.includes(`property="og:image" content="${expected}"`) ||
+      !iconHead.includes('property="og:image:alt"')) fail("homepage image should match sitemap and social metadata");
+}
+
 
 const indexJson = read("search-index.json");
 if (indexJson) {

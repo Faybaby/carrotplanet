@@ -28,6 +28,7 @@ const title = siteConfig.isMixed
   ? `${siteConfig.gameName} Wiki & Guides: Checklist, Co-op & Builds [2026]`
   : `${siteConfig.gameName} Guide 2026`;
 const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
+const heroKeyartAlt = "A farmer and a rabbit-shaped robot next to a carrot conveyor under a starry sky";
 ---
 
 {isTool ? (
@@ -38,6 +39,7 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
   description={description}
   path="/"
   image="/images/hero-keyart.jpg"
+  imageAlt={heroKeyartAlt}
   preloadImage={true}
   jsonLd={websiteSchema(guides.map((guide) => ({ name: cardTitle(guide), path: guidePath(guide) })))}
 >
@@ -49,7 +51,7 @@ const heroSrc = `${import.meta.env.BASE_URL}images/hero.png`;
           src={`${import.meta.env.BASE_URL}images/hero-keyart.jpg`}
           width="1438"
           height="810"
-          alt=""
+          alt={heroKeyartAlt}
           fetchpriority="high"
           loading="eager"
           decoding="async"

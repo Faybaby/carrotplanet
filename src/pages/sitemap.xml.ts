@@ -26,7 +26,7 @@ export const GET: APIRoute = async () => {
   // Exclude search and 404 (noindex)
   const reading = siteConfig.isTool ? [] : [urlEntry("/read/")];
   const urls = [
-    urlEntry("/", undefined, "/images/hero.png"),
+    urlEntry("/", undefined, siteConfig.domain === "carrotplanetguide.com" && siteConfig.isMixed ? "/images/hero-keyart.jpg" : "/images/hero.png"),
     ...legal,
     ...helperPages,
     ...reading,

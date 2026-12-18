@@ -12,6 +12,7 @@ interface Props {
   path: string;
   ogType?: "website" | "article";
   image?: string;
+  imageAlt?: string;
   jsonLd?: string;
   robots?: string;
   preloadImage?: boolean;
@@ -25,6 +26,7 @@ const {
   path,
   ogType = "website",
   image = "/images/hero.png",
+  imageAlt,
   jsonLd,
   robots = "index, follow, max-image-preview:large",
   preloadImage = false,
@@ -39,7 +41,7 @@ const ga4 = siteConfig.ga4Id.trim();
 const gsc = siteConfig.gscVerification.trim();
 const tokenCss = themeCss();
 const publicImage = image.startsWith("http") ? image : `${import.meta.env.BASE_URL}${image.replace(/^\//, "")}`;
-const faviconHref = `${import.meta.env.BASE_URL}favicon.svg`;
+const faviconBase = import.meta.env.BASE_URL;
 const showRss = !siteConfig.isTool;
 const defaultTheme = siteConfig.themeMode === "light" ? "light" : "dark";
 const isReading = chrome === "reading";
@@ -71,7 +73,9 @@ const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && ad
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href={faviconHref} type="image/svg+xml" />
+    <link rel="icon" href={`${faviconBase}favicon.ico`} sizes="16x16 32x32 48x48" />
+    <link rel="icon" href={`${faviconBase}favicon.svg`} type="image/svg+xml" sizes="any" />
+    <link rel="icon" href={`${faviconBase}favicon-96x96.png`} type="image/png" sizes="96x96" />
     <meta name="theme-color" content={siteConfig.themeTokens.canvas} />
     {gsc && <meta name="google-site-verification" content={gsc} />}
     <meta property="og:site_name" content={siteConfig.siteName} />
@@ -81,6 +85,7 @@ const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && ad
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={imageUrl} />
+    {imageAlt && <meta property="og:image:alt" content={imageAlt} />}
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     {articleTimes?.published && <meta property="article:published_time" content={articleTimes.published} />}
@@ -89,6 +94,7 @@ const loadAdsense = adsenseEnabled && Boolean(adsenseClient) && !isReading && ad
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
+    {imageAlt && <meta name="twitter:image:alt" content={imageAlt} />}
     {preloadImage && <link rel="preload" as="image" href={publicImage} fetchpriority="high" />}
     {showRss && <link rel="alternate" type="application/rss+xml" title={`${siteConfig.siteName} RSS`} href={absoluteUrl("/feed.xml")} />}
     <style is:inline set:html={tokenCss}></style>

@@ -14,7 +14,9 @@ function organizationNode() {
     description: `Unofficial fan-made publisher for ${siteConfig.gameName} guides and tools.`,
     logo: {
       "@type": "ImageObject",
-      url: absoluteUrl("/favicon.svg"),
+      url: absoluteUrl("/icon-192.png"),
+      width: 192,
+      height: 192,
     },
   };
 }
