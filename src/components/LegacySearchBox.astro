@@ -1,0 +1,208 @@
+---
+import Icon from "./Icon.astro";
+
+interface Props {
+  large?: boolean;
+  label?: string;
+}
+
+const { large = false, label = "Search guides" } = Astro.props;
+// One persistent header field and, on search/404 pages, one main field.
+const inputId = large ? "search-main" : "search-header";
+const panelId = `${inputId}-results`;
+---
+
+<div class:list={["search", large && "search-large"]} data-search>
+  <label class="sr-only" for={inputId}>{label}</label>
+  <Icon name="search" />
+  <input
+    id={inputId}
+    type="search"
+    role="combobox"
+    aria-expanded="false"
+    data-search-input
+    placeholder={label}
+    autocomplete="off"
+    aria-autocomplete="list"
+    aria-haspopup="listbox"
+    aria-controls={panelId}
+    enterkeyhint="search"
+  />
+  <kbd class="search-keycap" aria-hidden="true">/</kbd>
+  <ul class="search-panel" id={panelId} role="listbox" aria-label={label} data-search-panel hidden></ul>
+  <span class="sr-only" role="status"></span>
+</div>
+
+<style>
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .search-large input {
+    padding: 0.85rem 1rem;
+    font-size: 1.05rem;
+  }
+</style>
+
+<script>
+  type Hit = { title: string; category: string; url: string; keywords: string[] };
+  let indexPromise: Promise<Hit[]> | undefined;
+
+  function loadIndex() {
+    const url = `${import.meta.env.BASE_URL}search-index.json`;
+    return indexPromise ??= fetch(url).then(async response => {
+      if (!response.ok) throw new Error("Search index failed");
+      return await response.json() as Hit[];
+    }).catch(error => {
+      indexPromise = undefined; // Allow a retry after a temporary network failure.
+      throw error;
+    });
+  }
+
+  function mount(root: HTMLElement) {
+    const input = root.querySelector<HTMLInputElement>("[data-search-input]")!;
+    const panel = root.querySelector<HTMLUListElement>("[data-search-panel]")!;
+    const status = root.querySelector<HTMLElement>('[role="status"]')!;
+    let options: HTMLAnchorElement[] = [];
+    let active = 0;
+    let revision = 0;
+
+    function close() {
+      revision++;
+      panel.hidden = true;
+      input.setAttribute("aria-expanded", "false");
+      input.removeAttribute("aria-activedescendant");
+      status.textContent = "";
+      options = [];
+    }
+
+    function select(index: number) {
+      active = index;
+      options.forEach((link, i) => link.setAttribute("aria-selected", String(i === active)));
+      input.setAttribute("aria-activedescendant", options[active].id);
+    }
+
+    function message(text: string) {
+      const item = document.createElement("li");
+      item.setAttribute("role", "option");
+      item.setAttribute("aria-disabled", "true");
+      item.textContent = text;
+      item.style.padding = "0.6rem 0.7rem";
+      panel.replaceChildren(item);
+      panel.hidden = false;
+      input.setAttribute("aria-expanded", "true");
+      status.textContent = text;
+    }
+
+    async function run() {
+      close();
+      const query = input.value.trim().toLowerCase();
+      if (query.length < 2) return;
+      const current = revision;
+      let index: Hit[];
+      try {
+        index = await loadIndex();
+      } catch {
+        if (current === revision) message("Search unavailable. Try again.");
+        return;
+      }
+      if (current !== revision) return;
+
+      const terms = query.split(/\s+/);
+      const hits = index.filter(hit => {
+        const text = [hit.title, ...hit.keywords].join(" ").toLowerCase();
+        return terms.every(term => text.includes(term));
+      }).slice(0, 8);
+      if (!hits.length) return message("No matching guides.");
+
+      panel.replaceChildren();
+      options = hits.map((hit, i) => {
+        const item = document.createElement("li");
+        item.setAttribute("role", "none");
+        const link = document.createElement("a");
+        link.href = hit.url;
+        link.id = panel.id + "-" + i;
+        link.tabIndex = -1;
+        link.setAttribute("role", "option");
+        const title = document.createElement("strong");
+        title.textContent = hit.title;
+        title.style.display = "block";
+        const meta = document.createElement("span");
+        meta.textContent = hit.category;
+        meta.style.color = "var(--text-muted)";
+        meta.style.fontSize = "0.82rem";
+        link.append(title, meta);
+        item.append(link);
+        panel.append(item);
+        return link;
+      });
+      panel.hidden = false;
+      input.setAttribute("aria-expanded", "true");
+      panel.scrollTop = 0;
+      select(0);
+      status.textContent = hits.length === 1 ? "1 result" : hits.length + " results";
+    }
+
+    input.addEventListener("input", run);
+    input.addEventListener("focus", () => {
+      if (panel.hidden) void run();
+    });
+    input.addEventListener("keydown", event => {
+      if (event.isComposing) return;
+      if (event.key === "Tab") return close();
+      if (event.key === "Escape") {
+        event.preventDefault();
+        if (panel.hidden) {
+          input.value = "";
+          if (input.closest(".header-search") && matchMedia("(max-width: 640px)").matches) input.blur();
+        }
+        close();
+        return;
+      }
+      if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        if (input.value.trim().length < 2) return;
+        event.preventDefault();
+        if (panel.hidden) return void run();
+        if (!options.length) return;
+        const step = event.key === "ArrowDown" ? 1 : -1;
+        select((active + step + options.length) % options.length);
+        options[active].scrollIntoView({ block: "nearest", behavior: "instant" });
+      } else if (event.key === "Enter" && options[active]) {
+        event.preventDefault();
+        options[active].click();
+      }
+    });
+    const dismiss = (event: Event) => {
+      if (event.target instanceof Node && !root.contains(event.target)) close();
+    };
+    document.addEventListener("pointerdown", dismiss);
+    document.addEventListener("focusin", dismiss);
+
+    // Only the main field owns the URL parameter, never a second open header popup.
+    const initial = new URLSearchParams(location.search).get("q");
+    if (initial && root.closest("main") && /\/search\/?$/.test(location.pathname)) {
+      input.value = initial;
+      void run();
+    }
+  }
+
+  // Astro emits this module once, even on pages that include both fields.
+  document.querySelectorAll<HTMLElement>("div[data-search]").forEach(mount);
+  document.addEventListener("keydown", event => {
+    if (event.key !== "/" || event.isComposing || event.metaKey || event.ctrlKey || event.altKey) return;
+    const target = event.target;
+    if (target instanceof HTMLElement && (target.isContentEditable || target.closest("input,textarea,select"))) return;
+    const input = document.querySelector<HTMLInputElement>(".site-header [data-search-input]") ??
+      document.querySelector<HTMLInputElement>("[data-search-input]");
+    if (!input) return;
+    event.preventDefault();
+    input.focus();
+  });
+</script>

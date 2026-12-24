@@ -59,7 +59,7 @@ const isCarrotMixed = siteConfig.gameName === "Carrot Planet" && siteConfig.site
     </li>
     <li>
       <strong>Search.</strong> The search box downloads <code>/search-index.json</code> and filters it in
-      your browser. The words you type are not sent to a search backend. If you open
+      your browser. The words you type are not sent to a search backend. Recent searches are stored only on your device when you select a result or press Enter; use Clear history in the search box to remove them. If you open
       <code>/search/?q=</code>, the query is part of the address and can appear in host logs.
     </li>
     <li>
@@ -74,10 +74,11 @@ const isCarrotMixed = siteConfig.gameName === "Carrot Planet" && siteConfig.site
       <>
         <h2 id="browser-storage">Browser storage</h2>
         <p>
-          This site keeps two small settings in your browser’s localStorage so they are remembered on your
+          This site keeps the following information in your browser’s localStorage so they are remembered on your
           next visit:
         </p>
         <ul>
+          <li><strong><code>carrot-planet-recent-search-v2</code></strong> stores recent searches on your device, not on a server. Clear history in the search box to remove it.</li>
           <li>
             <strong><code>carrot-planet-mixed-checklist-v1</code></strong> saves your progress in the Bunny
             Terminal upgrade checklist: which upgrade items you have ticked, and the Suction Power and

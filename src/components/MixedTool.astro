@@ -72,10 +72,10 @@ const blurbs = {
   conveyor_belts: "Place them outside the station pad and feed the station belt sockets.",
   splitter: "Split one belt line. After Demo Update 2.3, a blocked output reroutes to the other side.",
   bunnybots: "Harvest robots that work from a Bunnybot dock.",
-  dock_zone: "Expands the dock work area: 3×3 square → 5×5 round → 5×5 square → 7×7 round.",
+  dock_zone: "Demo shape sequence: 3×3 square → 5×5 round → 5×5 square → 7×7 round. In 1.5+, the dock menu controls size and shape.",
   carrot_rockets: "Bunnybots ability locked until 5% sectors mastered.",
   giant_grip: "Lets Bunnybots pull giant carrots. Price not published.",
-  rabbitor: "Pulls giant carrots by default after Demo Update 2.3.",
+  rabbitor: "Demo 2.3: giant carrots by default. In 1.5+, harvests the whole planet without a station.",
   seeds: "Named planting-mode action-bar item. No published price.",
   rake: "Named planting-mode action-bar item. No published price.",
   planting_pylon: "Placed on a mastered sector. No published price.",
@@ -83,7 +83,7 @@ const blurbs = {
   sprinkler_satellites: "Named planting machine for planted sectors. No published price.",
   seedbot_nest: "Named planting machine for planted or mastered sectors.",
   seedbots: "Named planting robots associated with the Seedbot Nest.",
-  push_raker: "Order reward 10,000.",
+  push_raker: "Demo order reward 10,000; check the current order payout.",
   buggy: "Named garage vehicle. No published price.",
   tractor: "Named garage vehicle. No published price.",
   shuttle: "Named garage vehicle. No published price.",
@@ -96,7 +96,7 @@ const badges = {
   suction_power: "18.2k → 184k",
   dock_zone: "3×3 → 7×7",
   carrot_rockets: "5% Mastery",
-  push_raker: "Order Reward: 10,000",
+  push_raker: "Demo Reward: 10,000",
   paid_teleports: "5-min Cooldown",
 };
 
@@ -335,7 +335,7 @@ const cardItems = categories.flatMap((cat) =>
           <p class="hub-lookup-title">Dock Zone Footprint</p>
           <span class="hub-verified" data-dock-tiles>9 tiles</span>
         </div>
-        <p class="hub-lookup-copy">Preview the Bunnybot work area at each Dock Zone level.</p>
+        <p class="hub-lookup-copy">Preview Demo footprints. In 1.5+, use the dock menu’s size and shape controls.</p>
         <div class="lookup-pills hub-level-pills" role="group" aria-label="Current Dock Zone level">
           {[0, 1, 2, 3].map((level) => (
             <button type="button" class="lookup-pill" data-dock-level={level} aria-pressed={level === 0 ? "true" : "false"}>

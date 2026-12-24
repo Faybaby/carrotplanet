@@ -2056,3 +2056,47 @@ html[data-theme="light"] .icon-sun { display: none; }
 @media (max-width: 640px) {
   [data-carrot] .header-bar nav { gap: .4rem; font-size: clamp(.76rem, 3.8vw, .95rem); }
 }
+
+/* Carrot Planet V2.2: an integrated lightweight search dock, not a new homepage. */
+.cp-search-zone { margin-block: 1rem .65rem; }
+.cp-search-shell {min-width:0;}
+.cp-search-dock {padding:.85rem 1rem .75rem;background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);}
+.cp-search .cp-clear {position:absolute;right:.75rem;top:.45rem;width:2rem;height:2rem;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--text-muted);font-size:1.4rem;cursor:pointer;z-index:2;}
+.cp-search .cp-clear[hidden]{display:none!important;}
+
+
+
+.cp-query-row {display:flex;align-items:center;gap:.45rem .55rem;flex-wrap:wrap;margin-top:.7rem;font-size:.79rem;line-height:1.45;}
+.cp-query-row[hidden]{display:none!important;}
+.cp-query-label {display:flex;align-items:center;gap:.3rem;color:var(--text-muted);font-weight:600;}
+.cp-query-label svg {color:var(--accent-primary);}
+.cp-query-row a {display:inline-flex;gap:.35rem;align-items:center;color:var(--text-main);font-weight:500;text-decoration:none;padding:.23rem .62rem;min-height:1.8rem;border:1px solid var(--border-subtle);border-radius:var(--radius-pill);background:transparent;transition:background .15s,border-color .15s;}
+.cp-query-row a:hover,.cp-query-row a:focus-visible{border-color:var(--accent-primary);background:var(--bg-canvas);}
+.cp-query-dot {width:.44rem;height:.44rem;border-radius:50%;background:var(--accent-primary);}
+.cp-query-row a:nth-of-type(2n) .cp-query-dot{background:var(--accent-secondary);}
+
+
+.cp-search-dock .cp-search-panel {position:static;width:100%;max-height:min(56vh,34rem);margin:.45rem 0 0;border:0;box-shadow:none;background:transparent;}
+
+.cp-search-caption{padding:.45rem .45rem .25rem;color:var(--text-muted);font-size:.72rem;font-weight:650;display:flex;align-items:center;justify-content:space-between;gap:.35rem;}
+.cp-history-clear{background:transparent;border:0;color:var(--accent-primary);padding:.2rem;cursor:pointer;font-size:.75rem;}
+.cp-search-option {display:block;text-align:left;width:100%;color:var(--text-main);padding:.45rem .65rem;text-decoration:none;border:0;background:transparent;border-radius:var(--radius-md);cursor:pointer;line-height:1.4;font-size:.88rem;}
+.cp-search-option:is(:hover,[aria-selected=true],:focus-visible){background:var(--bg-canvas);box-shadow:inset 3px 0 var(--accent-primary);}
+.cp-answer-card {display:grid;gap:.22rem;margin:.2rem 0;padding:.65rem;border:1px solid var(--border-subtle);}
+.cp-answer-title {line-height:1.4;font-size:.93rem;}
+.cp-answer-meta,.cp-answer-scope {font-size:.71rem;color:var(--text-muted);}
+.cp-answer-text {font-size:.81rem;line-height:1.5;overflow-wrap:anywhere;}
+
+
+@media(max-width:640px){
+ 
+ 
+ 
+ 
+ 
+ [data-carrot] .header-search:not(:focus-within) .cp-clear{display:none;}
+ .cp-search-option {min-height:44px;}
+}
+@media(prefers-reduced-motion:reduce){.cp-query-row a{transition:none;}}
+
+.cp-search-dock .cp-search>.icon,.cp-search-dock .search-keycap{top:1.65rem}.cp-search input::-webkit-search-cancel-button{display:none}

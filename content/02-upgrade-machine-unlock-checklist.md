@@ -12,7 +12,7 @@ target_keyword: "Carrot Planet upgrades"
 seo_title: "Carrot Planet Bunny Terminal Upgrades: Full List & Priority"
 meta_description: "Use this checklist for verified Suction Power costs, Dock Zone shapes, Carrot rockets timing, and safe machine placement rules."
 description: "Use this checklist for verified Suction Power costs, Dock Zone shapes, Carrot rockets timing, and safe machine placement rules."
-quickAnswer: "Buy tool upgrades at the **Bunny terminal**, then place **machines**, **conveyor belts**, **Splitters**, and **Bunnybot** docks outside the station pad. The published numbers on this page are the **Suction Power** price chain, the **Dock Zone** shape sequence, and the **Carrot rockets** gate at **5%** sectors mastered."
+quickAnswer: "Buy tool upgrades at the **Bunny terminal**, then place **machines**, **conveyor belts**, **Splitters**, and **Bunnybot** docks outside the station pad. The price chain, Dock Zone shapes and 5% rocket gate are published Demo references. Full-game 1.5 adds the dock’s size and shape controls; 1.6 lets you inspect its coverage."
 game_version: "Demo Update 3.1 (includes 3.2 baseline)"
 updated_at: "2026-12-10"
 featured_image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520870/30d30952d0652d8b367fede3bd625882a235ec95/ss_30d30952d0652d8b367fede3bd625882a235ec95.1920x1080.jpg?t=1796733392"
@@ -37,7 +37,7 @@ Tick each official name as you buy or build it. A price is listed only when the 
 | **machines** + **conveyor belts** | Outside station pad | Feed station **belt sockets** | Not listed |
 | **Splitters** | On belt lines | Blocked output reroutes to the other side after 2.3 | Not listed |
 | **Bunnybots** + dock | Field dock | Harvest robots | Not listed |
-| **Dock Zone** | Dock upgrades | 3×3 square → 5×5 round → 5×5 square → 7×7 round | Shape sequence listed |
+| **Dock Zone** | Dock upgrades | Demo: 3×3 square → 5×5 round → 5×5 square → 7×7 round | 1.5 adds size/shape settings |
 | **Carrot rockets** | **Bunnybots** ability | Needs 5% sectors mastered | Gate listed |
 | **Giant Grip** | Robot upgrade | Lets **Bunnybots** pull **giant carrots** | Not listed |
 | **Rabbitor** | Harvest robot | Pulls **giant carrots** by default after 2.3 | Not listed |
@@ -64,7 +64,7 @@ Drop **Splitters** where one belt must feed two directions. After Demo Update 2.
 
 ### Step 4: Deploy Bunnybots and expand Dock Zone
 
-Place a **Bunnybot** dock, then grow its work area with **Dock Zone**: **3×3 square** → **5×5 round** → **5×5 square** → **7×7 round**. Put the dock on the sectors you want harvested before expanding.
+Place a Bunnybot dock, then upgrade its maximum coverage. In [1.5](https://steamcommunity.com/games/5520870/announcements/detail/713421104597696716), use the dock menu to adjust its size and round/square shape; in [1.6](https://steamcommunity.com/games/5520870/announcements/detail/761834895844573428), aim at the dock to inspect coverage. The checklist footprint preview is the historical Demo shape sequence.
 
 [IMAGE_TODO: YouTube时间戳 05:00 - dKN3H1Feek0 机器与田地自动化，需人工核对画面]
 
@@ -76,7 +76,7 @@ Place a **Bunnybot** dock, then grow its work area with **Dock Zone**: **3×3 sq
 
 In the full game, you can harvest without a robot. See [five ways to harvest giant carrots in 1.4](/guides/carrot-planet-giant-carrots-orders/) for which tools leave them on the ground and which sends them home.
 
-After Demo Update 2.3, **Rabbitor** pulls **giant carrots** by default. **Bunnybots** need **Giant Grip** for the same job, and that cost is still unpublished—check the card before buying.
+In the Demo, Rabbitors pulled giant carrots by default and Bunnybots needed Giant Grip. Full-game 1.5 additionally grants Rabbitors planet-wide range without a station. Check the current Giant Grip requirement and price in the terminal.
 
 [IMAGE_TODO: YouTube时间戳 00:00 - ecDq181c2KE 官方短片 Carrot Empire Automation]
 

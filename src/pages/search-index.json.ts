@@ -3,6 +3,7 @@ import path from "node:path";
 import type { APIRoute } from "astro";
 import { hasPortal, siteConfig, sitePath } from "../lib/config";
 import { publishedGuides, searchRecords } from "../lib/guides";
+import { carrotSearchRecords } from "../lib/carrot-search-catalog";
 
 export const GET: APIRoute = async () => {
   if (siteConfig.isTool) {
@@ -29,6 +30,9 @@ export const GET: APIRoute = async () => {
     return new Response(JSON.stringify(records), {
       headers: { "Content-Type": "application/json; charset=utf-8" },
     });
+  }
+  if (hasPortal && siteConfig.domain === "carrotplanetguide.com") {
+    return new Response(JSON.stringify(await carrotSearchRecords()), {headers: {"Content-Type":"application/json; charset=utf-8"}});
   }
   const records = searchRecords(await publishedGuides());
   if (hasPortal) {
