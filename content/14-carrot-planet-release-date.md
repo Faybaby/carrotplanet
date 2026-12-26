@@ -14,7 +14,7 @@ meta_description: "Carrot Planet released December 11, 2026. Demo saves do not t
 description: "Carrot Planet released Dec 11, 2026. Demo saves do not transfer into the full game."
 quickAnswer: "Carrot Planet released on **December 11, 2026**. Demo saves do not transfer into the full game. Start a fresh full-game save if you only played the Demo."
 game_version: "Demo Update 3.1 (includes 3.2 baseline)"
-updated_at: "2026-12-13"
+updated_at: "2026-12-26"
 featured_image: "/images/hero-keyart.jpg"
 ---
 
@@ -27,6 +27,16 @@ The release status on this page comes from the Steam store. Demo save handling c
 ## What Demo players should do next
 
 Check the save transfer answer above before switching versions. The Demo is still useful if you want to practice the harvest loop first. See [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/) for the comparison.
+
+## How to enable Twitch integration (Update 1.6)
+
+Update 1.6, released December 17, added a streamer feature separate from multiplayer. In **Settings → Twitch**, type the Twitch channel name and enable the integration; the developer says no login is needed. Choose who appears as a baby rabbit (chatters, people using `!bunny` or `!baby`, or new subscribers). The streamer can adjust the maximum babies, how long inactive viewers remain, and whether names and chat bubbles display.
+
+- `!carrot`: viewers plant carrots in front of the player.
+- `!harvest`: viewers harvest carrots in front of the player into the player's basket.
+- Each command can be configured for one to five carrots. Use the built-in TEST buttons before streaming; events such as subscriptions, raids and cheers can be configured separately.
+
+This is Twitch interaction, not a claim that viewers join the multiplayer planet. [Official Update 1.6 patch notes](https://steamcommunity.com/games/5520870/announcements/detail/761834895844573428).
 
 ## Related Guides
 - [Carrot Planet Demo vs Full Game](/guides/carrot-planet-demo-vs-full-game/)

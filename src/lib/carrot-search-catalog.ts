@@ -70,6 +70,11 @@ export async function carrotSearchRecords():Promise<CPRecord[]> {
      parent.relations.push(rec.id);records.push(rec);
    }
  }
+ const release=guides.find(g=>guidePath(g).includes("carrot-planet-release-date"));
+ if(release){
+  const target=extractToc(guideMarkdown(release)).find(x=>x.text==="How to enable Twitch integration (Update 1.6)");
+  if(target){const parent=byUrl.get(guidePath(release))!;const rec=make({id:"answer-twitch-integration",title:"How to enable Twitch integration",url:guidePath(release)+"#"+target.id,description:"In Update 1.6, open Settings → Twitch and enter your Twitch channel name; no login is needed. Configure the baby rabbit viewers and the !carrot / !harvest commands. Twitch interaction is separate from native multiplayer.",category:"Settings",type:"Answer",aliases:["twitch integration","twitch settings","twitch chat commands","enable twitch","baby rabbits viewers","!bunny","!baby","!carrot","!harvest","carrot planet twitch"],scope:"Official Update 1.6, Dec 17",version:"1.6",relations:[parent.id]});parent.relations.push(rec.id);records.push(rec);}
+ }
  const dirs=[
    {id:"home",title:"Carrot Planet Wiki & Guides",url:"/",description:"Co-op automation guides, Bunnybot layouts, and a progression checklist.",aliases:["carrot planet","carot planet","planet carrots","carrot planet wiki"],category:"Home"},
    {id:"library",title:"Carrot Planet Guide Library",url:"/library/",description:"Browse all guides by task and topic.",aliases:["library","all guides","guide index"],category:"Directory"},
