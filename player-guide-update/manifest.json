@@ -1,0 +1,70 @@
+{
+  "origin": "https://carrotplanetguide.com",
+  "output": "dist",
+  "profile": true,
+  "files": {
+    "guides/carrot-planet-twitch-integration/index.html": "546394bbaf518ce3de4ad57fa321b690f0f7a2ccfc442bbcfb61670acf1af9bb",
+    "player-guide/guide.js": "a0f9871fd780e2dbca7a89b43c6d0d38ef617ad8d13e864a1cc96124b498932b",
+    "player-guide/media/4fc93a490c923ccd.webp": "4fc93a490c923ccdbd3128b6834d7617648a33d293d92c88d1d8a4c7ac5c72a9",
+    "player-guide/media/8669c9a684ad276a.webp": "8669c9a684ad276adc71c2afcd9ccaa7f4fdbdb10b59945e7db326425d3f8b48",
+    "player-guide/media/92e1e433a64762d3.webp": "58a7fdc2472f816c308f9477b89b3417ea370f2e884789f9ffa2fe176553267d",
+    "player-guide/media/b53cbc1e0dbe8733.webp": "b53cbc1e0dbe87336348cb329f32b17a71416e9f330140ce4645636c623edf9e",
+    "player-guide/media/b7ca09e2dd73e402.webp": "b7ca09e2dd73e4026571e31c7fa65c0a7710a5071b38513cd46a3e58750202f7",
+    "player-guide/media/f613a024ca2e267e.webp": "f613a024ca2e267e728ecd3464b28bc6c07d0300e7c3bf3b196a937c000851f5",
+    "player-guide/theme.css": "f0feaf97f379fe400406c3a8cbfe4852eb0c801e5b44001c4efd6e946f667dd0"
+  },
+  "pages": [
+    {
+      "file": "guides/carrot-planet-beginner-bunny-terminal/index.html",
+      "edits": [],
+      "head": "<link rel=\"stylesheet\" href=\"/player-guide/theme.css\"><script defer src=\"/player-guide/guide.js\"></script>",
+      "after": " upgrades, then build machines and conveyor belts.</p>\n            </header>",
+      "block": "\n<section class=\"gx gx-module\" data-key=\"15/guides/carrot-planet-beginner-bunny-terminal/\" style=\"--inktone:#92510a;--lighttone:#ffc24e\" id=\"player-reference\" aria-labelledby=\"player-ref-title\"><div class=\"gx-caption\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 20Q6 4 14 9t-10 11M14 9q0-6 5-7l-1 5 4 1-6 3M8 12l2 2\"/></svg> Quick reference</div><h2 class=\"gx-head\" id=\"player-ref-title\">First harvest to your first working line</h2><p class=\"gx-lead\">Harvest by hand near the station, spend your earnings at the Bunny Terminal, then watch one carrot travel all the way through your first machine and belt before buying more equipment.</p><div class=\"gx-gallery\"><figure class=\"gx-figure\"><button type=\"button\" class=\"gx-image\" aria-label=\"Enlarge A rabbit beside the station in a field of carrots\" data-credit=\"https://carrotplanetguide.com/category/guides/\" data-description=\"Start near the station so you can follow the first harvest from the field back to your equipment.\"><span class=\"gx-frame\"><img src=\"/player-guide/media/f613a024ca2e267e.webp\" alt=\"A rabbit beside the station in a field of carrots\" width=\"512\" height=\"288\" decoding=\"async\" loading=\"lazy\"></span><span class=\"gx-lens\" aria-hidden=\"true\">⤢</span></button><figcaption>Start near the station so you can follow the first harvest from the field back to your equipment. <a href=\"/category/guides/\" rel=\"noopener\" target=\"_blank\">Image source ↗</a></figcaption></figure><figure class=\"gx-figure\"><button type=\"button\" class=\"gx-image\" aria-label=\"Enlarge A small processing line surrounded by carrot plants\" data-credit=\"https://carrotplanetguide.com/category/guides/\" data-description=\"Follow one carrot through each machine before adding another section.\"><span class=\"gx-frame\"><img src=\"/player-guide/media/8669c9a684ad276a.webp\" alt=\"A small processing line surrounded by carrot plants\" width=\"512\" height=\"288\" decoding=\"async\" loading=\"lazy\"></span><span class=\"gx-lens\" aria-hidden=\"true\">⤢</span></button><figcaption>Follow one carrot through each machine before adding another section. <a href=\"/category/guides/\" rel=\"noopener\" target=\"_blank\">Image source ↗</a></figcaption></figure></div><div class=\"gx-copy\"><h3>Checklist</h3></div><label class=\"gx-check\"><input type=\"checkbox\" data-gx-item=\"qbc2e14a8d9b2\"><span>Pick nearby carrots and verify your earnings increase.</span></label><label class=\"gx-check\"><input type=\"checkbox\" data-gx-item=\"q6a05a418a011\"><span>Open the terminal and double-click an affordable upgrade card.</span></label><label class=\"gx-check\"><input type=\"checkbox\" data-gx-item=\"q572b3a575d14\"><span>Connect a machine to a belt. Follow one carrot to its destination.</span></label><label class=\"gx-check\"><input type=\"checkbox\" data-gx-item=\"q769cc7bf762d\"><span>If items build up, fix the output route before increasing harvest speed.</span></label><div class=\"gx-save\"><span role=\"status\" data-gx-save>Browser-only progress</span><button type=\"button\" data-gx-reset>Reset progress</button></div><nav class=\"gx-links\" aria-label=\"Next steps\"><a href=\"/tools/upgrade-machine-unlock-checklist/\">Check machine unlocks</a><a href=\"/guides/carrot-planet-bunnybots-dock-zone/\">Set robot zones</a><a href=\"/guides/carrot-planet-twitch-integration/\">Twitch setup for 1.6</a></nav><div class=\"gx-sources\"><b>Sources</b> · <a href=\"https://steamcommunity.com/games/5520870/announcements/detail/761834895844573428\">Carrot Planet 1.6 ↗</a><a href=\"https://steamcommunity.com/games/5520870/announcements/detail/713421104597696716\">Zone controls in 1.5 ↗</a></div></section>\n"
+    },
+    {
+      "file": "guides/carrot-planet-bunnybots-dock-zone/index.html",
+      "edits": [],
+      "head": "<link rel=\"stylesheet\" href=\"/player-guide/theme.css\"><script defer src=\"/player-guide/guide.js\"></script>",
+      "after": "×7 round. Carrot rockets need 5% sectors mastered.</p>\n            </header>",
+      "block": "\n<section class=\"gx gx-module\" data-key=\"15/guides/carrot-planet-bunnybots-dock-zone/\" style=\"--inktone:#92510a;--lighttone:#ffc24e\" id=\"player-reference\" aria-labelledby=\"player-ref-title\"><div class=\"gx-caption\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 20Q6 4 14 9t-10 11M14 9q0-6 5-7l-1 5 4 1-6 3M8 12l2 2\"/></svg> Quick reference</div><h2 class=\"gx-head\" id=\"player-ref-title\">How to see what your Bunnybot covers</h2><p class=\"gx-lead\">In 1.6, aim at a Bunnybot Dock to see the active zone and gauge. If a corner is unserved, inspect the shape and size before purchasing a second dock.</p><div class=\"gx-gallery\"><figure class=\"gx-figure\"><button type=\"button\" class=\"gx-image\" aria-label=\"Enlarge Bunnybots working in the carrot field beside wind turbines\" data-credit=\"https://carrotplanetguide.com/category/guides/\" data-description=\"Look for the outermost plants your bots reach. Aim at the dock in your own save to display the zone.\"><span class=\"gx-frame\"><img src=\"/player-guide/media/b53cbc1e0dbe8733.webp\" alt=\"Bunnybots working in the carrot field beside wind turbines\" width=\"512\" height=\"288\" decoding=\"async\" loading=\"lazy\"></span><span class=\"gx-lens\" aria-hidden=\"true\">⤢</span></button><figcaption>Look for the outermost plants your bots reach. Aim at the dock in your own save to display the zone. <a href=\"/category/guides/\" rel=\"noopener\" target=\"_blank\">Image source ↗</a></figcaption></figure><figure class=\"gx-figure\"><button type=\"button\" class=\"gx-image\" aria-label=\"Enlarge Close-up of a hovering Bunnybot\" data-credit=\"https://carrotplanetguide.com/category/guides/\" data-description=\"Identify the flying bot before checking its dock.\"><span class=\"gx-frame\"><img src=\"/player-guide/media/b7ca09e2dd73e402.webp\" alt=\"Close-up of a hovering Bunnybot\" width=\"512\" height=\"288\" decoding=\"async\" loading=\"lazy\"></span><span class=\"gx-lens\" aria-hidden=\"true\">⤢</span></button><figcaption>Identify the flying bot before checking its dock. <a href=\"/category/guides/\" rel=\"noopener\" target=\"_blank\">Image source ↗</a></figcaption></figure></div><div class=\"gx-bar\"><input type=\"search\" data-gx-filter autocomplete=\"off\" aria-label=\"Filter this table\" placeholder=\"Filter by what you see or keyword\"><button type=\"button\" data-gx-clear>Clear</button><span role=\"status\" class=\"gx-count\"></span></div><p class=\"gx-empty\" hidden>No matching rows. Clear the search or try a shorter name.</p><table class=\"gx-table\" aria-label=\"How to see what your Bunnybot covers\"><thead><tr><th scope=\"col\">What you see</th><th scope=\"col\">Try this</th></tr></thead><tbody><tr class=\"gx-data\"><td data-k=\"What you see\">Uncovered corners</td><td data-k=\"Try this\">Compare Round with Square in the base menu.</td></tr><tr class=\"gx-data\"><td data-k=\"What you see\">Hatched area</td><td data-k=\"Try this\">The map shows unused space inside your largest available zone. Move Zone Size toward the maximum.</td></tr><tr class=\"gx-data\"><td data-k=\"What you see\">Amber outlines</td><td data-k=\"Try this\">While placing a base, check the same-type zones already serving that sector.</td></tr><tr class=\"gx-data\"><td data-k=\"What you see\">Coverage changed after an upgrade</td><td data-k=\"Try this\">An untouched zone grows automatically. Check whether you set a custom size.</td></tr></tbody></table><nav class=\"gx-links\" aria-label=\"Next steps\"><a href=\"/guides/carrot-planet-beginner-bunny-terminal/\">Check your first line</a></nav><div class=\"gx-sources\"><b>Sources</b> · <a href=\"https://steamcommunity.com/games/5520870/announcements/detail/761834895844573428\">Carrot Planet 1.6 ↗</a><a href=\"https://steamcommunity.com/games/5520870/announcements/detail/713421104597696716\">Zone controls in 1.5 ↗</a></div></section>\n"
+    },
+    {
+      "file": "index.html",
+      "edits": [],
+      "head": "<link rel=\"stylesheet\" href=\"/player-guide/theme.css\"><script defer src=\"/player-guide/guide.js\"></script>",
+      "after": "pan></a>\n            </div>\n          </div>\n        </div>\n      </section>",
+      "block": "\n<div class=\"gx gx-nav\" style=\"--inktone:#92510a;--lighttone:#ffc24e\"><nav class=\"gx-links\" aria-label=\"Player references\"><span class=\"gx-caption\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 20Q6 4 14 9t-10 11M14 9q0-6 5-7l-1 5 4 1-6 3M8 12l2 2\"/></svg> Quick links</span><a href=\"/guides/carrot-planet-beginner-bunny-terminal/#player-reference\"><img class=\"gx-tile\" src=\"/player-guide/media/f613a024ca2e267e.webp\" width=\"64\" height=\"44\" loading=\"lazy\" decoding=\"async\" alt=\"\">First harvest to your first working line</a><a href=\"/guides/carrot-planet-bunnybots-dock-zone/#player-reference\"><img class=\"gx-tile\" src=\"/player-guide/media/b53cbc1e0dbe8733.webp\" width=\"64\" height=\"44\" loading=\"lazy\" decoding=\"async\" alt=\"\">How to see what your Bunnybot covers</a><a href=\"/guides/carrot-planet-twitch-integration/\"><img class=\"gx-tile\" src=\"/player-guide/media/92e1e433a64762d3.webp\" width=\"64\" height=\"44\" loading=\"lazy\" decoding=\"async\" alt=\"\">Carrot Planet Twitch commands and baby rabbits</a></nav></div>\n"
+    }
+  ],
+  "routes": [
+    "/guides/carrot-planet-twitch-integration/"
+  ],
+  "search": [
+    {
+      "title": "Carrot Planet Twitch Guide: Commands and Baby Rabbits",
+      "url": "/guides/carrot-planet-twitch-integration/",
+      "description": "Open Settings → Twitch in version 1.6 and enter a channel name. The game listens to chat without a Twitch login. Start with command-only rabbits so you can check the screen before inviting everyone.",
+      "category": "Guides",
+      "keywords": [
+        "!bunny",
+        "!baby",
+        "!carrot",
+        "!harvest",
+        "Choose who appears",
+        "Keep the route clear",
+        "Preview stream events",
+        "Measure the result",
+        "carrot planet twitch integration"
+      ]
+    }
+  ],
+  "sitemap": {
+    "file": "sitemap.xml",
+    "records": [
+      [
+        "https://carrotplanetguide.com/guides/carrot-planet-twitch-integration/",
+        "<url><loc>https://carrotplanetguide.com/guides/carrot-planet-twitch-integration/</loc><lastmod>2026-12-27</lastmod></url>\n"
+      ]
+    ]
+  }
+}

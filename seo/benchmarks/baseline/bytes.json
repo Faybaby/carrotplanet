@@ -1,12 +1,12 @@
 {
-  "revision": "084f99a6606cb48393a7d2874ef68d3c5b84edb1",
+  "revision": "db646577d1a5e2226d1ef698e8f1d7f78fd41419",
   "bytes": {
-    "home": 37738,
-    "homeGzip": 7991,
-    "largestPage": 154961,
-    "totalHtml": 994548,
-    "css": 74566,
+    "home": 50354,
+    "homeGzip": 12020,
+    "largestPage": 156373,
+    "totalHtml": 1084291,
+    "css": 86521,
     "hero": 252299,
-    "executableJs": 174279
+    "executableJs": 174046
   }
 }
