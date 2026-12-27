@@ -3,15 +3,15 @@
   "output": "dist",
   "profile": true,
   "files": {
-    "guides/carrot-planet-twitch-integration/index.html": "546394bbaf518ce3de4ad57fa321b690f0f7a2ccfc442bbcfb61670acf1af9bb",
-    "player-guide/guide.js": "a0f9871fd780e2dbca7a89b43c6d0d38ef617ad8d13e864a1cc96124b498932b",
+    "guides/carrot-planet-twitch-integration/index.html": "672e2d56e005fce8eb2a96a3a74fac83cb20927b559cd3262021773915bfa85c",
+    "player-guide/guide.js": "52c3b9ee5793ff03c72cb0527cdd65248be572f3ff6a0ed263813df6e25140ed",
     "player-guide/media/4fc93a490c923ccd.webp": "4fc93a490c923ccdbd3128b6834d7617648a33d293d92c88d1d8a4c7ac5c72a9",
     "player-guide/media/8669c9a684ad276a.webp": "8669c9a684ad276adc71c2afcd9ccaa7f4fdbdb10b59945e7db326425d3f8b48",
     "player-guide/media/92e1e433a64762d3.webp": "58a7fdc2472f816c308f9477b89b3417ea370f2e884789f9ffa2fe176553267d",
     "player-guide/media/b53cbc1e0dbe8733.webp": "b53cbc1e0dbe87336348cb329f32b17a71416e9f330140ce4645636c623edf9e",
     "player-guide/media/b7ca09e2dd73e402.webp": "b7ca09e2dd73e4026571e31c7fa65c0a7710a5071b38513cd46a3e58750202f7",
     "player-guide/media/f613a024ca2e267e.webp": "f613a024ca2e267e728ecd3464b28bc6c07d0300e7c3bf3b196a937c000851f5",
-    "player-guide/theme.css": "f0feaf97f379fe400406c3a8cbfe4852eb0c801e5b44001c4efd6e946f667dd0"
+    "player-guide/theme.css": "da8ce53019b28f892330579ee95a2735d7cb365989c0c19c68b2200b3ba81bce"
   },
   "pages": [
     {
@@ -66,5 +66,10 @@
         "<url><loc>https://carrotplanetguide.com/guides/carrot-planet-twitch-integration/</loc><lastmod>2026-12-27</lastmod></url>\n"
       ]
     ]
+  },
+  "layout": "guides/carrot-planet-beginner-bunny-terminal/index.html",
+  "reader": {
+    "item": "<li><a data-read-nav=\"16\" href=\"#article-16\"><span class=\"num\">16</span><span>Carrot Planet Twitch Guide: Commands and Baby Rabbits</span></a></li>",
+    "article": "<article class=\"reading-article\" data-article=\"16\" id=\"article-16\"><h1>Carrot Planet Twitch Guide: Commands and Baby Rabbits</h1><aside class=\"quick-answer\" aria-label=\"Quick answer\"><p class=\"kicker\">Quick Answer</p><p>Open Settings → Twitch in version 1.6 and enter a channel name. The game listens to chat without a Twitch login. Start with command-only rabbits so you can check the screen before inviting everyone.</p></aside><p class=\"text-sm text-[var(--text-muted)]\">Updated December 27, 2026 · Version 1.6</p><div class=\"prose prose-theme\"><h2 id=\"article-16-commands\">Twitch chat commands</h2><ul><li><strong>!bunny</strong> — Spawns the chatter’s baby rabbit. · Command-only mode and rabbit cap.</li><li><strong>!baby</strong> — Alternative rabbit command. · Display names and follow mode.</li><li><strong>!carrot</strong> — Plants carrots in front of you. · Set one to five per command.</li><li><strong>!harvest</strong> — Moves nearby carrots in front of you into the basket. · Set one to five per command and face a planted area.</li></ul><h2 id=\"article-16-choose-who-appears\">Choose who appears</h2><p>Allow every chatter, only people who type a rabbit command, or new subscribers. Set a maximum count and choose how long a quiet viewer stays, up to 15 minutes. Hide names or chat bubbles if they cover your machines.</p><h2 id=\"article-16-keep-the-route-clear\">Keep the route clear</h2><p>Choose whether rabbits follow on hover pads or stay near their spawn. Right-click to pick one up and click to throw. Press X on an individual rabbit to dismiss it.</p><h2 id=\"article-16-preview-stream-events\">Preview stream events</h2><p>Use the TEST controls before the broadcast. A subscription releases a balloon. A raid can summon a Seeder Ship to a nearby sector. Choose the cheer effect and minimum bits separately. Toggle off events that interfere with your route.</p><h2 id=\"article-16-measure-the-result\">Measure the result</h2><p>Open the Twitch tab after the session. Its planted and harvested counts combine your planets, so record the values before and after a stream to isolate that session.</p><h2 id=\"article-16-checklist\">Checklist</h2><ul><li>Select the channel and appearance rule.</li><li>Limit the number of visible rabbits.</li><li>Preview the events and try the commands with a viewer.</li></ul></div><p class=\"text-sm text-[var(--text-muted)]\">Open the interactive guide and sources <a href=\"/guides/carrot-planet-twitch-integration/\">Carrot Planet Twitch Guide: Commands and Baby Rabbits</a></p></article>"
   }
 }

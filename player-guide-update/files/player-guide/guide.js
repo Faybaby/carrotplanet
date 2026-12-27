@@ -1,1 +1,59 @@
-if((function(){const p=(h=document)=>{for(const s of h.querySelectorAll(".gx:not([data-ready])")){let v=function(){let e;for(let a=s.parentElement;a;a=a.parentElement){let d=getComputedStyle(a).backgroundColor.match(/[\d.]+/g)?.map(Number);if(d&&d.length>=3&&(d.length===3||d[3]>.7)){e=d;break}}let o=getComputedStyle(s).color.match(/[\d.]+/g)?.map(Number)||[0,0,0];const n=a=>a[0]*.299+a[1]*.587+a[2]*.114,t=e?n(e)<132:n(o)>135;s.dataset.gxDark=t?"y":"n"},u=function(){const e=O((i?.value||"").trim()).split(/\s+/);let o=0;L.forEach(n=>{let t=O(n.textContent+" "+(n.querySelector("input[type=text]")?.value||""));n.hidden=!e.every(a=>t.includes(a)),n.hidden||o++}),A&&(A.textContent=o+" / "+L.length+" shown"),l(".gx-empty")&&(l(".gx-empty").hidden=o!==0)},x=function(e){for(const o of g){let n=e?.[o.dataset.gxItem];o.type==="checkbox"?o.checked=n===!0:o.value=typeof n=="string"?n:""}},C=function(){if(I){let e=g.filter(o=>o.type==="checkbox");I.textContent=(e.length?e.filter(o=>o.checked).length+" / "+e.length+" complete · ":"")+(b?"Temporary session":"Saved in this browser")}},q=function(){try{localStorage.setItem(S,JSON.stringify(E())),b=!1}catch{b=!0}C(),u()};var c=v,y=u,N=x,F=C,P=q;s.dataset.ready="1",v();const R=new MutationObserver(v);for(const e of[document.documentElement,document.body])R.observe(e,{attributes:!0,attributeFilter:["data-theme","class","data-color-mode","data-mode","data-skin","style"]});const l=e=>s.querySelector(e),k=e=>Array.from(s.querySelectorAll(e)),L=k(".gx-data"),i=l("[data-gx-filter]"),A=l(".gx-count"),g=k("[data-gx-item]"),I=l("[data-gx-save]"),O=e=>e.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[‘’]/g,"'").toLowerCase();i?.addEventListener("input",u),l("[data-gx-clear]")?.addEventListener("click",()=>{i.value="",u(),i.focus()}),i?.addEventListener("keydown",e=>{e.key==="Escape"&&(i.value="",u())});const S="field-notes.v1."+s.dataset.key;let b=!1,f;const E=()=>Object.fromEntries(g.map(e=>[e.dataset.gxItem,e.type==="checkbox"?e.checked:e.value]));if(g.length){try{x(JSON.parse(localStorage.getItem(S))),localStorage.setItem(S,JSON.stringify(E()))}catch{b=!0}C();for(let e of g)e.addEventListener("input",()=>{f=null,l("[data-gx-reset]").textContent="Reset progress",q()});l("[data-gx-reset]").onclick=function(){f?(x(f),f=null,this.textContent="Reset progress"):(f=E(),x({}),this.textContent="Undo reset"),q()}}const J=k("button.gx-image");for(const e of J)e.addEventListener("click",()=>{const o=J.filter(r=>!r.closest("[hidden]"));let n=o.indexOf(e);const t=document.createElement("dialog");t.className="gx-viewer",t.setAttribute("aria-label","Image viewer"),t.innerHTML='<header><button type="button" data-close autofocus>Close ×</button><span aria-live="polite"></span><div><button type="button" aria-label="Previous image">←</button> <button type="button" aria-label="Next image">→</button></div></header><div class="gx-screen"></div><footer><span></span> <a target="_blank" rel="noopener">Image source ↗</a></footer>';const[a,d,D]=t.querySelectorAll("button");function m(r){n=(r+o.length)%o.length;const w=o[n],M=w.querySelector(".gx-frame").cloneNode(!0);M.querySelector("img").loading="eager",t.querySelector(".gx-screen").replaceChildren(M),t.querySelector("header span").textContent=n+1+" / "+o.length,t.querySelector("footer span").textContent=w.dataset.description,t.querySelector("footer a").href=w.dataset.credit}D.parentElement.hidden=o.length<2,a.onclick=()=>t.close(),d.onclick=()=>m(n-1),D.onclick=()=>m(n+1),t.addEventListener("keydown",r=>{r.stopPropagation(),r.key==="ArrowRight"&&m(n+1),r.key==="ArrowLeft"&&m(n-1),r.key==="Escape"&&(r.preventDefault(),t.close())}),t.onclick=r=>{r.target===t&&t.close()},t.addEventListener("close",()=>{t.remove(),e.focus({preventScroll:!0})},{once:!0}),document.body.appendChild(t),m(n),t.showModal()});i&&u()}};window.mountGameNotes=p,p()})(),document.body.matches(".gx-page")){let y=function(){p.dataset.read=c?"night":"day",document.querySelectorAll(".gx").forEach(N=>N.dataset.gxDark=c?"y":"n"),h.setAttribute("aria-pressed",String(c))};var paint=y;const p=document.body,h=document.querySelector("[data-gx-theme]");let c=matchMedia("(prefers-color-scheme:dark)").matches;try{c=JSON.parse(localStorage.getItem("gx.color"))??c}catch{}h.onclick=()=>{c=!c,y();try{localStorage.setItem("gx.color",JSON.stringify(c))}catch{}},y()}
+(function(){
+const boot=(doc=document)=>{
+for(const g of doc.querySelectorAll('.gx:not([data-ready])')){
+ g.dataset.ready='1';
+ const article=g.closest('.guide-entry');
+ if(article)article.dataset.ready='1';
+ // Accent, text and surface colors inherit directly from native site tokens.
+ const $=q=>g.querySelector(q),all=q=>Array.from(g.querySelectorAll(q));
+ const rows=all('.gx-data'),q=$('[data-gx-filter]'),count=$('.gx-count'),todo=all('[data-gx-item]'),save=$('[data-gx-save]');
+ const norm=t=>t.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[‘’]/g,"'").toLowerCase();
+ function filter(){
+  const terms=norm((q?.value||'').trim()).split(/\s+/);
+  let n=0;rows.forEach(row=>{let t=norm(row.textContent+' '+(row.querySelector('input[type=text]')?.value||''));row.hidden=!terms.every(x=>t.includes(x));if(!row.hidden)n++});
+  if(count)count.textContent=n+' / '+rows.length+' shown';
+  if($('.gx-empty'))$('.gx-empty').hidden=n!==0;
+ }
+ q?.addEventListener('input',filter);$('[data-gx-clear]')?.addEventListener('click',()=>{q.value='';filter();q.focus()});
+ q?.addEventListener('keydown',e=>{if(e.key==='Escape'){q.value='';filter()}});
+ const key='field-notes.v1.'+g.dataset.key;
+ let temp=false,undo;
+ const state=()=>Object.fromEntries(todo.map(t=>[t.dataset.gxItem,t.type==='checkbox'?t.checked:t.value]));
+ function load(st){for(const el of todo){let v=st?.[el.dataset.gxItem];if(el.type==='checkbox')el.checked=v===true;else el.value=typeof v==='string'?v:''}}
+ function status(){if(save){let checks=todo.filter(t=>t.type==='checkbox');save.textContent=(checks.length?checks.filter(t=>t.checked).length+' / '+checks.length+' complete · ':'')+(temp?'Temporary session':'Saved in this browser')}}
+ function persist(){try{localStorage.setItem(key,JSON.stringify(state()));temp=false}catch{temp=true}status();filter()}
+ if(todo.length){try{load(JSON.parse(localStorage.getItem(key)));localStorage.setItem(key,JSON.stringify(state()))}catch{temp=true}status();
+ for(let t of todo)t.addEventListener('input',()=>{undo=null;$('[data-gx-reset]').textContent='Reset progress';persist()});
+ $('[data-gx-reset]').onclick=function(){if(undo){load(undo);undo=null;this.textContent='Reset progress'}else{undo=state();load({});this.textContent='Undo reset'}persist()};
+ }
+ const images=all('button.gx-image');
+ for (const btn of images) btn.addEventListener('click',()=>{
+   const list=images.filter(b=>!b.closest('[hidden]'));
+   let which=list.indexOf(btn);
+   const v=document.createElement('dialog');v.className='gx-viewer';
+   v.setAttribute('aria-label','Image viewer');
+   v.innerHTML='<header><button type="button" data-close autofocus>Close ×</button><span aria-live="polite"></span><div><button type="button" aria-label="Previous image">←</button> <button type="button" aria-label="Next image">→</button></div></header><div class="gx-screen"></div><footer><span></span> <a target="_blank" rel="noopener">Image source ↗</a></footer>';
+   const [close,prev,next]=v.querySelectorAll('button');
+   function show(k){
+     which=(k+list.length)%list.length;
+     const active=list[which],frame=active.querySelector('.gx-frame').cloneNode(true);
+     frame.querySelector('img').loading='eager';
+     v.querySelector('.gx-screen').replaceChildren(frame);
+     v.querySelector('header span').textContent=(which+1)+' / '+list.length;
+     v.querySelector('footer span').textContent=active.dataset.description;
+     v.querySelector('footer a').href=active.dataset.credit;
+   }
+   next.parentElement.hidden=list.length<2;
+   close.onclick=()=>v.close();prev.onclick=()=>show(which-1);next.onclick=()=>show(which+1);
+   v.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='ArrowRight')show(which+1);if(e.key==='ArrowLeft')show(which-1);if(e.key==='Escape'){e.preventDefault();v.close()}});
+   v.onclick=e=>{if(e.target===v)v.close()};
+   v.addEventListener('close',()=>{v.remove();btn.focus({preventScroll:true})},{once:true});
+   document.body.appendChild(v);show(which);v.showModal();
+ });
+
+ if(q)filter();
+ const calc=$('.gx-calc');if(calc)calc.oninput=()=>{const [sale,cost,fees]=all('.gx-calc input').map(t=>t.valueAsNumber),fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});$('output').textContent=[sale,cost,fees].every(n=>Number.isFinite(n)&&n>=0)?'Net profit '+fmt(sale-cost-fees)+' · Break-even '+fmt(cost+fees):'Enter three non-negative amounts.'};
+ }
+};
+window.mountGameNotes=boot;boot();
+})();
