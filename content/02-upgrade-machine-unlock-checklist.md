@@ -42,6 +42,12 @@ Tick each official name as you buy or build it. A price is listed only when the 
 | **Giant Grip** | Robot upgrade | Lets **Bunnybots** pull **giant carrots** | Not listed |
 | **Rabbitor** | Harvest robot | Pulls **giant carrots** by default after 2.3 | Not listed |
 
+## Electric arcs
+
+A [player in the Steam discussion](https://steamcommunity.com/app/5520870/discussions/0/569305282187134312/) describes **Electric arcs** as a paw-harvesting upgrade. If a villager asks to see it, check the harvesting upgrades for your paws at the Bunny terminal first. Compare the card with the villager’s request before spending coins.
+
+**Elektrische Bögen** is a German search phrase. The [official updates through 1.6.0](https://store.steampowered.com/news/app/5520870/) do not confirm a matching localized card name, price or demonstration trigger. The player report is the only basis for this tip.
+
 ## Optimal Unlock Order
 
 ### Step 1: Buy tool upgrades at the Bunny terminal

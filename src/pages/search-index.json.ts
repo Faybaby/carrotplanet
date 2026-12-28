@@ -33,6 +33,9 @@ export const GET: APIRoute = async () => {
   const records = searchRecords(await publishedGuides());
   if (hasPortal) {
     records.push(
+      { title: "Electric arcs · player report", url: "/tools/upgrade-machine-unlock-checklist/#electric-arcs",
+        category: "Upgrade notes", description: "A player points to paw harvesting. The German card name and request trigger remain unconfirmed.",
+        keywords: ["Carrot Planet", "Elektrische Bögen", "elektrische boegen", "elektrische bogen", "electric arcs"] },
       { title: "Carrot Planet Guide Library", url: "/library/", category: "Directory",
         description: "Browse guides by task and topic.", keywords: ["library", "all guides", "guide index", "wiki"] },
       { title: "Carrot Planet FAQ", url: "/faq/", category: "Directory",
