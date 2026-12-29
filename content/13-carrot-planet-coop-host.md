@@ -6,6 +6,12 @@ tags: ["Co-op", "Multiplayer", "Voice Chat", "Host"]
 keywords:
   - "Co-op"
   - "Multiplayer"
+  - "Carrot Planet coop"
+  - "carrotcoop"
+  - "Carrot co op"
+  - "How many players"
+  - "Player count"
+  - "Online multiplayer"
   - "Voice Chat"
   - "Host"
 target_keyword: "Carrot Planet multiplayer host"
